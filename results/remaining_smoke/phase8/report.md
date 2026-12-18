@@ -1,0 +1,19 @@
+# Phase 8 explainability
+
+Explanations use original validation records and train-only background. Tree SHAP explains raw tree outputs; neural permutation SHAP explains probabilities, so absolute magnitudes are model-specific. Waterfalls show cumulative contributions of displayed features relative to zero. PDP/ICE use controlled feature substitution. Local LIME perturbs encoded fields and can create implausible pairs. These are predictive associations. Correlation and intervention validity limit causal interpretation.
+
+| model    | case                 |   row_id |   actual |   predicted |
+|:---------|:---------------------|---------:|---------:|------------:|
+| xgboost  | fatal_correct        |     9330 |        2 |           2 |
+| xgboost  | fatal_missed         |      633 |        2 |           0 |
+| xgboost  | fatal_false_positive |     7313 |        0 |           2 |
+| lightgbm | fatal_correct        |     9330 |        2 |           2 |
+| lightgbm | fatal_missed         |      633 |        2 |           0 |
+| lightgbm | fatal_false_positive |      427 |        0 |           2 |
+| catboost | fatal_correct        |     9070 |        2 |           2 |
+| catboost | fatal_missed         |      633 |        2 |           1 |
+| catboost | fatal_false_positive |      123 |        0 |           2 |
+| neural   | fatal_missed         |      633 |        2 |           0 |
+| neural   | fatal_false_positive |      123 |        0 |           2 |
+
+Recorded failures: {}.

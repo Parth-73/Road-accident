@@ -1,0 +1,41 @@
+{
+  "train": {
+    "rows": 8621,
+    "class_counts": {
+      "Slight Injury": 7290,
+      "Serious Injury": 1220,
+      "Fatal Injury": 111
+    },
+    "class_fractions": {
+      "Slight Injury": 0.84560955805591,
+      "Serious Injury": 0.1415149054634033,
+      "Fatal Injury": 0.012875536480686695
+    }
+  },
+  "validation": {
+    "rows": 1847,
+    "class_counts": {
+      "Slight Injury": 1562,
+      "Serious Injury": 261,
+      "Fatal Injury": 24
+    },
+    "class_fractions": {
+      "Slight Injury": 0.8456957227937195,
+      "Serious Injury": 0.1413102328099621,
+      "Fatal Injury": 0.012994044396318355
+    }
+  },
+  "test": {
+    "rows": 1848,
+    "class_counts": {
+      "Slight Injury": 1563,
+      "Serious Injury": 262,
+      "Fatal Injury": 23
+    },
+    "class_fractions": {
+      "Slight Injury": 0.8457792207792207,
+      "Serious Injury": 0.14177489177489178,
+      "Fatal Injury": 0.012445887445887446
+    }
+  }
+}

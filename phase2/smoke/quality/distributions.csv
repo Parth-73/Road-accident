@@ -1,0 +1,903 @@
+strategy,ratio,severity,feature,value,real_share,added_share
+random_oversampling,conservative,Serious Injury,hour,15.0,0.10067114093959731,0.1095890410958904
+random_oversampling,conservative,Serious Injury,hour,20.0,0.09395973154362416,0.0821917808219178
+random_oversampling,conservative,Serious Injury,hour,19.0,0.08053691275167785,0.1095890410958904
+random_oversampling,conservative,Serious Injury,hour,9.0,0.0738255033557047,0.0410958904109589
+random_oversampling,conservative,Serious Injury,hour,16.0,0.06040268456375839,0.1095890410958904
+random_oversampling,conservative,Serious Injury,hour,17.0,0.053691275167785234,0.0958904109589041
+random_oversampling,conservative,Serious Injury,hour,22.0,0.053691275167785234,0.0547945205479452
+random_oversampling,conservative,Serious Injury,hour,12.0,0.053691275167785234,0.0547945205479452
+random_oversampling,conservative,Serious Injury,hour,18.0,0.053691275167785234,0.0547945205479452
+random_oversampling,conservative,Serious Injury,hour,23.0,0.04697986577181208,0.0273972602739726
+random_oversampling,conservative,Serious Injury,hour,8.0,0.04697986577181208,0.0410958904109589
+random_oversampling,conservative,Serious Injury,hour,14.0,0.040268456375838924,0.0273972602739726
+random_oversampling,conservative,Serious Injury,hour,13.0,0.040268456375838924,0.0
+random_oversampling,conservative,Serious Injury,hour,11.0,0.040268456375838924,0.0684931506849315
+random_oversampling,conservative,Serious Injury,hour,10.0,0.03355704697986577,0.0410958904109589
+random_oversampling,conservative,Serious Injury,hour,0.0,0.026845637583892617,0.0
+random_oversampling,conservative,Serious Injury,hour,6.0,0.026845637583892617,0.0136986301369863
+random_oversampling,conservative,Serious Injury,hour,21.0,0.020134228187919462,0.0
+random_oversampling,conservative,Serious Injury,hour,4.0,0.020134228187919462,0.0273972602739726
+random_oversampling,conservative,Serious Injury,hour,7.0,0.013422818791946308,0.0273972602739726
+random_oversampling,conservative,Serious Injury,hour,3.0,0.006711409395973154,0.0136986301369863
+random_oversampling,conservative,Serious Injury,hour,1.0,0.006711409395973154,0.0
+random_oversampling,conservative,Serious Injury,hour,5.0,0.006711409395973154,0.0
+random_oversampling,conservative,Serious Injury,Day_of_week,friday,0.21476510067114093,0.3287671232876712
+random_oversampling,conservative,Serious Injury,Day_of_week,thursday,0.174496644295302,0.136986301369863
+random_oversampling,conservative,Serious Injury,Day_of_week,saturday,0.14093959731543623,0.0547945205479452
+random_oversampling,conservative,Serious Injury,Day_of_week,wednesday,0.12751677852348994,0.136986301369863
+random_oversampling,conservative,Serious Injury,Day_of_week,tuesday,0.12080536912751678,0.0958904109589041
+random_oversampling,conservative,Serious Injury,Day_of_week,monday,0.11409395973154363,0.1506849315068493
+random_oversampling,conservative,Serious Injury,Day_of_week,sunday,0.10738255033557047,0.0958904109589041
+random_oversampling,conservative,Serious Injury,Age_band_of_driver,18-30,0.38926174496644295,0.3698630136986301
+random_oversampling,conservative,Serious Injury,Age_band_of_driver,31-50,0.2953020134228188,0.3287671232876712
+random_oversampling,conservative,Serious Injury,Age_band_of_driver,under 18,0.11409395973154363,0.0684931506849315
+random_oversampling,conservative,Serious Injury,Age_band_of_driver,over 51,0.10738255033557047,0.1232876712328767
+random_oversampling,conservative,Serious Injury,Age_band_of_driver,unknown,0.09395973154362416,0.1095890410958904
+random_oversampling,conservative,Serious Injury,Sex_of_driver,male,0.912751677852349,0.9178082191780822
+random_oversampling,conservative,Serious Injury,Sex_of_driver,female,0.08053691275167785,0.0547945205479452
+random_oversampling,conservative,Serious Injury,Sex_of_driver,unknown,0.006711409395973154,0.0273972602739726
+random_oversampling,conservative,Serious Injury,Educational_level,junior high school,0.610738255033557,0.6027397260273972
+random_oversampling,conservative,Serious Injury,Educational_level,elementary school,0.18120805369127516,0.2191780821917808
+random_oversampling,conservative,Serious Injury,Educational_level,high school,0.10067114093959731,0.0684931506849315
+random_oversampling,conservative,Serious Injury,Educational_level,<missing>,0.04697986577181208,0.0547945205479452
+random_oversampling,conservative,Serious Injury,Educational_level,writing & reading,0.026845637583892617,0.0
+random_oversampling,conservative,Serious Injury,Educational_level,above high school,0.020134228187919462,0.0410958904109589
+random_oversampling,conservative,Serious Injury,Educational_level,unknown,0.013422818791946308,0.0136986301369863
+random_oversampling,conservative,Serious Injury,Vehicle_driver_relation,employee,0.7651006711409396,0.7945205479452054
+random_oversampling,conservative,Serious Injury,Vehicle_driver_relation,owner,0.18791946308724833,0.1643835616438356
+random_oversampling,conservative,Serious Injury,Vehicle_driver_relation,<missing>,0.040268456375838924,0.0410958904109589
+random_oversampling,conservative,Serious Injury,Vehicle_driver_relation,other,0.006711409395973154,0.0
+random_oversampling,conservative,Serious Injury,Driving_experience,5-10yr,0.26174496644295303,0.273972602739726
+random_oversampling,conservative,Serious Injury,Driving_experience,2-5yr,0.2550335570469799,0.2465753424657534
+random_oversampling,conservative,Serious Injury,Driving_experience,1-2yr,0.1476510067114094,0.1232876712328767
+random_oversampling,conservative,Serious Injury,Driving_experience,above 10yr,0.1342281879194631,0.1095890410958904
+random_oversampling,conservative,Serious Injury,Driving_experience,below 1yr,0.1342281879194631,0.1643835616438356
+random_oversampling,conservative,Serious Injury,Driving_experience,<missing>,0.053691275167785234,0.0547945205479452
+random_oversampling,conservative,Serious Injury,Driving_experience,no licence,0.006711409395973154,0.0136986301369863
+random_oversampling,conservative,Serious Injury,Driving_experience,unknown,0.006711409395973154,0.0136986301369863
+random_oversampling,conservative,Serious Injury,Type_of_vehicle,automobile,0.30201342281879195,0.2054794520547945
+random_oversampling,conservative,Serious Injury,Type_of_vehicle,lorry (41?100q),0.18120805369127516,0.273972602739726
+random_oversampling,conservative,Serious Injury,Type_of_vehicle,other,0.10067114093959731,0.136986301369863
+random_oversampling,conservative,Serious Injury,Type_of_vehicle,pick up upto 10q,0.087248322147651,0.1232876712328767
+random_oversampling,conservative,Serious Injury,Type_of_vehicle,<missing>,0.08053691275167785,0.0958904109589041
+random_oversampling,conservative,Serious Injury,Type_of_vehicle,lorry (11?40q),0.06711409395973154,0.0273972602739726
+random_oversampling,conservative,Serious Injury,Type_of_vehicle,public (12 seats),0.040268456375838924,0.0136986301369863
+random_oversampling,conservative,Serious Injury,Type_of_vehicle,stationwagen,0.040268456375838924,0.0547945205479452
+random_oversampling,conservative,Serious Injury,Type_of_vehicle,long lorry,0.026845637583892617,0.0
+random_oversampling,conservative,Serious Injury,Type_of_vehicle,public (> 45 seats),0.026845637583892617,0.0410958904109589
+random_oversampling,conservative,Serious Injury,Type_of_vehicle,public (13?45 seats),0.020134228187919462,0.0136986301369863
+random_oversampling,conservative,Serious Injury,Type_of_vehicle,taxi,0.013422818791946308,0.0136986301369863
+random_oversampling,conservative,Serious Injury,Type_of_vehicle,special vehicle,0.006711409395973154,0.0
+random_oversampling,conservative,Serious Injury,Type_of_vehicle,motorcycle,0.006711409395973154,0.0
+random_oversampling,conservative,Serious Injury,Owner_of_vehicle,owner,0.8456375838926175,0.7945205479452054
+random_oversampling,conservative,Serious Injury,Owner_of_vehicle,governmental,0.087248322147651,0.0958904109589041
+random_oversampling,conservative,Serious Injury,Owner_of_vehicle,<missing>,0.040268456375838924,0.0958904109589041
+random_oversampling,conservative,Serious Injury,Owner_of_vehicle,organization,0.026845637583892617,0.0136986301369863
+random_oversampling,conservative,Serious Injury,Service_year_of_vehicle,<missing>,0.2953020134228188,0.3561643835616438
+random_oversampling,conservative,Serious Injury,Service_year_of_vehicle,unknown,0.2483221476510067,0.2054794520547945
+random_oversampling,conservative,Serious Injury,Service_year_of_vehicle,2-5yr,0.14093959731543623,0.1506849315068493
+random_oversampling,conservative,Serious Injury,Service_year_of_vehicle,5-10yr,0.1342281879194631,0.136986301369863
+random_oversampling,conservative,Serious Injury,Service_year_of_vehicle,above 10yr,0.11409395973154363,0.136986301369863
+random_oversampling,conservative,Serious Injury,Service_year_of_vehicle,1-2yr,0.040268456375838924,0.0
+random_oversampling,conservative,Serious Injury,Service_year_of_vehicle,below 1yr,0.026845637583892617,0.0136986301369863
+random_oversampling,conservative,Serious Injury,Area_accident_occured,office areas,0.31543624161073824,0.2191780821917808
+random_oversampling,conservative,Serious Injury,Area_accident_occured,other,0.28859060402684567,0.3150684931506849
+random_oversampling,conservative,Serious Injury,Area_accident_occured,residential areas,0.12751677852348994,0.1095890410958904
+random_oversampling,conservative,Serious Injury,Area_accident_occured,church areas,0.087248322147651,0.1780821917808219
+random_oversampling,conservative,Serious Injury,Area_accident_occured,school areas,0.0738255033557047,0.0410958904109589
+random_oversampling,conservative,Serious Injury,Area_accident_occured,outside rural areas,0.03355704697986577,0.0410958904109589
+random_oversampling,conservative,Serious Injury,Area_accident_occured,<missing>,0.03355704697986577,0.0547945205479452
+random_oversampling,conservative,Serious Injury,Area_accident_occured,industrial areas,0.020134228187919462,0.0273972602739726
+random_oversampling,conservative,Serious Injury,Area_accident_occured,recreational areas,0.013422818791946308,0.0136986301369863
+random_oversampling,conservative,Serious Injury,Area_accident_occured,hospital areas,0.006711409395973154,0.0
+random_oversampling,conservative,Serious Injury,Lanes_or_Medians,two-way (divided with broken lines road marking),0.38926174496644295,0.3698630136986301
+random_oversampling,conservative,Serious Injury,Lanes_or_Medians,undivided two way,0.2550335570469799,0.273972602739726
+random_oversampling,conservative,Serious Injury,Lanes_or_Medians,other,0.1610738255033557,0.1780821917808219
+random_oversampling,conservative,Serious Injury,Lanes_or_Medians,double carriageway (median),0.087248322147651,0.136986301369863
+random_oversampling,conservative,Serious Injury,Lanes_or_Medians,one way,0.053691275167785234,0.0273972602739726
+random_oversampling,conservative,Serious Injury,Lanes_or_Medians,<missing>,0.020134228187919462,0.0136986301369863
+random_oversampling,conservative,Serious Injury,Lanes_or_Medians,two-way (divided with solid lines road marking),0.020134228187919462,0.0
+random_oversampling,conservative,Serious Injury,Lanes_or_Medians,unknown,0.013422818791946308,0.0
+random_oversampling,conservative,Serious Injury,Road_allignment,tangent road with flat terrain,0.8456375838926175,0.9178082191780822
+random_oversampling,conservative,Serious Injury,Road_allignment,steep grade downward with mountainous terrain,0.04697986577181208,0.0136986301369863
+random_oversampling,conservative,Serious Injury,Road_allignment,tangent road with mild grade and flat terrain,0.040268456375838924,0.0136986301369863
+random_oversampling,conservative,Serious Injury,Road_allignment,tangent road with mountainous terrain and,0.040268456375838924,0.0136986301369863
+random_oversampling,conservative,Serious Injury,Road_allignment,sharp reverse curve,0.013422818791946308,0.0273972602739726
+random_oversampling,conservative,Serious Injury,Road_allignment,escarpments,0.006711409395973154,0.0136986301369863
+random_oversampling,conservative,Serious Injury,Road_allignment,<missing>,0.006711409395973154,0.0
+random_oversampling,conservative,Serious Injury,Types_of_Junction,no junction,0.436241610738255,0.3561643835616438
+random_oversampling,conservative,Serious Injury,Types_of_Junction,y shape,0.2550335570469799,0.3424657534246575
+random_oversampling,conservative,Serious Injury,Types_of_Junction,crossing,0.12751677852348994,0.1232876712328767
+random_oversampling,conservative,Serious Injury,Types_of_Junction,<missing>,0.11409395973154363,0.0958904109589041
+random_oversampling,conservative,Serious Injury,Types_of_Junction,other,0.040268456375838924,0.0273972602739726
+random_oversampling,conservative,Serious Injury,Types_of_Junction,unknown,0.013422818791946308,0.0410958904109589
+random_oversampling,conservative,Serious Injury,Types_of_Junction,o shape,0.006711409395973154,0.0136986301369863
+random_oversampling,conservative,Serious Injury,Types_of_Junction,t shape,0.006711409395973154,0.0
+random_oversampling,conservative,Serious Injury,Road_surface_type,asphalt roads,0.9530201342281879,0.9863013698630136
+random_oversampling,conservative,Serious Injury,Road_surface_type,earth roads,0.020134228187919462,0.0136986301369863
+random_oversampling,conservative,Serious Injury,Road_surface_type,gravel roads,0.013422818791946308,0.0
+random_oversampling,conservative,Serious Injury,Road_surface_type,other,0.006711409395973154,0.0
+random_oversampling,conservative,Serious Injury,Road_surface_type,<missing>,0.006711409395973154,0.0
+random_oversampling,conservative,Serious Injury,Road_surface_conditions,dry,0.7919463087248322,0.7808219178082192
+random_oversampling,conservative,Serious Injury,Road_surface_conditions,wet or damp,0.2080536912751678,0.2191780821917808
+random_oversampling,conservative,Serious Injury,Light_conditions,daylight,0.7181208053691275,0.8493150684931506
+random_oversampling,conservative,Serious Injury,Light_conditions,darkness - lights lit,0.2483221476510067,0.136986301369863
+random_oversampling,conservative,Serious Injury,Light_conditions,darkness - no lighting,0.026845637583892617,0.0136986301369863
+random_oversampling,conservative,Serious Injury,Light_conditions,darkness - lights unlit,0.006711409395973154,0.0
+random_oversampling,conservative,Serious Injury,Weather_conditions,normal,0.8590604026845637,0.863013698630137
+random_oversampling,conservative,Serious Injury,Weather_conditions,raining,0.09395973154362416,0.0821917808219178
+random_oversampling,conservative,Serious Injury,Weather_conditions,unknown,0.040268456375838924,0.0547945205479452
+random_oversampling,conservative,Serious Injury,Weather_conditions,windy,0.006711409395973154,0.0
+random_oversampling,conservative,Serious Injury,Type_of_collision,vehicle with vehicle collision,0.5973154362416108,0.6027397260273972
+random_oversampling,conservative,Serious Injury,Type_of_collision,collision with roadside objects,0.16778523489932887,0.1506849315068493
+random_oversampling,conservative,Serious Injury,Type_of_collision,collision with pedestrians,0.14093959731543623,0.1232876712328767
+random_oversampling,conservative,Serious Injury,Type_of_collision,rollover,0.04697986577181208,0.0821917808219178
+random_oversampling,conservative,Serious Injury,Type_of_collision,collision with animals,0.020134228187919462,0.0136986301369863
+random_oversampling,conservative,Serious Injury,Type_of_collision,<missing>,0.013422818791946308,0.0136986301369863
+random_oversampling,conservative,Serious Injury,Type_of_collision,with train,0.006711409395973154,0.0
+random_oversampling,conservative,Serious Injury,Type_of_collision,collision with roadside-parked vehicles,0.006711409395973154,0.0136986301369863
+random_oversampling,conservative,Serious Injury,Number_of_vehicles_involved,2.0,0.5369127516778524,0.5205479452054794
+random_oversampling,conservative,Serious Injury,Number_of_vehicles_involved,1.0,0.33557046979865773,0.3424657534246575
+random_oversampling,conservative,Serious Injury,Number_of_vehicles_involved,3.0,0.10738255033557047,0.0958904109589041
+random_oversampling,conservative,Serious Injury,Number_of_vehicles_involved,4.0,0.013422818791946308,0.0410958904109589
+random_oversampling,conservative,Serious Injury,Number_of_vehicles_involved,6.0,0.006711409395973154,0.0
+random_oversampling,conservative,Fatal Injury,hour,17.0,0.23076923076923078,0.15625
+random_oversampling,conservative,Fatal Injury,hour,16.0,0.15384615384615385,0.15625
+random_oversampling,conservative,Fatal Injury,hour,9.0,0.07692307692307693,0.15625
+random_oversampling,conservative,Fatal Injury,hour,19.0,0.07692307692307693,0.09375
+random_oversampling,conservative,Fatal Injury,hour,6.0,0.07692307692307693,0.0
+random_oversampling,conservative,Fatal Injury,hour,11.0,0.07692307692307693,0.0
+random_oversampling,conservative,Fatal Injury,hour,13.0,0.07692307692307693,0.15625
+random_oversampling,conservative,Fatal Injury,hour,1.0,0.07692307692307693,0.15625
+random_oversampling,conservative,Fatal Injury,hour,4.0,0.07692307692307693,0.09375
+random_oversampling,conservative,Fatal Injury,hour,18.0,0.07692307692307693,0.03125
+random_oversampling,conservative,Fatal Injury,Day_of_week,thursday,0.3076923076923077,0.21875
+random_oversampling,conservative,Fatal Injury,Day_of_week,friday,0.23076923076923078,0.3125
+random_oversampling,conservative,Fatal Injury,Day_of_week,wednesday,0.15384615384615385,0.125
+random_oversampling,conservative,Fatal Injury,Day_of_week,monday,0.07692307692307693,0.15625
+random_oversampling,conservative,Fatal Injury,Day_of_week,sunday,0.07692307692307693,0.0
+random_oversampling,conservative,Fatal Injury,Day_of_week,saturday,0.07692307692307693,0.15625
+random_oversampling,conservative,Fatal Injury,Day_of_week,tuesday,0.07692307692307693,0.03125
+random_oversampling,conservative,Fatal Injury,Age_band_of_driver,31-50,0.38461538461538464,0.4375
+random_oversampling,conservative,Fatal Injury,Age_band_of_driver,18-30,0.3076923076923077,0.28125
+random_oversampling,conservative,Fatal Injury,Age_band_of_driver,over 51,0.23076923076923078,0.1875
+random_oversampling,conservative,Fatal Injury,Age_band_of_driver,under 18,0.07692307692307693,0.09375
+random_oversampling,conservative,Fatal Injury,Sex_of_driver,male,1.0,1.0
+random_oversampling,conservative,Fatal Injury,Educational_level,junior high school,0.8461538461538461,0.8125
+random_oversampling,conservative,Fatal Injury,Educational_level,high school,0.07692307692307693,0.03125
+random_oversampling,conservative,Fatal Injury,Educational_level,elementary school,0.07692307692307693,0.15625
+random_oversampling,conservative,Fatal Injury,Vehicle_driver_relation,employee,0.7692307692307693,0.78125
+random_oversampling,conservative,Fatal Injury,Vehicle_driver_relation,owner,0.23076923076923078,0.21875
+random_oversampling,conservative,Fatal Injury,Driving_experience,2-5yr,0.38461538461538464,0.625
+random_oversampling,conservative,Fatal Injury,Driving_experience,1-2yr,0.3076923076923077,0.21875
+random_oversampling,conservative,Fatal Injury,Driving_experience,5-10yr,0.23076923076923078,0.15625
+random_oversampling,conservative,Fatal Injury,Driving_experience,above 10yr,0.07692307692307693,0.0
+random_oversampling,conservative,Fatal Injury,Type_of_vehicle,automobile,0.23076923076923078,0.28125
+random_oversampling,conservative,Fatal Injury,Type_of_vehicle,lorry (41?100q),0.23076923076923078,0.1875
+random_oversampling,conservative,Fatal Injury,Type_of_vehicle,stationwagen,0.07692307692307693,0.03125
+random_oversampling,conservative,Fatal Injury,Type_of_vehicle,public (12 seats),0.07692307692307693,0.0
+random_oversampling,conservative,Fatal Injury,Type_of_vehicle,pick up upto 10q,0.07692307692307693,0.0
+random_oversampling,conservative,Fatal Injury,Type_of_vehicle,public (13?45 seats),0.07692307692307693,0.15625
+random_oversampling,conservative,Fatal Injury,Type_of_vehicle,special vehicle,0.07692307692307693,0.15625
+random_oversampling,conservative,Fatal Injury,Type_of_vehicle,<missing>,0.07692307692307693,0.125
+random_oversampling,conservative,Fatal Injury,Type_of_vehicle,other,0.07692307692307693,0.0625
+random_oversampling,conservative,Fatal Injury,Owner_of_vehicle,owner,0.7692307692307693,0.65625
+random_oversampling,conservative,Fatal Injury,Owner_of_vehicle,governmental,0.15384615384615385,0.1875
+random_oversampling,conservative,Fatal Injury,Owner_of_vehicle,<missing>,0.07692307692307693,0.15625
+random_oversampling,conservative,Fatal Injury,Service_year_of_vehicle,<missing>,0.23076923076923078,0.25
+random_oversampling,conservative,Fatal Injury,Service_year_of_vehicle,2-5yr,0.15384615384615385,0.0625
+random_oversampling,conservative,Fatal Injury,Service_year_of_vehicle,unknown,0.15384615384615385,0.15625
+random_oversampling,conservative,Fatal Injury,Service_year_of_vehicle,1-2yr,0.15384615384615385,0.1875
+random_oversampling,conservative,Fatal Injury,Service_year_of_vehicle,above 10yr,0.15384615384615385,0.15625
+random_oversampling,conservative,Fatal Injury,Service_year_of_vehicle,5-10yr,0.07692307692307693,0.125
+random_oversampling,conservative,Fatal Injury,Service_year_of_vehicle,below 1yr,0.07692307692307693,0.0625
+random_oversampling,conservative,Fatal Injury,Area_accident_occured,other,0.38461538461538464,0.5
+random_oversampling,conservative,Fatal Injury,Area_accident_occured,residential areas,0.3076923076923077,0.21875
+random_oversampling,conservative,Fatal Injury,Area_accident_occured,recreational areas,0.15384615384615385,0.0625
+random_oversampling,conservative,Fatal Injury,Area_accident_occured,unknown,0.07692307692307693,0.15625
+random_oversampling,conservative,Fatal Injury,Area_accident_occured,office areas,0.07692307692307693,0.0625
+random_oversampling,conservative,Fatal Injury,Lanes_or_Medians,two-way (divided with broken lines road marking),0.46153846153846156,0.59375
+random_oversampling,conservative,Fatal Injury,Lanes_or_Medians,undivided two way,0.3076923076923077,0.15625
+random_oversampling,conservative,Fatal Injury,Lanes_or_Medians,other,0.15384615384615385,0.25
+random_oversampling,conservative,Fatal Injury,Lanes_or_Medians,<missing>,0.07692307692307693,0.0
+random_oversampling,conservative,Fatal Injury,Road_allignment,tangent road with flat terrain,1.0,1.0
+random_oversampling,conservative,Fatal Injury,Types_of_Junction,no junction,0.6153846153846154,0.5625
+random_oversampling,conservative,Fatal Injury,Types_of_Junction,y shape,0.23076923076923078,0.25
+random_oversampling,conservative,Fatal Injury,Types_of_Junction,<missing>,0.15384615384615385,0.1875
+random_oversampling,conservative,Fatal Injury,Road_surface_type,asphalt roads,0.9230769230769231,0.96875
+random_oversampling,conservative,Fatal Injury,Road_surface_type,<missing>,0.07692307692307693,0.03125
+random_oversampling,conservative,Fatal Injury,Road_surface_conditions,dry,0.7692307692307693,0.84375
+random_oversampling,conservative,Fatal Injury,Road_surface_conditions,wet or damp,0.23076923076923078,0.15625
+random_oversampling,conservative,Fatal Injury,Light_conditions,daylight,0.6923076923076923,0.625
+random_oversampling,conservative,Fatal Injury,Light_conditions,darkness - lights lit,0.3076923076923077,0.375
+random_oversampling,conservative,Fatal Injury,Weather_conditions,normal,0.8461538461538461,0.9375
+random_oversampling,conservative,Fatal Injury,Weather_conditions,raining,0.15384615384615385,0.0625
+random_oversampling,conservative,Fatal Injury,Type_of_collision,vehicle with vehicle collision,0.6153846153846154,0.8125
+random_oversampling,conservative,Fatal Injury,Type_of_collision,collision with roadside objects,0.23076923076923078,0.15625
+random_oversampling,conservative,Fatal Injury,Type_of_collision,collision with pedestrians,0.15384615384615385,0.03125
+random_oversampling,conservative,Fatal Injury,Number_of_vehicles_involved,2.0,0.5384615384615384,0.3125
+random_oversampling,conservative,Fatal Injury,Number_of_vehicles_involved,3.0,0.23076923076923078,0.375
+random_oversampling,conservative,Fatal Injury,Number_of_vehicles_involved,1.0,0.23076923076923078,0.3125
+random_oversampling,fully_balanced,Serious Injury,hour,15.0,0.10067114093959731,0.09201623815967523
+random_oversampling,fully_balanced,Serious Injury,hour,20.0,0.09395973154362416,0.08254397834912043
+random_oversampling,fully_balanced,Serious Injury,hour,19.0,0.08053691275167785,0.08119079837618404
+random_oversampling,fully_balanced,Serious Injury,hour,9.0,0.0738255033557047,0.07983761840324763
+random_oversampling,fully_balanced,Serious Injury,hour,16.0,0.06040268456375839,0.07577807848443843
+random_oversampling,fully_balanced,Serious Injury,hour,17.0,0.053691275167785234,0.06224627875507442
+random_oversampling,fully_balanced,Serious Injury,hour,22.0,0.053691275167785234,0.05412719891745602
+random_oversampling,fully_balanced,Serious Injury,hour,12.0,0.053691275167785234,0.05412719891745602
+random_oversampling,fully_balanced,Serious Injury,hour,18.0,0.053691275167785234,0.04871447902571042
+random_oversampling,fully_balanced,Serious Injury,hour,23.0,0.04697986577181208,0.04871447902571042
+random_oversampling,fully_balanced,Serious Injury,hour,8.0,0.04697986577181208,0.037889039242219216
+random_oversampling,fully_balanced,Serious Injury,hour,14.0,0.040268456375838924,0.04059539918809202
+random_oversampling,fully_balanced,Serious Injury,hour,13.0,0.040268456375838924,0.04871447902571042
+random_oversampling,fully_balanced,Serious Injury,hour,11.0,0.040268456375838924,0.04194857916102842
+random_oversampling,fully_balanced,Serious Injury,hour,10.0,0.03355704697986577,0.02435723951285521
+random_oversampling,fully_balanced,Serious Injury,hour,0.0,0.026845637583892617,0.02029769959404601
+random_oversampling,fully_balanced,Serious Injury,hour,6.0,0.026845637583892617,0.02571041948579161
+random_oversampling,fully_balanced,Serious Injury,hour,21.0,0.020134228187919462,0.02706359945872801
+random_oversampling,fully_balanced,Serious Injury,hour,4.0,0.020134228187919462,0.02165087956698241
+random_oversampling,fully_balanced,Serious Injury,hour,7.0,0.013422818791946308,0.013531799729364006
+random_oversampling,fully_balanced,Serious Injury,hour,3.0,0.006711409395973154,0.006765899864682003
+random_oversampling,fully_balanced,Serious Injury,hour,1.0,0.006711409395973154,0.006765899864682003
+random_oversampling,fully_balanced,Serious Injury,hour,5.0,0.006711409395973154,0.005412719891745603
+random_oversampling,fully_balanced,Serious Injury,Day_of_week,friday,0.21476510067114093,0.2395128552097429
+random_oversampling,fully_balanced,Serious Injury,Day_of_week,thursday,0.174496644295302,0.17320703653585928
+random_oversampling,fully_balanced,Serious Injury,Day_of_week,saturday,0.14093959731543623,0.13125845737483086
+random_oversampling,fully_balanced,Serious Injury,Day_of_week,wednesday,0.12751677852348994,0.13802435723951287
+random_oversampling,fully_balanced,Serious Injury,Day_of_week,tuesday,0.12080536912751678,0.10825439783491204
+random_oversampling,fully_balanced,Serious Injury,Day_of_week,monday,0.11409395973154363,0.11231393775372124
+random_oversampling,fully_balanced,Serious Injury,Day_of_week,sunday,0.10738255033557047,0.09742895805142084
+random_oversampling,fully_balanced,Serious Injury,Age_band_of_driver,18-30,0.38926174496644295,0.34641407307171856
+random_oversampling,fully_balanced,Serious Injury,Age_band_of_driver,31-50,0.2953020134228188,0.33152909336941816
+random_oversampling,fully_balanced,Serious Injury,Age_band_of_driver,under 18,0.11409395973154363,0.12313937753721245
+random_oversampling,fully_balanced,Serious Injury,Age_band_of_driver,over 51,0.10738255033557047,0.09607577807848444
+random_oversampling,fully_balanced,Serious Injury,Age_band_of_driver,unknown,0.09395973154362416,0.10284167794316644
+random_oversampling,fully_balanced,Serious Injury,Sex_of_driver,male,0.912751677852349,0.9106901217861976
+random_oversampling,fully_balanced,Serious Injury,Sex_of_driver,female,0.08053691275167785,0.08254397834912043
+random_oversampling,fully_balanced,Serious Injury,Sex_of_driver,unknown,0.006711409395973154,0.006765899864682003
+random_oversampling,fully_balanced,Serious Injury,Educational_level,junior high school,0.610738255033557,0.645466847090663
+random_oversampling,fully_balanced,Serious Injury,Educational_level,elementary school,0.18120805369127516,0.15155615696887687
+random_oversampling,fully_balanced,Serious Injury,Educational_level,high school,0.10067114093959731,0.09336941813261164
+random_oversampling,fully_balanced,Serious Injury,Educational_level,<missing>,0.04697986577181208,0.04330175913396482
+random_oversampling,fully_balanced,Serious Injury,Educational_level,writing & reading,0.026845637583892617,0.02165087956698241
+random_oversampling,fully_balanced,Serious Injury,Educational_level,above high school,0.020134228187919462,0.029769959404600813
+random_oversampling,fully_balanced,Serious Injury,Educational_level,unknown,0.013422818791946308,0.014884979702300407
+random_oversampling,fully_balanced,Serious Injury,Vehicle_driver_relation,employee,0.7651006711409396,0.7889039242219216
+random_oversampling,fully_balanced,Serious Injury,Vehicle_driver_relation,owner,0.18791946308724833,0.17050067658998647
+random_oversampling,fully_balanced,Serious Injury,Vehicle_driver_relation,<missing>,0.040268456375838924,0.03382949932341001
+random_oversampling,fully_balanced,Serious Injury,Vehicle_driver_relation,other,0.006711409395973154,0.006765899864682003
+random_oversampling,fully_balanced,Serious Injury,Driving_experience,5-10yr,0.26174496644295303,0.2516914749661705
+random_oversampling,fully_balanced,Serious Injury,Driving_experience,2-5yr,0.2550335570469799,0.2219215155615697
+random_oversampling,fully_balanced,Serious Injury,Driving_experience,1-2yr,0.1476510067114094,0.16102841677943167
+random_oversampling,fully_balanced,Serious Injury,Driving_experience,above 10yr,0.1342281879194631,0.15426251691474965
+random_oversampling,fully_balanced,Serious Injury,Driving_experience,below 1yr,0.1342281879194631,0.13261163734776726
+random_oversampling,fully_balanced,Serious Injury,Driving_experience,<missing>,0.053691275167785234,0.06089309878213803
+random_oversampling,fully_balanced,Serious Injury,Driving_experience,no licence,0.006711409395973154,0.006765899864682003
+random_oversampling,fully_balanced,Serious Injury,Driving_experience,unknown,0.006711409395973154,0.010825439783491205
+random_oversampling,fully_balanced,Serious Injury,Type_of_vehicle,automobile,0.30201342281879195,0.2855209742895805
+random_oversampling,fully_balanced,Serious Injury,Type_of_vehicle,lorry (41?100q),0.18120805369127516,0.18944519621109607
+random_oversampling,fully_balanced,Serious Injury,Type_of_vehicle,other,0.10067114093959731,0.08389715832205684
+random_oversampling,fully_balanced,Serious Injury,Type_of_vehicle,pick up upto 10q,0.087248322147651,0.09472259810554803
+random_oversampling,fully_balanced,Serious Injury,Type_of_vehicle,<missing>,0.08053691275167785,0.08254397834912043
+random_oversampling,fully_balanced,Serious Injury,Type_of_vehicle,lorry (11?40q),0.06711409395973154,0.07577807848443843
+random_oversampling,fully_balanced,Serious Injury,Type_of_vehicle,public (12 seats),0.040268456375838924,0.036535859269282815
+random_oversampling,fully_balanced,Serious Injury,Type_of_vehicle,stationwagen,0.040268456375838924,0.036535859269282815
+random_oversampling,fully_balanced,Serious Injury,Type_of_vehicle,long lorry,0.026845637583892617,0.02435723951285521
+random_oversampling,fully_balanced,Serious Injury,Type_of_vehicle,public (> 45 seats),0.026845637583892617,0.03382949932341001
+random_oversampling,fully_balanced,Serious Injury,Type_of_vehicle,public (13?45 seats),0.020134228187919462,0.02029769959404601
+random_oversampling,fully_balanced,Serious Injury,Type_of_vehicle,taxi,0.013422818791946308,0.014884979702300407
+random_oversampling,fully_balanced,Serious Injury,Type_of_vehicle,special vehicle,0.006711409395973154,0.006765899864682003
+random_oversampling,fully_balanced,Serious Injury,Type_of_vehicle,motorcycle,0.006711409395973154,0.014884979702300407
+random_oversampling,fully_balanced,Serious Injury,Owner_of_vehicle,owner,0.8456375838926175,0.8443843031123139
+random_oversampling,fully_balanced,Serious Injury,Owner_of_vehicle,governmental,0.087248322147651,0.08660351826792964
+random_oversampling,fully_balanced,Serious Injury,Owner_of_vehicle,<missing>,0.040268456375838924,0.03924221921515562
+random_oversampling,fully_balanced,Serious Injury,Owner_of_vehicle,organization,0.026845637583892617,0.029769959404600813
+random_oversampling,fully_balanced,Serious Injury,Service_year_of_vehicle,<missing>,0.2953020134228188,0.29905277401894453
+random_oversampling,fully_balanced,Serious Injury,Service_year_of_vehicle,unknown,0.2483221476510067,0.2489851150202977
+random_oversampling,fully_balanced,Serious Injury,Service_year_of_vehicle,2-5yr,0.14093959731543623,0.12584573748308525
+random_oversampling,fully_balanced,Serious Injury,Service_year_of_vehicle,5-10yr,0.1342281879194631,0.14208389715832206
+random_oversampling,fully_balanced,Serious Injury,Service_year_of_vehicle,above 10yr,0.11409395973154363,0.11637347767253045
+random_oversampling,fully_balanced,Serious Injury,Service_year_of_vehicle,1-2yr,0.040268456375838924,0.04736129905277402
+random_oversampling,fully_balanced,Serious Injury,Service_year_of_vehicle,below 1yr,0.026845637583892617,0.02029769959404601
+random_oversampling,fully_balanced,Serious Injury,Area_accident_occured,office areas,0.31543624161073824,0.3044654939106901
+random_oversampling,fully_balanced,Serious Injury,Area_accident_occured,other,0.28859060402684567,0.26116373477672533
+random_oversampling,fully_balanced,Serious Injury,Area_accident_occured,residential areas,0.12751677852348994,0.14343707713125844
+random_oversampling,fully_balanced,Serious Injury,Area_accident_occured,church areas,0.087248322147651,0.10013531799729364
+random_oversampling,fully_balanced,Serious Injury,Area_accident_occured,school areas,0.0738255033557047,0.08525033829499323
+random_oversampling,fully_balanced,Serious Injury,Area_accident_occured,outside rural areas,0.03355704697986577,0.036535859269282815
+random_oversampling,fully_balanced,Serious Injury,Area_accident_occured,<missing>,0.03355704697986577,0.03382949932341001
+random_oversampling,fully_balanced,Serious Injury,Area_accident_occured,industrial areas,0.020134228187919462,0.014884979702300407
+random_oversampling,fully_balanced,Serious Injury,Area_accident_occured,recreational areas,0.013422818791946308,0.014884979702300407
+random_oversampling,fully_balanced,Serious Injury,Area_accident_occured,hospital areas,0.006711409395973154,0.005412719891745603
+random_oversampling,fully_balanced,Serious Injury,Lanes_or_Medians,two-way (divided with broken lines road marking),0.38926174496644295,0.35994587280108253
+random_oversampling,fully_balanced,Serious Injury,Lanes_or_Medians,undivided two way,0.2550335570469799,0.2476319350473613
+random_oversampling,fully_balanced,Serious Injury,Lanes_or_Medians,other,0.1610738255033557,0.17591339648173207
+random_oversampling,fully_balanced,Serious Injury,Lanes_or_Medians,double carriageway (median),0.087248322147651,0.10148849797023005
+random_oversampling,fully_balanced,Serious Injury,Lanes_or_Medians,one way,0.053691275167785234,0.05412719891745602
+random_oversampling,fully_balanced,Serious Injury,Lanes_or_Medians,<missing>,0.020134228187919462,0.016238159675236806
+random_oversampling,fully_balanced,Serious Injury,Lanes_or_Medians,two-way (divided with solid lines road marking),0.020134228187919462,0.02435723951285521
+random_oversampling,fully_balanced,Serious Injury,Lanes_or_Medians,unknown,0.013422818791946308,0.02029769959404601
+random_oversampling,fully_balanced,Serious Injury,Road_allignment,tangent road with flat terrain,0.8456375838926175,0.8403247631935047
+random_oversampling,fully_balanced,Serious Injury,Road_allignment,steep grade downward with mountainous terrain,0.04697986577181208,0.056833558863328824
+random_oversampling,fully_balanced,Serious Injury,Road_allignment,tangent road with mild grade and flat terrain,0.040268456375838924,0.03247631935047361
+random_oversampling,fully_balanced,Serious Injury,Road_allignment,tangent road with mountainous terrain and,0.040268456375838924,0.04330175913396482
+random_oversampling,fully_balanced,Serious Injury,Road_allignment,sharp reverse curve,0.013422818791946308,0.016238159675236806
+random_oversampling,fully_balanced,Serious Injury,Road_allignment,escarpments,0.006711409395973154,0.006765899864682003
+random_oversampling,fully_balanced,Serious Injury,Road_allignment,<missing>,0.006711409395973154,0.0040595399188092015
+random_oversampling,fully_balanced,Serious Injury,Types_of_Junction,no junction,0.436241610738255,0.42354533152909335
+random_oversampling,fully_balanced,Serious Injury,Types_of_Junction,y shape,0.2550335570469799,0.2584573748308525
+random_oversampling,fully_balanced,Serious Injury,Types_of_Junction,crossing,0.12751677852348994,0.11637347767253045
+random_oversampling,fully_balanced,Serious Injury,Types_of_Junction,<missing>,0.11409395973154363,0.12584573748308525
+random_oversampling,fully_balanced,Serious Injury,Types_of_Junction,other,0.040268456375838924,0.05412719891745602
+random_oversampling,fully_balanced,Serious Injury,Types_of_Junction,unknown,0.013422818791946308,0.010825439783491205
+random_oversampling,fully_balanced,Serious Injury,Types_of_Junction,o shape,0.006711409395973154,0.0040595399188092015
+random_oversampling,fully_balanced,Serious Injury,Types_of_Junction,t shape,0.006711409395973154,0.006765899864682003
+random_oversampling,fully_balanced,Serious Injury,Road_surface_type,asphalt roads,0.9530201342281879,0.9539918809201624
+random_oversampling,fully_balanced,Serious Injury,Road_surface_type,earth roads,0.020134228187919462,0.013531799729364006
+random_oversampling,fully_balanced,Serious Injury,Road_surface_type,gravel roads,0.013422818791946308,0.010825439783491205
+random_oversampling,fully_balanced,Serious Injury,Road_surface_type,other,0.006711409395973154,0.010825439783491205
+random_oversampling,fully_balanced,Serious Injury,Road_surface_type,<missing>,0.006711409395973154,0.010825439783491205
+random_oversampling,fully_balanced,Serious Injury,Road_surface_conditions,dry,0.7919463087248322,0.7807848443843031
+random_oversampling,fully_balanced,Serious Injury,Road_surface_conditions,wet or damp,0.2080536912751678,0.21921515561569688
+random_oversampling,fully_balanced,Serious Injury,Light_conditions,daylight,0.7181208053691275,0.7334235453315291
+random_oversampling,fully_balanced,Serious Injury,Light_conditions,darkness - lights lit,0.2483221476510067,0.2313937753721245
+random_oversampling,fully_balanced,Serious Injury,Light_conditions,darkness - no lighting,0.026845637583892617,0.029769959404600813
+random_oversampling,fully_balanced,Serious Injury,Light_conditions,darkness - lights unlit,0.006711409395973154,0.005412719891745603
+random_oversampling,fully_balanced,Serious Injury,Weather_conditions,normal,0.8590604026845637,0.8457374830852503
+random_oversampling,fully_balanced,Serious Injury,Weather_conditions,raining,0.09395973154362416,0.10419485791610285
+random_oversampling,fully_balanced,Serious Injury,Weather_conditions,unknown,0.040268456375838924,0.044654939106901215
+random_oversampling,fully_balanced,Serious Injury,Weather_conditions,windy,0.006711409395973154,0.005412719891745603
+random_oversampling,fully_balanced,Serious Injury,Type_of_collision,vehicle with vehicle collision,0.5973154362416108,0.5764546684709067
+random_oversampling,fully_balanced,Serious Injury,Type_of_collision,collision with roadside objects,0.16778523489932887,0.15967523680649526
+random_oversampling,fully_balanced,Serious Injury,Type_of_collision,collision with pedestrians,0.14093959731543623,0.14884979702300405
+random_oversampling,fully_balanced,Serious Injury,Type_of_collision,rollover,0.04697986577181208,0.05142083897158322
+random_oversampling,fully_balanced,Serious Injury,Type_of_collision,collision with animals,0.020134228187919462,0.02571041948579161
+random_oversampling,fully_balanced,Serious Injury,Type_of_collision,<missing>,0.013422818791946308,0.02435723951285521
+random_oversampling,fully_balanced,Serious Injury,Type_of_collision,with train,0.006711409395973154,0.006765899864682003
+random_oversampling,fully_balanced,Serious Injury,Type_of_collision,collision with roadside-parked vehicles,0.006711409395973154,0.006765899864682003
+random_oversampling,fully_balanced,Serious Injury,Number_of_vehicles_involved,2.0,0.5369127516778524,0.5196211096075778
+random_oversampling,fully_balanced,Serious Injury,Number_of_vehicles_involved,1.0,0.33557046979865773,0.3572395128552097
+random_oversampling,fully_balanced,Serious Injury,Number_of_vehicles_involved,3.0,0.10738255033557047,0.10013531799729364
+random_oversampling,fully_balanced,Serious Injury,Number_of_vehicles_involved,4.0,0.013422818791946308,0.017591339648173207
+random_oversampling,fully_balanced,Serious Injury,Number_of_vehicles_involved,6.0,0.006711409395973154,0.005412719891745603
+random_oversampling,fully_balanced,Fatal Injury,hour,17.0,0.23076923076923078,0.2342857142857143
+random_oversampling,fully_balanced,Fatal Injury,hour,16.0,0.15384615384615385,0.15771428571428572
+random_oversampling,fully_balanced,Fatal Injury,hour,9.0,0.07692307692307693,0.08342857142857144
+random_oversampling,fully_balanced,Fatal Injury,hour,19.0,0.07692307692307693,0.07885714285714286
+random_oversampling,fully_balanced,Fatal Injury,hour,6.0,0.07692307692307693,0.06514285714285714
+random_oversampling,fully_balanced,Fatal Injury,hour,11.0,0.07692307692307693,0.07542857142857143
+random_oversampling,fully_balanced,Fatal Injury,hour,13.0,0.07692307692307693,0.07428571428571429
+random_oversampling,fully_balanced,Fatal Injury,hour,1.0,0.07692307692307693,0.09142857142857143
+random_oversampling,fully_balanced,Fatal Injury,hour,4.0,0.07692307692307693,0.060571428571428575
+random_oversampling,fully_balanced,Fatal Injury,hour,18.0,0.07692307692307693,0.07885714285714286
+random_oversampling,fully_balanced,Fatal Injury,Day_of_week,thursday,0.3076923076923077,0.32
+random_oversampling,fully_balanced,Fatal Injury,Day_of_week,friday,0.23076923076923078,0.2102857142857143
+random_oversampling,fully_balanced,Fatal Injury,Day_of_week,wednesday,0.15384615384615385,0.14057142857142857
+random_oversampling,fully_balanced,Fatal Injury,Day_of_week,monday,0.07692307692307693,0.08342857142857144
+random_oversampling,fully_balanced,Fatal Injury,Day_of_week,sunday,0.07692307692307693,0.07542857142857143
+random_oversampling,fully_balanced,Fatal Injury,Day_of_week,saturday,0.07692307692307693,0.09142857142857143
+random_oversampling,fully_balanced,Fatal Injury,Day_of_week,tuesday,0.07692307692307693,0.07885714285714286
+random_oversampling,fully_balanced,Fatal Injury,Age_band_of_driver,31-50,0.38461538461538464,0.38057142857142856
+random_oversampling,fully_balanced,Fatal Injury,Age_band_of_driver,18-30,0.3076923076923077,0.304
+random_oversampling,fully_balanced,Fatal Injury,Age_band_of_driver,over 51,0.23076923076923078,0.23657142857142857
+random_oversampling,fully_balanced,Fatal Injury,Age_band_of_driver,under 18,0.07692307692307693,0.07885714285714286
+random_oversampling,fully_balanced,Fatal Injury,Sex_of_driver,male,1.0,1.0
+random_oversampling,fully_balanced,Fatal Injury,Educational_level,junior high school,0.8461538461538461,0.8434285714285714
+random_oversampling,fully_balanced,Fatal Injury,Educational_level,high school,0.07692307692307693,0.08228571428571428
+random_oversampling,fully_balanced,Fatal Injury,Educational_level,elementary school,0.07692307692307693,0.07428571428571429
+random_oversampling,fully_balanced,Fatal Injury,Vehicle_driver_relation,employee,0.7692307692307693,0.7702857142857142
+random_oversampling,fully_balanced,Fatal Injury,Vehicle_driver_relation,owner,0.23076923076923078,0.2297142857142857
+random_oversampling,fully_balanced,Fatal Injury,Driving_experience,2-5yr,0.38461538461538464,0.40685714285714286
+random_oversampling,fully_balanced,Fatal Injury,Driving_experience,1-2yr,0.3076923076923077,0.31657142857142856
+random_oversampling,fully_balanced,Fatal Injury,Driving_experience,5-10yr,0.23076923076923078,0.21142857142857144
+random_oversampling,fully_balanced,Fatal Injury,Driving_experience,above 10yr,0.07692307692307693,0.06514285714285714
+random_oversampling,fully_balanced,Fatal Injury,Type_of_vehicle,automobile,0.23076923076923078,0.24457142857142858
+random_oversampling,fully_balanced,Fatal Injury,Type_of_vehicle,lorry (41?100q),0.23076923076923078,0.21485714285714286
+random_oversampling,fully_balanced,Fatal Injury,Type_of_vehicle,stationwagen,0.07692307692307693,0.07657142857142857
+random_oversampling,fully_balanced,Fatal Injury,Type_of_vehicle,public (12 seats),0.07692307692307693,0.07542857142857143
+random_oversampling,fully_balanced,Fatal Injury,Type_of_vehicle,pick up upto 10q,0.07692307692307693,0.06514285714285714
+random_oversampling,fully_balanced,Fatal Injury,Type_of_vehicle,public (13?45 seats),0.07692307692307693,0.07428571428571429
+random_oversampling,fully_balanced,Fatal Injury,Type_of_vehicle,special vehicle,0.07692307692307693,0.09142857142857143
+random_oversampling,fully_balanced,Fatal Injury,Type_of_vehicle,<missing>,0.07692307692307693,0.07542857142857143
+random_oversampling,fully_balanced,Fatal Injury,Type_of_vehicle,other,0.07692307692307693,0.08228571428571428
+random_oversampling,fully_balanced,Fatal Injury,Owner_of_vehicle,owner,0.7692307692307693,0.7554285714285714
+random_oversampling,fully_balanced,Fatal Injury,Owner_of_vehicle,governmental,0.15384615384615385,0.1702857142857143
+random_oversampling,fully_balanced,Fatal Injury,Owner_of_vehicle,<missing>,0.07692307692307693,0.07428571428571429
+random_oversampling,fully_balanced,Fatal Injury,Service_year_of_vehicle,<missing>,0.23076923076923078,0.232
+random_oversampling,fully_balanced,Fatal Injury,Service_year_of_vehicle,2-5yr,0.15384615384615385,0.15542857142857142
+random_oversampling,fully_balanced,Fatal Injury,Service_year_of_vehicle,unknown,0.15384615384615385,0.15885714285714286
+random_oversampling,fully_balanced,Fatal Injury,Service_year_of_vehicle,1-2yr,0.15384615384615385,0.13942857142857143
+random_oversampling,fully_balanced,Fatal Injury,Service_year_of_vehicle,above 10yr,0.15384615384615385,0.15657142857142858
+random_oversampling,fully_balanced,Fatal Injury,Service_year_of_vehicle,5-10yr,0.07692307692307693,0.07542857142857143
+random_oversampling,fully_balanced,Fatal Injury,Service_year_of_vehicle,below 1yr,0.07692307692307693,0.08228571428571428
+random_oversampling,fully_balanced,Fatal Injury,Area_accident_occured,other,0.38461538461538464,0.38285714285714284
+random_oversampling,fully_balanced,Fatal Injury,Area_accident_occured,residential areas,0.3076923076923077,0.3062857142857143
+random_oversampling,fully_balanced,Fatal Injury,Area_accident_occured,recreational areas,0.15384615384615385,0.16114285714285714
+random_oversampling,fully_balanced,Fatal Injury,Area_accident_occured,unknown,0.07692307692307693,0.07428571428571429
+random_oversampling,fully_balanced,Fatal Injury,Area_accident_occured,office areas,0.07692307692307693,0.07542857142857143
+random_oversampling,fully_balanced,Fatal Injury,Lanes_or_Medians,two-way (divided with broken lines road marking),0.46153846153846156,0.4868571428571429
+random_oversampling,fully_balanced,Fatal Injury,Lanes_or_Medians,undivided two way,0.3076923076923077,0.2948571428571429
+random_oversampling,fully_balanced,Fatal Injury,Lanes_or_Medians,other,0.15384615384615385,0.15314285714285714
+random_oversampling,fully_balanced,Fatal Injury,Lanes_or_Medians,<missing>,0.07692307692307693,0.06514285714285714
+random_oversampling,fully_balanced,Fatal Injury,Road_allignment,tangent road with flat terrain,1.0,1.0
+random_oversampling,fully_balanced,Fatal Injury,Types_of_Junction,no junction,0.6153846153846154,0.6274285714285714
+random_oversampling,fully_balanced,Fatal Injury,Types_of_Junction,y shape,0.23076923076923078,0.22171428571428572
+random_oversampling,fully_balanced,Fatal Injury,Types_of_Junction,<missing>,0.15384615384615385,0.15085714285714286
+random_oversampling,fully_balanced,Fatal Injury,Road_surface_type,asphalt roads,0.9230769230769231,0.9211428571428572
+random_oversampling,fully_balanced,Fatal Injury,Road_surface_type,<missing>,0.07692307692307693,0.07885714285714286
+random_oversampling,fully_balanced,Fatal Injury,Road_surface_conditions,dry,0.7692307692307693,0.76
+random_oversampling,fully_balanced,Fatal Injury,Road_surface_conditions,wet or damp,0.23076923076923078,0.24
+random_oversampling,fully_balanced,Fatal Injury,Light_conditions,daylight,0.6923076923076923,0.672
+random_oversampling,fully_balanced,Fatal Injury,Light_conditions,darkness - lights lit,0.3076923076923077,0.328
+random_oversampling,fully_balanced,Fatal Injury,Weather_conditions,normal,0.8461538461538461,0.8388571428571429
+random_oversampling,fully_balanced,Fatal Injury,Weather_conditions,raining,0.15384615384615385,0.16114285714285714
+random_oversampling,fully_balanced,Fatal Injury,Type_of_collision,vehicle with vehicle collision,0.6153846153846154,0.6411428571428571
+random_oversampling,fully_balanced,Fatal Injury,Type_of_collision,collision with roadside objects,0.23076923076923078,0.21142857142857144
+random_oversampling,fully_balanced,Fatal Injury,Type_of_collision,collision with pedestrians,0.15384615384615385,0.14742857142857144
+random_oversampling,fully_balanced,Fatal Injury,Number_of_vehicles_involved,2.0,0.5384615384615384,0.544
+random_oversampling,fully_balanced,Fatal Injury,Number_of_vehicles_involved,3.0,0.23076923076923078,0.22857142857142856
+random_oversampling,fully_balanced,Fatal Injury,Number_of_vehicles_involved,1.0,0.23076923076923078,0.22742857142857142
+smotenc,conservative,Serious Injury,hour,15.0,0.10067114093959731,0.0821917808219178
+smotenc,conservative,Serious Injury,hour,20.0,0.09395973154362416,0.0821917808219178
+smotenc,conservative,Serious Injury,hour,19.0,0.08053691275167785,0.0958904109589041
+smotenc,conservative,Serious Injury,hour,9.0,0.0738255033557047,0.0410958904109589
+smotenc,conservative,Serious Injury,hour,16.0,0.06040268456375839,0.0136986301369863
+smotenc,conservative,Serious Injury,hour,17.0,0.053691275167785234,0.0821917808219178
+smotenc,conservative,Serious Injury,hour,22.0,0.053691275167785234,0.0
+smotenc,conservative,Serious Injury,hour,12.0,0.053691275167785234,0.0410958904109589
+smotenc,conservative,Serious Injury,hour,18.0,0.053691275167785234,0.0821917808219178
+smotenc,conservative,Serious Injury,hour,23.0,0.04697986577181208,0.0410958904109589
+smotenc,conservative,Serious Injury,hour,8.0,0.04697986577181208,0.0547945205479452
+smotenc,conservative,Serious Injury,hour,14.0,0.040268456375838924,0.0684931506849315
+smotenc,conservative,Serious Injury,hour,13.0,0.040268456375838924,0.0410958904109589
+smotenc,conservative,Serious Injury,hour,11.0,0.040268456375838924,0.0410958904109589
+smotenc,conservative,Serious Injury,hour,10.0,0.03355704697986577,0.0410958904109589
+smotenc,conservative,Serious Injury,hour,0.0,0.026845637583892617,0.0410958904109589
+smotenc,conservative,Serious Injury,hour,6.0,0.026845637583892617,0.0410958904109589
+smotenc,conservative,Serious Injury,hour,21.0,0.020134228187919462,0.0
+smotenc,conservative,Serious Injury,hour,4.0,0.020134228187919462,0.0273972602739726
+smotenc,conservative,Serious Injury,hour,7.0,0.013422818791946308,0.0410958904109589
+smotenc,conservative,Serious Injury,hour,3.0,0.006711409395973154,0.0
+smotenc,conservative,Serious Injury,hour,1.0,0.006711409395973154,0.0
+smotenc,conservative,Serious Injury,hour,5.0,0.006711409395973154,0.0410958904109589
+smotenc,conservative,Serious Injury,Day_of_week,friday,0.21476510067114093,0.2876712328767123
+smotenc,conservative,Serious Injury,Day_of_week,thursday,0.174496644295302,0.2191780821917808
+smotenc,conservative,Serious Injury,Day_of_week,saturday,0.14093959731543623,0.2191780821917808
+smotenc,conservative,Serious Injury,Day_of_week,wednesday,0.12751677852348994,0.1780821917808219
+smotenc,conservative,Serious Injury,Day_of_week,tuesday,0.12080536912751678,0.0547945205479452
+smotenc,conservative,Serious Injury,Day_of_week,monday,0.11409395973154363,0.0273972602739726
+smotenc,conservative,Serious Injury,Day_of_week,sunday,0.10738255033557047,0.0136986301369863
+smotenc,conservative,Serious Injury,Age_band_of_driver,18-30,0.38926174496644295,0.4931506849315068
+smotenc,conservative,Serious Injury,Age_band_of_driver,31-50,0.2953020134228188,0.3972602739726027
+smotenc,conservative,Serious Injury,Age_band_of_driver,under 18,0.11409395973154363,0.0547945205479452
+smotenc,conservative,Serious Injury,Age_band_of_driver,over 51,0.10738255033557047,0.0273972602739726
+smotenc,conservative,Serious Injury,Age_band_of_driver,unknown,0.09395973154362416,0.0273972602739726
+smotenc,conservative,Serious Injury,Sex_of_driver,male,0.912751677852349,1.0
+smotenc,conservative,Serious Injury,Sex_of_driver,female,0.08053691275167785,0.0
+smotenc,conservative,Serious Injury,Sex_of_driver,unknown,0.006711409395973154,0.0
+smotenc,conservative,Serious Injury,Educational_level,junior high school,0.610738255033557,0.8904109589041096
+smotenc,conservative,Serious Injury,Educational_level,elementary school,0.18120805369127516,0.0821917808219178
+smotenc,conservative,Serious Injury,Educational_level,high school,0.10067114093959731,0.0
+smotenc,conservative,Serious Injury,Educational_level,<missing>,0.04697986577181208,0.0273972602739726
+smotenc,conservative,Serious Injury,Educational_level,writing & reading,0.026845637583892617,0.0
+smotenc,conservative,Serious Injury,Educational_level,above high school,0.020134228187919462,0.0
+smotenc,conservative,Serious Injury,Educational_level,unknown,0.013422818791946308,0.0
+smotenc,conservative,Serious Injury,Vehicle_driver_relation,employee,0.7651006711409396,0.9178082191780822
+smotenc,conservative,Serious Injury,Vehicle_driver_relation,owner,0.18791946308724833,0.0684931506849315
+smotenc,conservative,Serious Injury,Vehicle_driver_relation,<missing>,0.040268456375838924,0.0136986301369863
+smotenc,conservative,Serious Injury,Vehicle_driver_relation,other,0.006711409395973154,0.0
+smotenc,conservative,Serious Injury,Driving_experience,5-10yr,0.26174496644295303,0.3287671232876712
+smotenc,conservative,Serious Injury,Driving_experience,2-5yr,0.2550335570469799,0.2054794520547945
+smotenc,conservative,Serious Injury,Driving_experience,1-2yr,0.1476510067114094,0.2191780821917808
+smotenc,conservative,Serious Injury,Driving_experience,above 10yr,0.1342281879194631,0.1095890410958904
+smotenc,conservative,Serious Injury,Driving_experience,below 1yr,0.1342281879194631,0.0821917808219178
+smotenc,conservative,Serious Injury,Driving_experience,<missing>,0.053691275167785234,0.0273972602739726
+smotenc,conservative,Serious Injury,Driving_experience,no licence,0.006711409395973154,0.0273972602739726
+smotenc,conservative,Serious Injury,Driving_experience,unknown,0.006711409395973154,0.0
+smotenc,conservative,Serious Injury,Type_of_vehicle,automobile,0.30201342281879195,0.3424657534246575
+smotenc,conservative,Serious Injury,Type_of_vehicle,lorry (41?100q),0.18120805369127516,0.4520547945205479
+smotenc,conservative,Serious Injury,Type_of_vehicle,other,0.10067114093959731,0.0821917808219178
+smotenc,conservative,Serious Injury,Type_of_vehicle,pick up upto 10q,0.087248322147651,0.0410958904109589
+smotenc,conservative,Serious Injury,Type_of_vehicle,<missing>,0.08053691275167785,0.0136986301369863
+smotenc,conservative,Serious Injury,Type_of_vehicle,lorry (11?40q),0.06711409395973154,0.0
+smotenc,conservative,Serious Injury,Type_of_vehicle,public (12 seats),0.040268456375838924,0.0136986301369863
+smotenc,conservative,Serious Injury,Type_of_vehicle,stationwagen,0.040268456375838924,0.0410958904109589
+smotenc,conservative,Serious Injury,Type_of_vehicle,long lorry,0.026845637583892617,0.0
+smotenc,conservative,Serious Injury,Type_of_vehicle,public (> 45 seats),0.026845637583892617,0.0
+smotenc,conservative,Serious Injury,Type_of_vehicle,public (13?45 seats),0.020134228187919462,0.0
+smotenc,conservative,Serious Injury,Type_of_vehicle,taxi,0.013422818791946308,0.0136986301369863
+smotenc,conservative,Serious Injury,Type_of_vehicle,special vehicle,0.006711409395973154,0.0
+smotenc,conservative,Serious Injury,Type_of_vehicle,motorcycle,0.006711409395973154,0.0
+smotenc,conservative,Serious Injury,Owner_of_vehicle,owner,0.8456375838926175,0.9726027397260274
+smotenc,conservative,Serious Injury,Owner_of_vehicle,governmental,0.087248322147651,0.0273972602739726
+smotenc,conservative,Serious Injury,Owner_of_vehicle,<missing>,0.040268456375838924,0.0
+smotenc,conservative,Serious Injury,Owner_of_vehicle,organization,0.026845637583892617,0.0
+smotenc,conservative,Serious Injury,Service_year_of_vehicle,<missing>,0.2953020134228188,0.3150684931506849
+smotenc,conservative,Serious Injury,Service_year_of_vehicle,unknown,0.2483221476510067,0.410958904109589
+smotenc,conservative,Serious Injury,Service_year_of_vehicle,2-5yr,0.14093959731543623,0.1232876712328767
+smotenc,conservative,Serious Injury,Service_year_of_vehicle,5-10yr,0.1342281879194631,0.1095890410958904
+smotenc,conservative,Serious Injury,Service_year_of_vehicle,above 10yr,0.11409395973154363,0.0410958904109589
+smotenc,conservative,Serious Injury,Service_year_of_vehicle,1-2yr,0.040268456375838924,0.0
+smotenc,conservative,Serious Injury,Service_year_of_vehicle,below 1yr,0.026845637583892617,0.0
+smotenc,conservative,Serious Injury,Area_accident_occured,office areas,0.31543624161073824,0.2876712328767123
+smotenc,conservative,Serious Injury,Area_accident_occured,other,0.28859060402684567,0.589041095890411
+smotenc,conservative,Serious Injury,Area_accident_occured,residential areas,0.12751677852348994,0.0958904109589041
+smotenc,conservative,Serious Injury,Area_accident_occured,church areas,0.087248322147651,0.0136986301369863
+smotenc,conservative,Serious Injury,Area_accident_occured,school areas,0.0738255033557047,0.0136986301369863
+smotenc,conservative,Serious Injury,Area_accident_occured,outside rural areas,0.03355704697986577,0.0
+smotenc,conservative,Serious Injury,Area_accident_occured,<missing>,0.03355704697986577,0.0
+smotenc,conservative,Serious Injury,Area_accident_occured,industrial areas,0.020134228187919462,0.0
+smotenc,conservative,Serious Injury,Area_accident_occured,recreational areas,0.013422818791946308,0.0
+smotenc,conservative,Serious Injury,Area_accident_occured,hospital areas,0.006711409395973154,0.0
+smotenc,conservative,Serious Injury,Lanes_or_Medians,two-way (divided with broken lines road marking),0.38926174496644295,0.5753424657534246
+smotenc,conservative,Serious Injury,Lanes_or_Medians,undivided two way,0.2550335570469799,0.3424657534246575
+smotenc,conservative,Serious Injury,Lanes_or_Medians,other,0.1610738255033557,0.0547945205479452
+smotenc,conservative,Serious Injury,Lanes_or_Medians,double carriageway (median),0.087248322147651,0.0136986301369863
+smotenc,conservative,Serious Injury,Lanes_or_Medians,one way,0.053691275167785234,0.0136986301369863
+smotenc,conservative,Serious Injury,Lanes_or_Medians,<missing>,0.020134228187919462,0.0
+smotenc,conservative,Serious Injury,Lanes_or_Medians,two-way (divided with solid lines road marking),0.020134228187919462,0.0
+smotenc,conservative,Serious Injury,Lanes_or_Medians,unknown,0.013422818791946308,0.0
+smotenc,conservative,Serious Injury,Road_allignment,tangent road with flat terrain,0.8456375838926175,1.0
+smotenc,conservative,Serious Injury,Road_allignment,steep grade downward with mountainous terrain,0.04697986577181208,0.0
+smotenc,conservative,Serious Injury,Road_allignment,tangent road with mild grade and flat terrain,0.040268456375838924,0.0
+smotenc,conservative,Serious Injury,Road_allignment,tangent road with mountainous terrain and,0.040268456375838924,0.0
+smotenc,conservative,Serious Injury,Road_allignment,sharp reverse curve,0.013422818791946308,0.0
+smotenc,conservative,Serious Injury,Road_allignment,escarpments,0.006711409395973154,0.0
+smotenc,conservative,Serious Injury,Road_allignment,<missing>,0.006711409395973154,0.0
+smotenc,conservative,Serious Injury,Types_of_Junction,no junction,0.436241610738255,0.6575342465753424
+smotenc,conservative,Serious Injury,Types_of_Junction,y shape,0.2550335570469799,0.2602739726027397
+smotenc,conservative,Serious Injury,Types_of_Junction,crossing,0.12751677852348994,0.0821917808219178
+smotenc,conservative,Serious Injury,Types_of_Junction,<missing>,0.11409395973154363,0.0
+smotenc,conservative,Serious Injury,Types_of_Junction,other,0.040268456375838924,0.0
+smotenc,conservative,Serious Injury,Types_of_Junction,unknown,0.013422818791946308,0.0
+smotenc,conservative,Serious Injury,Types_of_Junction,o shape,0.006711409395973154,0.0
+smotenc,conservative,Serious Injury,Types_of_Junction,t shape,0.006711409395973154,0.0
+smotenc,conservative,Serious Injury,Road_surface_type,asphalt roads,0.9530201342281879,1.0
+smotenc,conservative,Serious Injury,Road_surface_type,earth roads,0.020134228187919462,0.0
+smotenc,conservative,Serious Injury,Road_surface_type,gravel roads,0.013422818791946308,0.0
+smotenc,conservative,Serious Injury,Road_surface_type,other,0.006711409395973154,0.0
+smotenc,conservative,Serious Injury,Road_surface_type,<missing>,0.006711409395973154,0.0
+smotenc,conservative,Serious Injury,Road_surface_conditions,dry,0.7919463087248322,0.958904109589041
+smotenc,conservative,Serious Injury,Road_surface_conditions,wet or damp,0.2080536912751678,0.0410958904109589
+smotenc,conservative,Serious Injury,Light_conditions,daylight,0.7181208053691275,0.821917808219178
+smotenc,conservative,Serious Injury,Light_conditions,darkness - lights lit,0.2483221476510067,0.1780821917808219
+smotenc,conservative,Serious Injury,Light_conditions,darkness - no lighting,0.026845637583892617,0.0
+smotenc,conservative,Serious Injury,Light_conditions,darkness - lights unlit,0.006711409395973154,0.0
+smotenc,conservative,Serious Injury,Weather_conditions,normal,0.8590604026845637,1.0
+smotenc,conservative,Serious Injury,Weather_conditions,raining,0.09395973154362416,0.0
+smotenc,conservative,Serious Injury,Weather_conditions,unknown,0.040268456375838924,0.0
+smotenc,conservative,Serious Injury,Weather_conditions,windy,0.006711409395973154,0.0
+smotenc,conservative,Serious Injury,Type_of_collision,vehicle with vehicle collision,0.5973154362416108,0.8767123287671232
+smotenc,conservative,Serious Injury,Type_of_collision,collision with roadside objects,0.16778523489932887,0.0821917808219178
+smotenc,conservative,Serious Injury,Type_of_collision,collision with pedestrians,0.14093959731543623,0.0410958904109589
+smotenc,conservative,Serious Injury,Type_of_collision,rollover,0.04697986577181208,0.0
+smotenc,conservative,Serious Injury,Type_of_collision,collision with animals,0.020134228187919462,0.0
+smotenc,conservative,Serious Injury,Type_of_collision,<missing>,0.013422818791946308,0.0
+smotenc,conservative,Serious Injury,Type_of_collision,with train,0.006711409395973154,0.0
+smotenc,conservative,Serious Injury,Type_of_collision,collision with roadside-parked vehicles,0.006711409395973154,0.0
+smotenc,conservative,Serious Injury,Number_of_vehicles_involved,2.0,0.5369127516778524,0.5068493150684932
+smotenc,conservative,Serious Injury,Number_of_vehicles_involved,1.0,0.33557046979865773,0.3424657534246575
+smotenc,conservative,Serious Injury,Number_of_vehicles_involved,3.0,0.10738255033557047,0.136986301369863
+smotenc,conservative,Serious Injury,Number_of_vehicles_involved,4.0,0.013422818791946308,0.0
+smotenc,conservative,Serious Injury,Number_of_vehicles_involved,6.0,0.006711409395973154,0.0136986301369863
+smotenc,conservative,Fatal Injury,hour,17.0,0.23076923076923078,0.28125
+smotenc,conservative,Fatal Injury,hour,16.0,0.15384615384615385,0.15625
+smotenc,conservative,Fatal Injury,hour,9.0,0.07692307692307693,0.0
+smotenc,conservative,Fatal Injury,hour,19.0,0.07692307692307693,0.0
+smotenc,conservative,Fatal Injury,hour,6.0,0.07692307692307693,0.0625
+smotenc,conservative,Fatal Injury,hour,11.0,0.07692307692307693,0.03125
+smotenc,conservative,Fatal Injury,hour,13.0,0.07692307692307693,0.0
+smotenc,conservative,Fatal Injury,hour,1.0,0.07692307692307693,0.03125
+smotenc,conservative,Fatal Injury,hour,4.0,0.07692307692307693,0.03125
+smotenc,conservative,Fatal Injury,hour,18.0,0.07692307692307693,0.1875
+smotenc,conservative,Fatal Injury,hour,10.0,0.0,0.03125
+smotenc,conservative,Fatal Injury,hour,14.0,0.0,0.03125
+smotenc,conservative,Fatal Injury,hour,8.0,0.0,0.03125
+smotenc,conservative,Fatal Injury,hour,15.0,0.0,0.03125
+smotenc,conservative,Fatal Injury,hour,21.0,0.0,0.03125
+smotenc,conservative,Fatal Injury,hour,2.0,0.0,0.03125
+smotenc,conservative,Fatal Injury,hour,12.0,0.0,0.03125
+smotenc,conservative,Fatal Injury,Day_of_week,thursday,0.3076923076923077,0.71875
+smotenc,conservative,Fatal Injury,Day_of_week,friday,0.23076923076923078,0.09375
+smotenc,conservative,Fatal Injury,Day_of_week,wednesday,0.15384615384615385,0.0625
+smotenc,conservative,Fatal Injury,Day_of_week,monday,0.07692307692307693,0.03125
+smotenc,conservative,Fatal Injury,Day_of_week,sunday,0.07692307692307693,0.0625
+smotenc,conservative,Fatal Injury,Day_of_week,saturday,0.07692307692307693,0.03125
+smotenc,conservative,Fatal Injury,Day_of_week,tuesday,0.07692307692307693,0.0
+smotenc,conservative,Fatal Injury,Age_band_of_driver,31-50,0.38461538461538464,0.40625
+smotenc,conservative,Fatal Injury,Age_band_of_driver,18-30,0.3076923076923077,0.09375
+smotenc,conservative,Fatal Injury,Age_band_of_driver,over 51,0.23076923076923078,0.5
+smotenc,conservative,Fatal Injury,Age_band_of_driver,under 18,0.07692307692307693,0.0
+smotenc,conservative,Fatal Injury,Sex_of_driver,male,1.0,1.0
+smotenc,conservative,Fatal Injury,Educational_level,junior high school,0.8461538461538461,1.0
+smotenc,conservative,Fatal Injury,Educational_level,high school,0.07692307692307693,0.0
+smotenc,conservative,Fatal Injury,Educational_level,elementary school,0.07692307692307693,0.0
+smotenc,conservative,Fatal Injury,Vehicle_driver_relation,employee,0.7692307692307693,1.0
+smotenc,conservative,Fatal Injury,Vehicle_driver_relation,owner,0.23076923076923078,0.0
+smotenc,conservative,Fatal Injury,Driving_experience,2-5yr,0.38461538461538464,0.1875
+smotenc,conservative,Fatal Injury,Driving_experience,1-2yr,0.3076923076923077,0.6875
+smotenc,conservative,Fatal Injury,Driving_experience,5-10yr,0.23076923076923078,0.125
+smotenc,conservative,Fatal Injury,Driving_experience,above 10yr,0.07692307692307693,0.0
+smotenc,conservative,Fatal Injury,Type_of_vehicle,automobile,0.23076923076923078,0.34375
+smotenc,conservative,Fatal Injury,Type_of_vehicle,lorry (41?100q),0.23076923076923078,0.375
+smotenc,conservative,Fatal Injury,Type_of_vehicle,stationwagen,0.07692307692307693,0.03125
+smotenc,conservative,Fatal Injury,Type_of_vehicle,public (12 seats),0.07692307692307693,0.0625
+smotenc,conservative,Fatal Injury,Type_of_vehicle,pick up upto 10q,0.07692307692307693,0.0625
+smotenc,conservative,Fatal Injury,Type_of_vehicle,public (13?45 seats),0.07692307692307693,0.0625
+smotenc,conservative,Fatal Injury,Type_of_vehicle,special vehicle,0.07692307692307693,0.03125
+smotenc,conservative,Fatal Injury,Type_of_vehicle,<missing>,0.07692307692307693,0.03125
+smotenc,conservative,Fatal Injury,Type_of_vehicle,other,0.07692307692307693,0.0
+smotenc,conservative,Fatal Injury,Owner_of_vehicle,owner,0.7692307692307693,1.0
+smotenc,conservative,Fatal Injury,Owner_of_vehicle,governmental,0.15384615384615385,0.0
+smotenc,conservative,Fatal Injury,Owner_of_vehicle,<missing>,0.07692307692307693,0.0
+smotenc,conservative,Fatal Injury,Service_year_of_vehicle,<missing>,0.23076923076923078,0.09375
+smotenc,conservative,Fatal Injury,Service_year_of_vehicle,2-5yr,0.15384615384615385,0.5
+smotenc,conservative,Fatal Injury,Service_year_of_vehicle,unknown,0.15384615384615385,0.09375
+smotenc,conservative,Fatal Injury,Service_year_of_vehicle,1-2yr,0.15384615384615385,0.0625
+smotenc,conservative,Fatal Injury,Service_year_of_vehicle,above 10yr,0.15384615384615385,0.125
+smotenc,conservative,Fatal Injury,Service_year_of_vehicle,5-10yr,0.07692307692307693,0.0625
+smotenc,conservative,Fatal Injury,Service_year_of_vehicle,below 1yr,0.07692307692307693,0.0625
+smotenc,conservative,Fatal Injury,Area_accident_occured,other,0.38461538461538464,0.78125
+smotenc,conservative,Fatal Injury,Area_accident_occured,residential areas,0.3076923076923077,0.21875
+smotenc,conservative,Fatal Injury,Area_accident_occured,recreational areas,0.15384615384615385,0.0
+smotenc,conservative,Fatal Injury,Area_accident_occured,unknown,0.07692307692307693,0.0
+smotenc,conservative,Fatal Injury,Area_accident_occured,office areas,0.07692307692307693,0.0
+smotenc,conservative,Fatal Injury,Lanes_or_Medians,two-way (divided with broken lines road marking),0.46153846153846156,0.6875
+smotenc,conservative,Fatal Injury,Lanes_or_Medians,undivided two way,0.3076923076923077,0.3125
+smotenc,conservative,Fatal Injury,Lanes_or_Medians,other,0.15384615384615385,0.0
+smotenc,conservative,Fatal Injury,Lanes_or_Medians,<missing>,0.07692307692307693,0.0
+smotenc,conservative,Fatal Injury,Road_allignment,tangent road with flat terrain,1.0,1.0
+smotenc,conservative,Fatal Injury,Types_of_Junction,no junction,0.6153846153846154,0.65625
+smotenc,conservative,Fatal Injury,Types_of_Junction,y shape,0.23076923076923078,0.1875
+smotenc,conservative,Fatal Injury,Types_of_Junction,<missing>,0.15384615384615385,0.15625
+smotenc,conservative,Fatal Injury,Road_surface_type,asphalt roads,0.9230769230769231,1.0
+smotenc,conservative,Fatal Injury,Road_surface_type,<missing>,0.07692307692307693,0.0
+smotenc,conservative,Fatal Injury,Road_surface_conditions,dry,0.7692307692307693,1.0
+smotenc,conservative,Fatal Injury,Road_surface_conditions,wet or damp,0.23076923076923078,0.0
+smotenc,conservative,Fatal Injury,Light_conditions,daylight,0.6923076923076923,0.96875
+smotenc,conservative,Fatal Injury,Light_conditions,darkness - lights lit,0.3076923076923077,0.03125
+smotenc,conservative,Fatal Injury,Weather_conditions,normal,0.8461538461538461,1.0
+smotenc,conservative,Fatal Injury,Weather_conditions,raining,0.15384615384615385,0.0
+smotenc,conservative,Fatal Injury,Type_of_collision,vehicle with vehicle collision,0.6153846153846154,0.84375
+smotenc,conservative,Fatal Injury,Type_of_collision,collision with roadside objects,0.23076923076923078,0.15625
+smotenc,conservative,Fatal Injury,Type_of_collision,collision with pedestrians,0.15384615384615385,0.0
+smotenc,conservative,Fatal Injury,Number_of_vehicles_involved,2.0,0.5384615384615384,0.71875
+smotenc,conservative,Fatal Injury,Number_of_vehicles_involved,3.0,0.23076923076923078,0.125
+smotenc,conservative,Fatal Injury,Number_of_vehicles_involved,1.0,0.23076923076923078,0.15625
+smotenc,fully_balanced,Serious Injury,hour,15.0,0.10067114093959731,0.07171853856562922
+smotenc,fully_balanced,Serious Injury,hour,20.0,0.09395973154362416,0.08254397834912043
+smotenc,fully_balanced,Serious Injury,hour,19.0,0.08053691275167785,0.07983761840324763
+smotenc,fully_balanced,Serious Injury,hour,9.0,0.0738255033557047,0.08254397834912043
+smotenc,fully_balanced,Serious Injury,hour,16.0,0.06040268456375839,0.07442489851150202
+smotenc,fully_balanced,Serious Injury,hour,17.0,0.053691275167785234,0.05006765899864682
+smotenc,fully_balanced,Serious Injury,hour,22.0,0.053691275167785234,0.03924221921515562
+smotenc,fully_balanced,Serious Injury,hour,12.0,0.053691275167785234,0.02435723951285521
+smotenc,fully_balanced,Serious Injury,hour,18.0,0.053691275167785234,0.07442489851150202
+smotenc,fully_balanced,Serious Injury,hour,23.0,0.04697986577181208,0.058186738836265225
+smotenc,fully_balanced,Serious Injury,hour,8.0,0.04697986577181208,0.037889039242219216
+smotenc,fully_balanced,Serious Injury,hour,14.0,0.040268456375838924,0.05953991880920163
+smotenc,fully_balanced,Serious Injury,hour,13.0,0.040268456375838924,0.03924221921515562
+smotenc,fully_balanced,Serious Injury,hour,11.0,0.040268456375838924,0.03382949932341001
+smotenc,fully_balanced,Serious Injury,hour,10.0,0.03355704697986577,0.04330175913396482
+smotenc,fully_balanced,Serious Injury,hour,0.0,0.026845637583892617,0.023004059539918808
+smotenc,fully_balanced,Serious Injury,hour,6.0,0.026845637583892617,0.016238159675236806
+smotenc,fully_balanced,Serious Injury,hour,21.0,0.020134228187919462,0.035182679296346414
+smotenc,fully_balanced,Serious Injury,hour,4.0,0.020134228187919462,0.017591339648173207
+smotenc,fully_balanced,Serious Injury,hour,7.0,0.013422818791946308,0.018944519621109608
+smotenc,fully_balanced,Serious Injury,hour,3.0,0.006711409395973154,0.0013531799729364006
+smotenc,fully_balanced,Serious Injury,hour,1.0,0.006711409395973154,0.009472259810554804
+smotenc,fully_balanced,Serious Injury,hour,5.0,0.006711409395973154,0.023004059539918808
+smotenc,fully_balanced,Serious Injury,hour,2.0,0.0,0.0040595399188092015
+smotenc,fully_balanced,Serious Injury,Day_of_week,friday,0.21476510067114093,0.2489851150202977
+smotenc,fully_balanced,Serious Injury,Day_of_week,thursday,0.174496644295302,0.23004059539918809
+smotenc,fully_balanced,Serious Injury,Day_of_week,saturday,0.14093959731543623,0.14749661705006767
+smotenc,fully_balanced,Serious Injury,Day_of_week,wednesday,0.12751677852348994,0.11907983761840325
+smotenc,fully_balanced,Serious Injury,Day_of_week,tuesday,0.12080536912751678,0.13396481732070364
+smotenc,fully_balanced,Serious Injury,Day_of_week,monday,0.11409395973154363,0.056833558863328824
+smotenc,fully_balanced,Serious Injury,Day_of_week,sunday,0.10738255033557047,0.06359945872801083
+smotenc,fully_balanced,Serious Injury,Age_band_of_driver,18-30,0.38926174496644295,0.476319350473613
+smotenc,fully_balanced,Serious Injury,Age_band_of_driver,31-50,0.2953020134228188,0.40730717185385656
+smotenc,fully_balanced,Serious Injury,Age_band_of_driver,under 18,0.11409395973154363,0.03382949932341001
+smotenc,fully_balanced,Serious Injury,Age_band_of_driver,over 51,0.10738255033557047,0.06089309878213803
+smotenc,fully_balanced,Serious Injury,Age_band_of_driver,unknown,0.09395973154362416,0.02165087956698241
+smotenc,fully_balanced,Serious Injury,Sex_of_driver,male,0.912751677852349,1.0
+smotenc,fully_balanced,Serious Injury,Sex_of_driver,female,0.08053691275167785,0.0
+smotenc,fully_balanced,Serious Injury,Sex_of_driver,unknown,0.006711409395973154,0.0
+smotenc,fully_balanced,Serious Injury,Educational_level,junior high school,0.610738255033557,0.8281461434370772
+smotenc,fully_balanced,Serious Injury,Educational_level,elementary school,0.18120805369127516,0.13261163734776726
+smotenc,fully_balanced,Serious Injury,Educational_level,high school,0.10067114093959731,0.03247631935047361
+smotenc,fully_balanced,Serious Injury,Educational_level,<missing>,0.04697986577181208,0.006765899864682003
+smotenc,fully_balanced,Serious Injury,Educational_level,writing & reading,0.026845637583892617,0.0
+smotenc,fully_balanced,Serious Injury,Educational_level,above high school,0.020134228187919462,0.0
+smotenc,fully_balanced,Serious Injury,Educational_level,unknown,0.013422818791946308,0.0
+smotenc,fully_balanced,Serious Injury,Vehicle_driver_relation,employee,0.7651006711409396,0.9066305818673883
+smotenc,fully_balanced,Serious Injury,Vehicle_driver_relation,owner,0.18791946308724833,0.08525033829499323
+smotenc,fully_balanced,Serious Injury,Vehicle_driver_relation,<missing>,0.040268456375838924,0.008119079837618403
+smotenc,fully_balanced,Serious Injury,Vehicle_driver_relation,other,0.006711409395973154,0.0
+smotenc,fully_balanced,Serious Injury,Driving_experience,5-10yr,0.26174496644295303,0.3234100135317997
+smotenc,fully_balanced,Serious Injury,Driving_experience,2-5yr,0.2550335570469799,0.2259810554803789
+smotenc,fully_balanced,Serious Injury,Driving_experience,1-2yr,0.1476510067114094,0.21515561569688768
+smotenc,fully_balanced,Serious Injury,Driving_experience,above 10yr,0.1342281879194631,0.09201623815967523
+smotenc,fully_balanced,Serious Injury,Driving_experience,below 1yr,0.1342281879194631,0.11366711772665765
+smotenc,fully_balanced,Serious Injury,Driving_experience,<missing>,0.053691275167785234,0.02706359945872801
+smotenc,fully_balanced,Serious Injury,Driving_experience,no licence,0.006711409395973154,0.0027063599458728013
+smotenc,fully_balanced,Serious Injury,Driving_experience,unknown,0.006711409395973154,0.0
+smotenc,fully_balanced,Serious Injury,Type_of_vehicle,automobile,0.30201342281879195,0.38836265223274696
+smotenc,fully_balanced,Serious Injury,Type_of_vehicle,lorry (41?100q),0.18120805369127516,0.3261163734776725
+smotenc,fully_balanced,Serious Injury,Type_of_vehicle,other,0.10067114093959731,0.08119079837618404
+smotenc,fully_balanced,Serious Injury,Type_of_vehicle,pick up upto 10q,0.087248322147651,0.05548037889039242
+smotenc,fully_balanced,Serious Injury,Type_of_vehicle,<missing>,0.08053691275167785,0.03112313937753721
+smotenc,fully_balanced,Serious Injury,Type_of_vehicle,lorry (11?40q),0.06711409395973154,0.013531799729364006
+smotenc,fully_balanced,Serious Injury,Type_of_vehicle,public (12 seats),0.040268456375838924,0.037889039242219216
+smotenc,fully_balanced,Serious Injury,Type_of_vehicle,stationwagen,0.040268456375838924,0.028416779431664412
+smotenc,fully_balanced,Serious Injury,Type_of_vehicle,long lorry,0.026845637583892617,0.010825439783491205
+smotenc,fully_balanced,Serious Injury,Type_of_vehicle,public (> 45 seats),0.026845637583892617,0.009472259810554804
+smotenc,fully_balanced,Serious Injury,Type_of_vehicle,public (13?45 seats),0.020134228187919462,0.012178619756427604
+smotenc,fully_balanced,Serious Injury,Type_of_vehicle,taxi,0.013422818791946308,0.0040595399188092015
+smotenc,fully_balanced,Serious Injury,Type_of_vehicle,special vehicle,0.006711409395973154,0.0
+smotenc,fully_balanced,Serious Injury,Type_of_vehicle,motorcycle,0.006711409395973154,0.0013531799729364006
+smotenc,fully_balanced,Serious Injury,Owner_of_vehicle,owner,0.8456375838926175,0.9715832205683356
+smotenc,fully_balanced,Serious Injury,Owner_of_vehicle,governmental,0.087248322147651,0.018944519621109608
+smotenc,fully_balanced,Serious Injury,Owner_of_vehicle,<missing>,0.040268456375838924,0.009472259810554804
+smotenc,fully_balanced,Serious Injury,Owner_of_vehicle,organization,0.026845637583892617,0.0
+smotenc,fully_balanced,Serious Injury,Service_year_of_vehicle,<missing>,0.2953020134228188,0.43437077131258456
+smotenc,fully_balanced,Serious Injury,Service_year_of_vehicle,unknown,0.2483221476510067,0.3274695534506089
+smotenc,fully_balanced,Serious Injury,Service_year_of_vehicle,2-5yr,0.14093959731543623,0.11231393775372124
+smotenc,fully_balanced,Serious Injury,Service_year_of_vehicle,5-10yr,0.1342281879194631,0.07848443843031123
+smotenc,fully_balanced,Serious Injury,Service_year_of_vehicle,above 10yr,0.11409395973154363,0.046008119079837616
+smotenc,fully_balanced,Serious Injury,Service_year_of_vehicle,1-2yr,0.040268456375838924,0.0013531799729364006
+smotenc,fully_balanced,Serious Injury,Service_year_of_vehicle,below 1yr,0.026845637583892617,0.0
+smotenc,fully_balanced,Serious Injury,Area_accident_occured,office areas,0.31543624161073824,0.3572395128552097
+smotenc,fully_balanced,Serious Injury,Area_accident_occured,other,0.28859060402684567,0.4668470906630582
+smotenc,fully_balanced,Serious Injury,Area_accident_occured,residential areas,0.12751677852348994,0.11231393775372124
+smotenc,fully_balanced,Serious Injury,Area_accident_occured,church areas,0.087248322147651,0.03382949932341001
+smotenc,fully_balanced,Serious Injury,Area_accident_occured,school areas,0.0738255033557047,0.0027063599458728013
+smotenc,fully_balanced,Serious Injury,Area_accident_occured,outside rural areas,0.03355704697986577,0.005412719891745603
+smotenc,fully_balanced,Serious Injury,Area_accident_occured,<missing>,0.03355704697986577,0.02165087956698241
+smotenc,fully_balanced,Serious Injury,Area_accident_occured,industrial areas,0.020134228187919462,0.0
+smotenc,fully_balanced,Serious Injury,Area_accident_occured,recreational areas,0.013422818791946308,0.0
+smotenc,fully_balanced,Serious Injury,Area_accident_occured,hospital areas,0.006711409395973154,0.0
+smotenc,fully_balanced,Serious Injury,Lanes_or_Medians,two-way (divided with broken lines road marking),0.38926174496644295,0.6170500676589986
+smotenc,fully_balanced,Serious Injury,Lanes_or_Medians,undivided two way,0.2550335570469799,0.2516914749661705
+smotenc,fully_balanced,Serious Injury,Lanes_or_Medians,other,0.1610738255033557,0.06630581867388363
+smotenc,fully_balanced,Serious Injury,Lanes_or_Medians,double carriageway (median),0.087248322147651,0.05142083897158322
+smotenc,fully_balanced,Serious Injury,Lanes_or_Medians,one way,0.053691275167785234,0.010825439783491205
+smotenc,fully_balanced,Serious Injury,Lanes_or_Medians,<missing>,0.020134228187919462,0.0
+smotenc,fully_balanced,Serious Injury,Lanes_or_Medians,two-way (divided with solid lines road marking),0.020134228187919462,0.0
+smotenc,fully_balanced,Serious Injury,Lanes_or_Medians,unknown,0.013422818791946308,0.0027063599458728013
+smotenc,fully_balanced,Serious Injury,Road_allignment,tangent road with flat terrain,0.8456375838926175,1.0
+smotenc,fully_balanced,Serious Injury,Road_allignment,steep grade downward with mountainous terrain,0.04697986577181208,0.0
+smotenc,fully_balanced,Serious Injury,Road_allignment,tangent road with mild grade and flat terrain,0.040268456375838924,0.0
+smotenc,fully_balanced,Serious Injury,Road_allignment,tangent road with mountainous terrain and,0.040268456375838924,0.0
+smotenc,fully_balanced,Serious Injury,Road_allignment,sharp reverse curve,0.013422818791946308,0.0
+smotenc,fully_balanced,Serious Injury,Road_allignment,escarpments,0.006711409395973154,0.0
+smotenc,fully_balanced,Serious Injury,Road_allignment,<missing>,0.006711409395973154,0.0
+smotenc,fully_balanced,Serious Injury,Types_of_Junction,no junction,0.436241610738255,0.6346414073071719
+smotenc,fully_balanced,Serious Injury,Types_of_Junction,y shape,0.2550335570469799,0.2598105548037889
+smotenc,fully_balanced,Serious Injury,Types_of_Junction,crossing,0.12751677852348994,0.08660351826792964
+smotenc,fully_balanced,Serious Injury,Types_of_Junction,<missing>,0.11409395973154363,0.018944519621109608
+smotenc,fully_balanced,Serious Injury,Types_of_Junction,other,0.040268456375838924,0.0
+smotenc,fully_balanced,Serious Injury,Types_of_Junction,unknown,0.013422818791946308,0.0
+smotenc,fully_balanced,Serious Injury,Types_of_Junction,o shape,0.006711409395973154,0.0
+smotenc,fully_balanced,Serious Injury,Types_of_Junction,t shape,0.006711409395973154,0.0
+smotenc,fully_balanced,Serious Injury,Road_surface_type,asphalt roads,0.9530201342281879,1.0
+smotenc,fully_balanced,Serious Injury,Road_surface_type,earth roads,0.020134228187919462,0.0
+smotenc,fully_balanced,Serious Injury,Road_surface_type,gravel roads,0.013422818791946308,0.0
+smotenc,fully_balanced,Serious Injury,Road_surface_type,other,0.006711409395973154,0.0
+smotenc,fully_balanced,Serious Injury,Road_surface_type,<missing>,0.006711409395973154,0.0
+smotenc,fully_balanced,Serious Injury,Road_surface_conditions,dry,0.7919463087248322,0.9364005412719891
+smotenc,fully_balanced,Serious Injury,Road_surface_conditions,wet or damp,0.2080536912751678,0.06359945872801083
+smotenc,fully_balanced,Serious Injury,Light_conditions,daylight,0.7181208053691275,0.7713125845737483
+smotenc,fully_balanced,Serious Injury,Light_conditions,darkness - lights lit,0.2483221476510067,0.22868741542625168
+smotenc,fully_balanced,Serious Injury,Light_conditions,darkness - no lighting,0.026845637583892617,0.0
+smotenc,fully_balanced,Serious Injury,Light_conditions,darkness - lights unlit,0.006711409395973154,0.0
+smotenc,fully_balanced,Serious Injury,Weather_conditions,normal,0.8590604026845637,1.0
+smotenc,fully_balanced,Serious Injury,Weather_conditions,raining,0.09395973154362416,0.0
+smotenc,fully_balanced,Serious Injury,Weather_conditions,unknown,0.040268456375838924,0.0
+smotenc,fully_balanced,Serious Injury,Weather_conditions,windy,0.006711409395973154,0.0
+smotenc,fully_balanced,Serious Injury,Type_of_collision,vehicle with vehicle collision,0.5973154362416108,0.8930987821380244
+smotenc,fully_balanced,Serious Injury,Type_of_collision,collision with roadside objects,0.16778523489932887,0.046008119079837616
+smotenc,fully_balanced,Serious Injury,Type_of_collision,collision with pedestrians,0.14093959731543623,0.05142083897158322
+smotenc,fully_balanced,Serious Injury,Type_of_collision,rollover,0.04697986577181208,0.008119079837618403
+smotenc,fully_balanced,Serious Injury,Type_of_collision,collision with animals,0.020134228187919462,0.0
+smotenc,fully_balanced,Serious Injury,Type_of_collision,<missing>,0.013422818791946308,0.0
+smotenc,fully_balanced,Serious Injury,Type_of_collision,with train,0.006711409395973154,0.0013531799729364006
+smotenc,fully_balanced,Serious Injury,Type_of_collision,collision with roadside-parked vehicles,0.006711409395973154,0.0
+smotenc,fully_balanced,Serious Injury,Number_of_vehicles_involved,2.0,0.5369127516778524,0.5805142083897158
+smotenc,fully_balanced,Serious Injury,Number_of_vehicles_involved,1.0,0.33557046979865773,0.2882273342354533
+smotenc,fully_balanced,Serious Injury,Number_of_vehicles_involved,3.0,0.10738255033557047,0.12043301759133965
+smotenc,fully_balanced,Serious Injury,Number_of_vehicles_involved,4.0,0.013422818791946308,0.009472259810554804
+smotenc,fully_balanced,Serious Injury,Number_of_vehicles_involved,6.0,0.006711409395973154,0.0013531799729364006
+smotenc,fully_balanced,Fatal Injury,hour,17.0,0.23076923076923078,0.2342857142857143
+smotenc,fully_balanced,Fatal Injury,hour,16.0,0.15384615384615385,0.144
+smotenc,fully_balanced,Fatal Injury,hour,9.0,0.07692307692307693,0.037714285714285714
+smotenc,fully_balanced,Fatal Injury,hour,19.0,0.07692307692307693,0.038857142857142854
+smotenc,fully_balanced,Fatal Injury,hour,6.0,0.07692307692307693,0.029714285714285714
+smotenc,fully_balanced,Fatal Injury,hour,11.0,0.07692307692307693,0.03542857142857143
+smotenc,fully_balanced,Fatal Injury,hour,13.0,0.07692307692307693,0.04
+smotenc,fully_balanced,Fatal Injury,hour,1.0,0.07692307692307693,0.017142857142857144
+smotenc,fully_balanced,Fatal Injury,hour,4.0,0.07692307692307693,0.030857142857142857
+smotenc,fully_balanced,Fatal Injury,hour,18.0,0.07692307692307693,0.12228571428571429
+smotenc,fully_balanced,Fatal Injury,hour,12.0,0.0,0.036571428571428574
+smotenc,fully_balanced,Fatal Injury,hour,7.0,0.0,0.03428571428571429
+smotenc,fully_balanced,Fatal Injury,hour,10.0,0.0,0.032
+smotenc,fully_balanced,Fatal Injury,hour,15.0,0.0,0.032
+smotenc,fully_balanced,Fatal Injury,hour,5.0,0.0,0.026285714285714287
+smotenc,fully_balanced,Fatal Injury,hour,3.0,0.0,0.025142857142857144
+smotenc,fully_balanced,Fatal Injury,hour,8.0,0.0,0.024
+smotenc,fully_balanced,Fatal Injury,hour,14.0,0.0,0.016
+smotenc,fully_balanced,Fatal Injury,hour,2.0,0.0,0.013714285714285714
+smotenc,fully_balanced,Fatal Injury,hour,21.0,0.0,0.009142857142857144
+smotenc,fully_balanced,Fatal Injury,hour,0.0,0.0,0.008
+smotenc,fully_balanced,Fatal Injury,hour,22.0,0.0,0.008
+smotenc,fully_balanced,Fatal Injury,hour,20.0,0.0,0.002285714285714286
+smotenc,fully_balanced,Fatal Injury,hour,23.0,0.0,0.002285714285714286
+smotenc,fully_balanced,Fatal Injury,Day_of_week,thursday,0.3076923076923077,0.6822857142857143
+smotenc,fully_balanced,Fatal Injury,Day_of_week,friday,0.23076923076923078,0.13485714285714287
+smotenc,fully_balanced,Fatal Injury,Day_of_week,wednesday,0.15384615384615385,0.12457142857142857
+smotenc,fully_balanced,Fatal Injury,Day_of_week,monday,0.07692307692307693,0.019428571428571427
+smotenc,fully_balanced,Fatal Injury,Day_of_week,sunday,0.07692307692307693,0.016
+smotenc,fully_balanced,Fatal Injury,Day_of_week,saturday,0.07692307692307693,0.022857142857142857
+smotenc,fully_balanced,Fatal Injury,Day_of_week,tuesday,0.07692307692307693,0.0
+smotenc,fully_balanced,Fatal Injury,Age_band_of_driver,31-50,0.38461538461538464,0.37485714285714283
+smotenc,fully_balanced,Fatal Injury,Age_band_of_driver,18-30,0.3076923076923077,0.2
+smotenc,fully_balanced,Fatal Injury,Age_band_of_driver,over 51,0.23076923076923078,0.42514285714285716
+smotenc,fully_balanced,Fatal Injury,Age_band_of_driver,under 18,0.07692307692307693,0.0
+smotenc,fully_balanced,Fatal Injury,Sex_of_driver,male,1.0,1.0
+smotenc,fully_balanced,Fatal Injury,Educational_level,junior high school,0.8461538461538461,1.0
+smotenc,fully_balanced,Fatal Injury,Educational_level,high school,0.07692307692307693,0.0
+smotenc,fully_balanced,Fatal Injury,Educational_level,elementary school,0.07692307692307693,0.0
+smotenc,fully_balanced,Fatal Injury,Vehicle_driver_relation,employee,0.7692307692307693,1.0
+smotenc,fully_balanced,Fatal Injury,Vehicle_driver_relation,owner,0.23076923076923078,0.0
+smotenc,fully_balanced,Fatal Injury,Driving_experience,2-5yr,0.38461538461538464,0.31657142857142856
+smotenc,fully_balanced,Fatal Injury,Driving_experience,1-2yr,0.3076923076923077,0.6045714285714285
+smotenc,fully_balanced,Fatal Injury,Driving_experience,5-10yr,0.23076923076923078,0.07885714285714286
+smotenc,fully_balanced,Fatal Injury,Driving_experience,above 10yr,0.07692307692307693,0.0
+smotenc,fully_balanced,Fatal Injury,Type_of_vehicle,automobile,0.23076923076923078,0.41942857142857143
+smotenc,fully_balanced,Fatal Injury,Type_of_vehicle,lorry (41?100q),0.23076923076923078,0.2297142857142857
+smotenc,fully_balanced,Fatal Injury,Type_of_vehicle,stationwagen,0.07692307692307693,0.05028571428571429
+smotenc,fully_balanced,Fatal Injury,Type_of_vehicle,public (12 seats),0.07692307692307693,0.03542857142857143
+smotenc,fully_balanced,Fatal Injury,Type_of_vehicle,pick up upto 10q,0.07692307692307693,0.05142857142857143
+smotenc,fully_balanced,Fatal Injury,Type_of_vehicle,public (13?45 seats),0.07692307692307693,0.061714285714285715
+smotenc,fully_balanced,Fatal Injury,Type_of_vehicle,special vehicle,0.07692307692307693,0.04342857142857143
+smotenc,fully_balanced,Fatal Injury,Type_of_vehicle,<missing>,0.07692307692307693,0.07657142857142857
+smotenc,fully_balanced,Fatal Injury,Type_of_vehicle,other,0.07692307692307693,0.032
+smotenc,fully_balanced,Fatal Injury,Owner_of_vehicle,owner,0.7692307692307693,1.0
+smotenc,fully_balanced,Fatal Injury,Owner_of_vehicle,governmental,0.15384615384615385,0.0
+smotenc,fully_balanced,Fatal Injury,Owner_of_vehicle,<missing>,0.07692307692307693,0.0
+smotenc,fully_balanced,Fatal Injury,Service_year_of_vehicle,<missing>,0.23076923076923078,0.12457142857142857
+smotenc,fully_balanced,Fatal Injury,Service_year_of_vehicle,2-5yr,0.15384615384615385,0.3474285714285714
+smotenc,fully_balanced,Fatal Injury,Service_year_of_vehicle,unknown,0.15384615384615385,0.22628571428571428
+smotenc,fully_balanced,Fatal Injury,Service_year_of_vehicle,1-2yr,0.15384615384615385,0.13028571428571428
+smotenc,fully_balanced,Fatal Injury,Service_year_of_vehicle,above 10yr,0.15384615384615385,0.06628571428571428
+smotenc,fully_balanced,Fatal Injury,Service_year_of_vehicle,5-10yr,0.07692307692307693,0.06514285714285714
+smotenc,fully_balanced,Fatal Injury,Service_year_of_vehicle,below 1yr,0.07692307692307693,0.04
+smotenc,fully_balanced,Fatal Injury,Area_accident_occured,other,0.38461538461538464,0.6822857142857143
+smotenc,fully_balanced,Fatal Injury,Area_accident_occured,residential areas,0.3076923076923077,0.24571428571428572
+smotenc,fully_balanced,Fatal Injury,Area_accident_occured,recreational areas,0.15384615384615385,0.072
+smotenc,fully_balanced,Fatal Injury,Area_accident_occured,unknown,0.07692307692307693,0.0
+smotenc,fully_balanced,Fatal Injury,Area_accident_occured,office areas,0.07692307692307693,0.0
+smotenc,fully_balanced,Fatal Injury,Lanes_or_Medians,two-way (divided with broken lines road marking),0.46153846153846156,0.6502857142857142
+smotenc,fully_balanced,Fatal Injury,Lanes_or_Medians,undivided two way,0.3076923076923077,0.3497142857142857
+smotenc,fully_balanced,Fatal Injury,Lanes_or_Medians,other,0.15384615384615385,0.0
+smotenc,fully_balanced,Fatal Injury,Lanes_or_Medians,<missing>,0.07692307692307693,0.0
+smotenc,fully_balanced,Fatal Injury,Road_allignment,tangent road with flat terrain,1.0,1.0
+smotenc,fully_balanced,Fatal Injury,Types_of_Junction,no junction,0.6153846153846154,0.8102857142857143
+smotenc,fully_balanced,Fatal Injury,Types_of_Junction,y shape,0.23076923076923078,0.096
+smotenc,fully_balanced,Fatal Injury,Types_of_Junction,<missing>,0.15384615384615385,0.09371428571428571
+smotenc,fully_balanced,Fatal Injury,Road_surface_type,asphalt roads,0.9230769230769231,1.0
+smotenc,fully_balanced,Fatal Injury,Road_surface_type,<missing>,0.07692307692307693,0.0
+smotenc,fully_balanced,Fatal Injury,Road_surface_conditions,dry,0.7692307692307693,0.9268571428571428
+smotenc,fully_balanced,Fatal Injury,Road_surface_conditions,wet or damp,0.23076923076923078,0.07314285714285715
+smotenc,fully_balanced,Fatal Injury,Light_conditions,daylight,0.6923076923076923,0.9428571428571428
+smotenc,fully_balanced,Fatal Injury,Light_conditions,darkness - lights lit,0.3076923076923077,0.05714285714285714
+smotenc,fully_balanced,Fatal Injury,Weather_conditions,normal,0.8461538461538461,1.0
+smotenc,fully_balanced,Fatal Injury,Weather_conditions,raining,0.15384615384615385,0.0
+smotenc,fully_balanced,Fatal Injury,Type_of_collision,vehicle with vehicle collision,0.6153846153846154,0.9257142857142857
+smotenc,fully_balanced,Fatal Injury,Type_of_collision,collision with roadside objects,0.23076923076923078,0.07428571428571429
+smotenc,fully_balanced,Fatal Injury,Type_of_collision,collision with pedestrians,0.15384615384615385,0.0
+smotenc,fully_balanced,Fatal Injury,Number_of_vehicles_involved,2.0,0.5384615384615384,0.5908571428571429
+smotenc,fully_balanced,Fatal Injury,Number_of_vehicles_involved,3.0,0.23076923076923078,0.2377142857142857
+smotenc,fully_balanced,Fatal Injury,Number_of_vehicles_involved,1.0,0.23076923076923078,0.17142857142857143

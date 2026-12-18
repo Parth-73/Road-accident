@@ -1,0 +1,77 @@
+{"time": "2026-12-18T02:06:44.887560+00:00", "level": "INFO", "message": "Starting phase2-screen (smoke=False)"}
+{"time": "2026-12-18T02:06:44.996124+00:00", "level": "INFO", "message": "Starting phase2-screen (smoke=False)"}
+{"time": "2026-12-18T02:06:45.012730+00:00", "level": "INFO", "message": "Validation fit xgboost__random_oversampling__conservative"}
+{"time": "2026-12-18T02:06:45.153032+00:00", "level": "INFO", "message": "Validation fit catboost__random_oversampling__conservative"}
+{"time": "2026-12-18T02:06:48.486454+00:00", "level": "INFO", "message": "Validation fit xgboost__smotenc__conservative"}
+{"time": "2026-12-18T02:06:50.073485+00:00", "level": "INFO", "message": "Validation fit xgboost__smotenc_weighted__conservative"}
+{"time": "2026-12-18T02:06:51.471147+00:00", "level": "INFO", "message": "Validation fit xgboost__random_oversampling__moderate"}
+{"time": "2026-12-18T02:06:53.704433+00:00", "level": "INFO", "message": "Validation fit xgboost__smotenc__moderate"}
+{"time": "2026-12-18T02:06:55.203363+00:00", "level": "INFO", "message": "Validation fit xgboost__smotenc_weighted__moderate"}
+{"time": "2026-12-18T02:06:56.745236+00:00", "level": "INFO", "message": "Validation fit xgboost__random_oversampling__aggressive"}
+{"time": "2026-12-18T02:06:59.186084+00:00", "level": "INFO", "message": "Validation fit xgboost__smotenc__aggressive"}
+{"time": "2026-12-18T02:07:00.782375+00:00", "level": "INFO", "message": "Validation fit xgboost__smotenc_weighted__aggressive"}
+{"time": "2026-12-18T02:07:02.434555+00:00", "level": "INFO", "message": "Validation fit xgboost__random_oversampling__strong"}
+{"time": "2026-12-18T02:07:05.320880+00:00", "level": "INFO", "message": "Validation fit xgboost__smotenc__strong"}
+{"time": "2026-12-18T02:07:07.194040+00:00", "level": "INFO", "message": "Validation fit xgboost__smotenc_weighted__strong"}
+{"time": "2026-12-18T02:07:09.173024+00:00", "level": "INFO", "message": "Validation fit xgboost__random_oversampling__fully_balanced"}
+{"time": "2026-12-18T02:07:13.424259+00:00", "level": "INFO", "message": "Validation fit xgboost__smotenc__fully_balanced"}
+{"time": "2026-12-18T02:07:15.868803+00:00", "level": "INFO", "message": "Validation fit xgboost__smotenc_weighted__fully_balanced"}
+{"time": "2026-12-18T02:07:18.312643+00:00", "level": "INFO", "message": "Completed phase2-screen"}
+{"time": "2026-12-18T02:07:22.086948+00:00", "level": "INFO", "message": "Validation fit catboost__smotenc__conservative"}
+{"time": "2026-12-18T02:07:54.396484+00:00", "level": "INFO", "message": "Validation fit catboost__smotenc_weighted__conservative"}
+{"time": "2026-12-18T02:07:55.618018+00:00", "level": "INFO", "message": "Starting phase2-quality (smoke=False)"}
+{"time": "2026-12-18T02:08:15.958328+00:00", "level": "INFO", "message": "Quality diagnostics random_oversampling__conservative"}
+{"time": "2026-12-18T02:08:28.006516+00:00", "level": "ERROR", "message": "Pipeline failed during phase2-quality", "exception": "Traceback (most recent call last):\n  File \"D:\\Projects\\SIP-II\\road-accident-severity-prediction\\run_pipeline.py\", line 82, in main\n    execute(stage, run, options.model)\n  File \"D:\\Projects\\SIP-II\\road-accident-severity-prediction\\run_pipeline.py\", line 27, in execute\n    execute_phase2(stage, Phase2Run(run.smoke), model)\n  File \"D:\\Projects\\SIP-II\\road-accident-severity-prediction\\src\\phase2\\experiment.py\", line 286, in execute\n    diagnostics(phase)\n  File \"D:\\Projects\\SIP-II\\road-accident-severity-prediction\\src\\phase2\\quality.py\", line 206, in diagnostics\n    added.assign(severity=[CLASSES[label] for label in new_y]).join(pd.concat(diagnostics_file)).to_csv(\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\parth\\AppData\\Local\\Temp\\road-accident-severity-prediction\\.venv\\Lib\\site-packages\\pandas\\core\\frame.py\", line 10757, in join\n    return merge(\n           ^^^^^^\n  File \"C:\\Users\\parth\\AppData\\Local\\Temp\\road-accident-severity-prediction\\.venv\\Lib\\site-packages\\pandas\\core\\reshape\\merge.py\", line 184, in merge\n    return op.get_result(copy=copy)\n           ^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\parth\\AppData\\Local\\Temp\\road-accident-severity-prediction\\.venv\\Lib\\site-packages\\pandas\\core\\reshape\\merge.py\", line 888, in get_result\n    result = self._reindex_and_concat(\n             ^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\parth\\AppData\\Local\\Temp\\road-accident-severity-prediction\\.venv\\Lib\\site-packages\\pandas\\core\\reshape\\merge.py\", line 840, in _reindex_and_concat\n    llabels, rlabels = _items_overlap_with_suffix(\n                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\parth\\AppData\\Local\\Temp\\road-accident-severity-prediction\\.venv\\Lib\\site-packages\\pandas\\core\\reshape\\merge.py\", line 2721, in _items_overlap_with_suffix\n    raise ValueError(f\"columns overlap but no suffix specified: {to_rename}\")\nValueError: columns overlap but no suffix specified: Index(['severity'], dtype='object')"}
+{"time": "2026-12-18T02:08:35.897640+00:00", "level": "INFO", "message": "Validation fit catboost__random_oversampling__moderate"}
+{"time": "2026-12-18T02:09:28.222997+00:00", "level": "INFO", "message": "Validation fit catboost__smotenc__moderate"}
+{"time": "2026-12-18T02:09:52.170089+00:00", "level": "INFO", "message": "Starting phase2-quality (smoke=False)"}
+{"time": "2026-12-18T02:10:04.397234+00:00", "level": "INFO", "message": "Quality diagnostics random_oversampling__conservative"}
+{"time": "2026-12-18T02:10:16.445835+00:00", "level": "INFO", "message": "Quality diagnostics random_oversampling__moderate"}
+{"time": "2026-12-18T02:10:24.593288+00:00", "level": "INFO", "message": "Validation fit catboost__smotenc_weighted__moderate"}
+{"time": "2026-12-18T02:10:24.980767+00:00", "level": "INFO", "message": "Quality diagnostics random_oversampling__aggressive"}
+{"time": "2026-12-18T02:10:33.530002+00:00", "level": "INFO", "message": "Quality diagnostics random_oversampling__strong"}
+{"time": "2026-12-18T02:10:41.716182+00:00", "level": "INFO", "message": "Quality diagnostics random_oversampling__fully_balanced"}
+{"time": "2026-12-18T02:10:51.284697+00:00", "level": "INFO", "message": "Quality diagnostics smotenc__conservative"}
+{"time": "2026-12-18T02:11:05.087707+00:00", "level": "INFO", "message": "Quality diagnostics smotenc__moderate"}
+{"time": "2026-12-18T02:11:16.939612+00:00", "level": "INFO", "message": "Quality diagnostics smotenc__aggressive"}
+{"time": "2026-12-18T02:11:20.440731+00:00", "level": "INFO", "message": "Validation fit catboost__random_oversampling__aggressive"}
+{"time": "2026-12-18T02:11:24.952871+00:00", "level": "INFO", "message": "Quality diagnostics smotenc__strong"}
+{"time": "2026-12-18T02:11:33.130672+00:00", "level": "INFO", "message": "Quality diagnostics smotenc__fully_balanced"}
+{"time": "2026-12-18T02:11:42.254198+00:00", "level": "INFO", "message": "Completed phase2-quality"}
+{"time": "2026-12-18T02:12:03.249697+00:00", "level": "INFO", "message": "Validation fit catboost__smotenc__aggressive"}
+{"time": "2026-12-18T02:12:06.767500+00:00", "level": "INFO", "message": "Starting phase2-screen (smoke=False)"}
+{"time": "2026-12-18T02:12:06.816176+00:00", "level": "INFO", "message": "Starting phase2-screen (smoke=False)"}
+{"time": "2026-12-18T02:12:06.879178+00:00", "level": "INFO", "message": "Validation fit catboost__random_oversampling__strong"}
+{"time": "2026-12-18T02:12:06.936478+00:00", "level": "INFO", "message": "Validation fit catboost__random_oversampling__fully_balanced"}
+{"time": "2026-12-18T02:13:07.370321+00:00", "level": "INFO", "message": "Validation fit catboost__smotenc_weighted__aggressive"}
+{"time": "2026-12-18T02:13:22.128052+00:00", "level": "INFO", "message": "Validation fit catboost__smotenc__strong"}
+{"time": "2026-12-18T02:13:39.444035+00:00", "level": "INFO", "message": "Validation fit catboost__smotenc__fully_balanced"}
+{"time": "2026-12-18T02:14:23.555272+00:00", "level": "INFO", "message": "Validation fit catboost__smotenc__strong"}
+{"time": "2026-12-18T02:14:43.062822+00:00", "level": "INFO", "message": "Validation fit catboost__smotenc_weighted__strong"}
+{"time": "2026-12-18T02:15:19.488204+00:00", "level": "INFO", "message": "Validation fit catboost__smotenc_weighted__fully_balanced"}
+{"time": "2026-12-18T02:15:45.650033+00:00", "level": "INFO", "message": "Validation fit catboost__smotenc_weighted__strong"}
+{"time": "2026-12-18T02:16:05.323157+00:00", "level": "INFO", "message": "Completed phase2-screen"}
+{"time": "2026-12-18T02:16:07.933034+00:00", "level": "INFO", "message": "Starting phase2-quality (smoke=False)"}
+{"time": "2026-12-18T02:16:21.865686+00:00", "level": "INFO", "message": "Quality diagnostics random_oversampling__conservative"}
+{"time": "2026-12-18T02:16:34.968860+00:00", "level": "INFO", "message": "Quality diagnostics random_oversampling__moderate"}
+{"time": "2026-12-18T02:16:45.466321+00:00", "level": "INFO", "message": "Quality diagnostics random_oversampling__aggressive"}
+{"time": "2026-12-18T02:16:55.490047+00:00", "level": "INFO", "message": "Completed phase2-screen"}
+{"time": "2026-12-18T02:16:55.972790+00:00", "level": "INFO", "message": "Quality diagnostics random_oversampling__strong"}
+{"time": "2026-12-18T02:16:59.368094+00:00", "level": "INFO", "message": "Starting phase2-final (smoke=False)"}
+{"time": "2026-12-18T02:17:02.267071+00:00", "level": "INFO", "message": "Completed phase2-screen"}
+{"time": "2026-12-18T02:17:04.731865+00:00", "level": "INFO", "message": "Validation fit random_forest__random_oversampling__strong"}
+{"time": "2026-12-18T02:17:05.133916+00:00", "level": "INFO", "message": "Quality diagnostics random_oversampling__fully_balanced"}
+{"time": "2026-12-18T02:17:07.275494+00:00", "level": "INFO", "message": "Validation fit lightgbm__random_oversampling__strong"}
+{"time": "2026-12-18T02:17:09.232353+00:00", "level": "INFO", "message": "Validation fit mlp__random_oversampling__strong"}
+{"time": "2026-12-18T02:17:14.720183+00:00", "level": "INFO", "message": "Quality diagnostics smotenc__conservative"}
+{"time": "2026-12-18T02:17:23.529969+00:00", "level": "INFO", "message": "Validation fit random_forest__random_oversampling__fully_balanced"}
+{"time": "2026-12-18T02:17:26.817521+00:00", "level": "INFO", "message": "Validation fit lightgbm__random_oversampling__fully_balanced"}
+{"time": "2026-12-18T02:17:28.700977+00:00", "level": "INFO", "message": "Quality diagnostics smotenc__moderate"}
+{"time": "2026-12-18T02:17:29.437096+00:00", "level": "INFO", "message": "Validation fit mlp__random_oversampling__fully_balanced"}
+{"time": "2026-12-18T02:17:42.063089+00:00", "level": "INFO", "message": "Quality diagnostics smotenc__aggressive"}
+{"time": "2026-12-18T02:17:51.749492+00:00", "level": "INFO", "message": "Quality diagnostics smotenc__strong"}
+{"time": "2026-12-18T02:18:06.327039+00:00", "level": "INFO", "message": "Quality diagnostics smotenc__fully_balanced"}
+{"time": "2026-12-18T02:18:31.103026+00:00", "level": "INFO", "message": "Completed phase2-quality"}
+{"time": "2026-12-18T02:24:44.316993+00:00", "level": "INFO", "message": "Completed phase2-final"}
+{"time": "2026-12-18T02:24:47.099478+00:00", "level": "INFO", "message": "Starting phase2-report (smoke=False)"}
+{"time": "2026-12-18T02:24:57.982124+00:00", "level": "INFO", "message": "Completed phase2-report"}

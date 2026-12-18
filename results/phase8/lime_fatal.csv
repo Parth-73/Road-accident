@@ -1,0 +1,11 @@
+feature,local_weight
+nominal__Road_surface_type_gravel roads <= 0.00,0.0068328104562692
+nominal__Vehicle_driver_relation_unknown <= 0.00,-0.006473929108610106
+nominal__Type_of_collision_collision with animals <= 0.00,0.006356194072855172
+nominal__Owner_of_vehicle_other <= 0.00,0.006137743013614845
+nominal__Types_of_Junction_o shape <= 0.00,0.0058827679425698
+nominal__Weather_conditions_raining and windy <= 0.00,0.005785889987769624
+nominal__Type_of_vehicle_motorcycle <= 0.00,0.0038270717287536803
+nominal__Type_of_collision_fall from vehicles <= 0.00,0.0034225819545427656
+nominal__Road_surface_type_asphalt roads with some distress <= 0.00,0.0012472107789870117
+nominal__Educational_level_status_unknown <= 0.00,0.00048240127601113336

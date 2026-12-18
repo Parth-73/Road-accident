@@ -1,0 +1,21 @@
+{"time": "2026-12-18T02:23:43.898954+00:00", "level": "INFO", "message": "Starting phase2 (smoke=True)"}
+{"time": "2026-12-18T02:23:44.198705+00:00", "level": "INFO", "message": "Validation fit xgboost__random_oversampling__conservative"}
+{"time": "2026-12-18T02:23:44.659334+00:00", "level": "INFO", "message": "Validation fit catboost__random_oversampling__conservative"}
+{"time": "2026-12-18T02:23:45.768458+00:00", "level": "INFO", "message": "Validation fit xgboost__smotenc__conservative"}
+{"time": "2026-12-18T02:23:46.077906+00:00", "level": "INFO", "message": "Validation fit catboost__smotenc__conservative"}
+{"time": "2026-12-18T02:23:46.638431+00:00", "level": "INFO", "message": "Validation fit xgboost__smotenc_weighted__conservative"}
+{"time": "2026-12-18T02:23:46.918867+00:00", "level": "INFO", "message": "Validation fit catboost__smotenc_weighted__conservative"}
+{"time": "2026-12-18T02:23:47.588856+00:00", "level": "INFO", "message": "Validation fit xgboost__random_oversampling__fully_balanced"}
+{"time": "2026-12-18T02:23:47.903903+00:00", "level": "INFO", "message": "Validation fit catboost__random_oversampling__fully_balanced"}
+{"time": "2026-12-18T02:23:49.124986+00:00", "level": "INFO", "message": "Validation fit xgboost__smotenc__fully_balanced"}
+{"time": "2026-12-18T02:23:49.442468+00:00", "level": "INFO", "message": "Validation fit catboost__smotenc__fully_balanced"}
+{"time": "2026-12-18T02:23:50.226828+00:00", "level": "INFO", "message": "Validation fit xgboost__smotenc_weighted__fully_balanced"}
+{"time": "2026-12-18T02:23:50.495337+00:00", "level": "INFO", "message": "Validation fit catboost__smotenc_weighted__fully_balanced"}
+{"time": "2026-12-18T02:23:51.290925+00:00", "level": "INFO", "message": "Validation fit random_forest__smotenc__fully_balanced"}
+{"time": "2026-12-18T02:23:51.890146+00:00", "level": "INFO", "message": "Validation fit lightgbm__smotenc__fully_balanced"}
+{"time": "2026-12-18T02:23:52.471499+00:00", "level": "INFO", "message": "Validation fit mlp__smotenc__fully_balanced"}
+{"time": "2026-12-18T02:24:18.619875+00:00", "level": "INFO", "message": "Quality diagnostics random_oversampling__conservative"}
+{"time": "2026-12-18T02:24:28.596578+00:00", "level": "INFO", "message": "Quality diagnostics random_oversampling__fully_balanced"}
+{"time": "2026-12-18T02:24:36.728801+00:00", "level": "INFO", "message": "Quality diagnostics smotenc__conservative"}
+{"time": "2026-12-18T02:24:45.954893+00:00", "level": "INFO", "message": "Quality diagnostics smotenc__fully_balanced"}
+{"time": "2026-12-18T02:25:00.956704+00:00", "level": "INFO", "message": "Completed phase2"}

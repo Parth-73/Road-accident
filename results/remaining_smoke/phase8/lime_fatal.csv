@@ -1,0 +1,11 @@
+feature,local_weight
+nominal__Area_accident_occured_unknown <= 0.00,-0.01719127382250187
+nominal__Area_accident_occured_recreational areas <= 0.00,-0.015411868254674322
+nominal__Road_surface_type_gravel roads <= 0.00,0.01242168828776845
+nominal__Type_of_vehicle_motorcycle <= 0.00,-0.008901535031051731
+nominal__Vehicle_driver_relation_other <= 0.00,0.008788737670827886
+nominal__Road_allignment_sharp reverse curve <= 0.00,0.008647880681509797
+nominal__Road_allignment_<missing> <= 0.00,-0.008425252758134136
+nominal__Types_of_Junction_unknown <= 0.00,-0.008272697151059598
+nominal__Weather_conditions_windy <= 0.00,0.004317511053651138
+nominal__Area_accident_occured_rural village areasoffice areas <= 0.00,-0.0005238583672113826

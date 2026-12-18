@@ -1,0 +1,165 @@
+{
+  "signature": "19ec3dcd31fc061c40c4938cfb016fd14725c3a5454b2246a6f17e52d2eabd06",
+  "phase": 7,
+  "key": "calibrated__s42",
+  "seed": 42,
+  "id": "calibrated",
+  "model": "ensemble",
+  "ensemble": "calibrated",
+  "neural_base": "wide_deep_focal__s42",
+  "train_size": 1050,
+  "cv_mean": 0.3439677017963225,
+  "cv_std": 0.014140327373858194,
+  "folds": [
+    {
+      "fold": 1,
+      "accuracy": 0.7276190476190476,
+      "balanced_accuracy": 0.35327327327327324,
+      "macro_precision": 0.35580554876226195,
+      "macro_recall": 0.35327327327327324,
+      "macro_f1": 0.3539664231705754,
+      "weighted_f1": 0.7418729060251551,
+      "mcc": 0.0760955573022648,
+      "auroc": 0.4798888528434236,
+      "macro_average_precision": 0.3514064487237243,
+      "log_loss": 0.8117421696748128,
+      "fatal_precision": 0.0,
+      "fatal_recall": 0.0,
+      "fatal_f1": 0.0,
+      "undefined_metrics": "",
+      "macro_auprc": 0.3486186572868919,
+      "serious_f1": 0.2222222222222222,
+      "fatal_support": 6,
+      "per_class": [
+        {
+          "severity": "Slight Injury",
+          "precision": 0.8605200945626478,
+          "recall": 0.8198198198198198,
+          "f1": 0.839677047289504,
+          "support": 444,
+          "predicted_count": 423,
+          "undefined_metrics": ""
+        },
+        {
+          "severity": "Serious Injury",
+          "precision": 0.20689655172413793,
+          "recall": 0.24,
+          "f1": 0.2222222222222222,
+          "support": 75,
+          "predicted_count": 87,
+          "undefined_metrics": ""
+        },
+        {
+          "severity": "Fatal Injury",
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 6,
+          "predicted_count": 15,
+          "undefined_metrics": ""
+        }
+      ]
+    },
+    {
+      "fold": 2,
+      "accuracy": 0.72,
+      "balanced_accuracy": 0.3325825825825826,
+      "macro_precision": 0.33579126488939304,
+      "macro_recall": 0.3325825825825826,
+      "macro_f1": 0.33396898042206963,
+      "weighted_f1": 0.7298666957248193,
+      "mcc": 0.01752985096286151,
+      "auroc": 0.517252632396522,
+      "macro_average_precision": 0.34938724132905,
+      "log_loss": 0.7668363036721636,
+      "fatal_precision": 0.0,
+      "fatal_recall": 0.0,
+      "fatal_f1": 0.0,
+      "undefined_metrics": "",
+      "macro_auprc": 0.347100323123521,
+      "serious_f1": 0.16666666666666666,
+      "fatal_support": 7,
+      "per_class": [
+        {
+          "severity": "Slight Injury",
+          "precision": 0.8488372093023255,
+          "recall": 0.8220720720720721,
+          "f1": 0.8352402745995423,
+          "support": 444,
+          "predicted_count": 430,
+          "undefined_metrics": ""
+        },
+        {
+          "severity": "Serious Injury",
+          "precision": 0.15853658536585366,
+          "recall": 0.17567567567567569,
+          "f1": 0.16666666666666666,
+          "support": 74,
+          "predicted_count": 82,
+          "undefined_metrics": ""
+        },
+        {
+          "severity": "Fatal Injury",
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 7,
+          "predicted_count": 13,
+          "undefined_metrics": ""
+        }
+      ]
+    }
+  ],
+  "training_seconds": 0.759170900011668,
+  "inference_seconds": 0.2360490999999456,
+  "model_bytes": 208850,
+  "parameters_count": null,
+  "peak_gpu_bytes": null,
+  "device": "cpu",
+  "accuracy": 0.7288888888888889,
+  "balanced_accuracy": 0.4403874269005848,
+  "macro_precision": 0.4141065028161803,
+  "macro_recall": 0.4403874269005848,
+  "macro_f1": 0.4251311829908209,
+  "weighted_f1": 0.7347293925509233,
+  "mcc": 0.030300575824537684,
+  "auroc": 0.6300142018893723,
+  "macro_average_precision": 0.3930766284007751,
+  "log_loss": 0.758003852457967,
+  "fatal_precision": 0.25,
+  "fatal_recall": 0.3333333333333333,
+  "fatal_f1": 0.2857142857142857,
+  "undefined_metrics": "",
+  "macro_auprc": 0.3746870687743599,
+  "serious_f1": 0.14925373134328357,
+  "fatal_support": 3,
+  "per_class": [
+    {
+      "severity": "Slight Injury",
+      "precision": 0.8494623655913979,
+      "recall": 0.8315789473684211,
+      "f1": 0.8404255319148937,
+      "support": 190,
+      "predicted_count": 186,
+      "undefined_metrics": ""
+    },
+    {
+      "severity": "Serious Injury",
+      "precision": 0.14285714285714285,
+      "recall": 0.15625,
+      "f1": 0.14925373134328357,
+      "support": 32,
+      "predicted_count": 35,
+      "undefined_metrics": ""
+    },
+    {
+      "severity": "Fatal Injury",
+      "precision": 0.25,
+      "recall": 0.3333333333333333,
+      "f1": 0.2857142857142857,
+      "support": 3,
+      "predicted_count": 4,
+      "undefined_metrics": ""
+    }
+  ]
+}

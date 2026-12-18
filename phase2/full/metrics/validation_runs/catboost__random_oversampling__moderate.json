@@ -1,0 +1,69 @@
+{
+  "signature": "4b12ecade83f170b124ce892f7ad3dde091b42729d26ec151a24b63b38ba5645",
+  "row": {
+    "key": "catboost__random_oversampling__moderate",
+    "model": "catboost",
+    "strategy": "random_oversampling",
+    "ratio": "moderate",
+    "target_serious": 0.35,
+    "target_fatal": 0.1,
+    "accuracy": 0.8359501894964808,
+    "balanced_accuracy": 0.3770540928141705,
+    "macro_precision": 0.48707804235599034,
+    "macro_recall": 0.3770540928141705,
+    "macro_f1": 0.3852720006493721,
+    "weighted_f1": 0.7881368355009994,
+    "mcc": 0.10803501026181092,
+    "auroc": 0.7053305442706433,
+    "macro_average_precision": 0.4228921927909375,
+    "log_loss": 0.4675009448533585,
+    "fatal_precision": 0.25,
+    "fatal_recall": 0.08333333333333333,
+    "fatal_f1": 0.125,
+    "undefined_metrics": "",
+    "per_class": [
+      {
+        "severity": "Slight Injury",
+        "precision": 0.8527435610302352,
+        "recall": 0.9750320102432779,
+        "f1": 0.9097968936678614,
+        "support": 1562,
+        "predicted_count": 1786,
+        "undefined_metrics": ""
+      },
+      {
+        "severity": "Serious Injury",
+        "precision": 0.3584905660377358,
+        "recall": 0.07279693486590039,
+        "f1": 0.12101910828025478,
+        "support": 261,
+        "predicted_count": 53,
+        "undefined_metrics": ""
+      },
+      {
+        "severity": "Fatal Injury",
+        "precision": 0.25,
+        "recall": 0.08333333333333333,
+        "f1": 0.125,
+        "support": 24,
+        "predicted_count": 8,
+        "undefined_metrics": ""
+      }
+    ],
+    "training_seconds": 51.1169174000097,
+    "train_counts": [
+      7290,
+      2552,
+      729
+    ],
+    "parameters": {
+      "iterations": 500,
+      "depth": 6,
+      "learning_rate": 0.05,
+      "loss_function": "MultiClass"
+    },
+    "weights": null,
+    "device": "cpu",
+    "macro_auprc": 0.4152979497777996
+  }
+}

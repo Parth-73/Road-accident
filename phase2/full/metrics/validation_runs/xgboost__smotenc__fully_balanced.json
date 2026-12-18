@@ -1,0 +1,71 @@
+{
+  "signature": "4b12ecade83f170b124ce892f7ad3dde091b42729d26ec151a24b63b38ba5645",
+  "row": {
+    "key": "xgboost__smotenc__fully_balanced",
+    "model": "xgboost",
+    "strategy": "smotenc",
+    "ratio": "fully_balanced",
+    "target_serious": 1.0,
+    "target_fatal": 1.0,
+    "accuracy": 0.7022198159177044,
+    "balanced_accuracy": 0.39226999638607213,
+    "macro_precision": 0.3671649316379664,
+    "macro_recall": 0.39226999638607213,
+    "macro_f1": 0.37147128987231864,
+    "weighted_f1": 0.7257155985144058,
+    "mcc": 0.06901714468497691,
+    "auroc": 0.6305347000886926,
+    "macro_average_precision": 0.39239553618349143,
+    "log_loss": 0.6518626938425816,
+    "fatal_precision": 0.047619047619047616,
+    "fatal_recall": 0.125,
+    "fatal_f1": 0.06896551724137931,
+    "undefined_metrics": "",
+    "per_class": [
+      {
+        "severity": "Slight Injury",
+        "precision": 0.8583450210378681,
+        "recall": 0.7836107554417413,
+        "f1": 0.8192771084337349,
+        "support": 1562,
+        "predicted_count": 1426,
+        "undefined_metrics": ""
+      },
+      {
+        "severity": "Serious Injury",
+        "precision": 0.19553072625698323,
+        "recall": 0.2681992337164751,
+        "f1": 0.22617124394184168,
+        "support": 261,
+        "predicted_count": 358,
+        "undefined_metrics": ""
+      },
+      {
+        "severity": "Fatal Injury",
+        "precision": 0.047619047619047616,
+        "recall": 0.125,
+        "f1": 0.06896551724137931,
+        "support": 24,
+        "predicted_count": 63,
+        "undefined_metrics": ""
+      }
+    ],
+    "training_seconds": 2.2938590999983717,
+    "train_counts": [
+      7290,
+      7290,
+      7290
+    ],
+    "parameters": {
+      "n_estimators": 300,
+      "max_depth": 6,
+      "learning_rate": 0.05,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8,
+      "objective": "multi:softprob"
+    },
+    "weights": null,
+    "device": "cpu",
+    "macro_auprc": 0.3893718501773671
+  }
+}

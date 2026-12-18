@@ -1,0 +1,7 @@
+split,severity,precision,recall,f1,support,predicted_count,undefined_metrics
+validation,Slight Injury,0.8617021276595744,0.8526315789473684,0.8571428571428571,190,188,
+validation,Serious Injury,0.21621621621621623,0.25,0.2318840579710145,32,37,
+validation,Fatal Injury,0.0,0.0,0.0,3,0,precision
+test,Slight Injury,0.8697916666666666,0.8743455497382199,0.8720626631853786,191,192,
+test,Serious Injury,0.24242424242424243,0.25806451612903225,0.25,31,33,
+test,Fatal Injury,0.0,0.0,0.0,3,0,precision

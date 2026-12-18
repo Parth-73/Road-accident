@@ -1,0 +1,73 @@
+{
+  "signature": "4b12ecade83f170b124ce892f7ad3dde091b42729d26ec151a24b63b38ba5645",
+  "row": {
+    "key": "catboost__smotenc_weighted__strong",
+    "model": "catboost",
+    "strategy": "smotenc_weighted",
+    "ratio": "strong",
+    "target_serious": 0.75,
+    "target_fatal": 0.35,
+    "accuracy": 0.7103410936654033,
+    "balanced_accuracy": 0.39759849588649976,
+    "macro_precision": 0.3825561635240946,
+    "macro_recall": 0.39759849588649976,
+    "macro_f1": 0.3863189020859397,
+    "weighted_f1": 0.7310450602380433,
+    "mcc": 0.07702684217069655,
+    "auroc": 0.6376167712352864,
+    "macro_average_precision": 0.38380624285343434,
+    "log_loss": 0.6370498241856615,
+    "fatal_precision": 0.0967741935483871,
+    "fatal_recall": 0.125,
+    "fatal_f1": 0.10909090909090909,
+    "undefined_metrics": "",
+    "per_class": [
+      {
+        "severity": "Slight Injury",
+        "precision": 0.8614206128133705,
+        "recall": 0.791933418693982,
+        "f1": 0.8252168112074717,
+        "support": 1562,
+        "predicted_count": 1436,
+        "undefined_metrics": ""
+      },
+      {
+        "severity": "Serious Injury",
+        "precision": 0.18947368421052632,
+        "recall": 0.27586206896551724,
+        "f1": 0.22464898595943839,
+        "support": 261,
+        "predicted_count": 380,
+        "undefined_metrics": ""
+      },
+      {
+        "severity": "Fatal Injury",
+        "precision": 0.0967741935483871,
+        "recall": 0.125,
+        "f1": 0.10909090909090909,
+        "support": 24,
+        "predicted_count": 31,
+        "undefined_metrics": ""
+      }
+    ],
+    "training_seconds": 76.35454980000213,
+    "train_counts": [
+      7290,
+      5468,
+      2552
+    ],
+    "parameters": {
+      "iterations": 500,
+      "depth": 6,
+      "learning_rate": 0.05,
+      "loss_function": "MultiClass"
+    },
+    "weights": {
+      "0": 0.7000457247370827,
+      "1": 0.9333089490368203,
+      "2": 1.9997387669801463
+    },
+    "device": "cpu",
+    "macro_auprc": 0.3811776383151532
+  }
+}

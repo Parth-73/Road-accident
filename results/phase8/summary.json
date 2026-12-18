@@ -1,0 +1,9 @@
+{
+  "explained_models": [
+    "catboost",
+    "lightgbm",
+    "neural",
+    "xgboost"
+  ],
+  "failed_models": {}
+}

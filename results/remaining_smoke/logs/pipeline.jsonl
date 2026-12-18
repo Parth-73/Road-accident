@@ -1,0 +1,69 @@
+{"time": "2026-12-18T03:35:21.092444+00:00", "level": "INFO", "message": "Starting phase4 (smoke=True)"}
+{"time": "2026-12-18T03:35:26.219818+00:00", "level": "INFO", "message": "Phase 4 xgboost_reference__s42"}
+{"time": "2026-12-18T03:35:28.630390+00:00", "level": "INFO", "message": "Phase 4 lightgbm_balanced__s42"}
+{"time": "2026-12-18T03:35:29.297332+00:00", "level": "INFO", "message": "Phase 4 xgb_weight_1__s42"}
+{"time": "2026-12-18T03:35:29.710457+00:00", "level": "INFO", "message": "Phase 4 xgb_effective_0.9__s42"}
+{"time": "2026-12-18T03:35:30.169947+00:00", "level": "INFO", "message": "Phase 4 mlp_focal_1.0__s42"}
+{"time": "2026-12-18T03:35:32.221348+00:00", "level": "ERROR", "message": "Failed mlp_focal_1.0__s42", "exception": "Traceback (most recent call last):\n  File \"D:\\Projects\\SIP-II\\road-accident-severity-prediction\\src\\study\\core.py\", line 148, in run_trials\n    model = fit(study.train.take(tr), spec, seed, number)\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\Projects\\SIP-II\\road-accident-severity-prediction\\src\\study\\phase4.py\", line 53, in fit\n    return fit_neural(study, part, \"mlp\", seed, neural, spec.get(\"gamma\", 0), lambda y: weights(spec, y))\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\Projects\\SIP-II\\road-accident-severity-prediction\\src\\advanced_models\\__init__.py\", line 150, in fit_neural\n    weights = None if weights_fn is None else torch.tensor(weights_fn(real.y), dtype=torch.float32, device=device)\n                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nTypeError: must be real number, not NoneType"}
+{"time": "2026-12-18T03:35:32.228520+00:00", "level": "INFO", "message": "Phase 4 mlp_effective_focal_1.0__s42"}
+{"time": "2026-12-18T03:35:34.002999+00:00", "level": "INFO", "message": "Completed phase4"}
+{"time": "2026-12-18T03:36:06.390853+00:00", "level": "INFO", "message": "Starting phase5 (smoke=True)"}
+{"time": "2026-12-18T03:36:06.540500+00:00", "level": "INFO", "message": "Phase 5 all__s42"}
+{"time": "2026-12-18T03:36:07.568084+00:00", "level": "INFO", "message": "Phase 5 interactions__s42"}
+{"time": "2026-12-18T03:36:08.400762+00:00", "level": "INFO", "message": "Phase 5 pca__s42"}
+{"time": "2026-12-18T03:36:08.984433+00:00", "level": "INFO", "message": "Phase 5 svd__s42"}
+{"time": "2026-12-18T03:36:09.489332+00:00", "level": "INFO", "message": "Phase 5 tree_0.5__s42"}
+{"time": "2026-12-18T03:36:10.180019+00:00", "level": "INFO", "message": "Phase 5 chi_square_0.5__s42"}
+{"time": "2026-12-18T03:36:10.748926+00:00", "level": "INFO", "message": "Phase 5 mutual_information_0.5__s42"}
+{"time": "2026-12-18T03:36:11.738728+00:00", "level": "INFO", "message": "Phase 5 permutation_0.5__s42"}
+{"time": "2026-12-18T03:36:14.083409+00:00", "level": "INFO", "message": "Phase 5 shap_0.5__s42"}
+{"time": "2026-12-18T03:36:17.824787+00:00", "level": "INFO", "message": "Phase 5 rfe_0.5__s42"}
+{"time": "2026-12-18T03:36:22.632003+00:00", "level": "INFO", "message": "Phase 5 sequential_0.5__s42"}
+{"time": "2026-12-18T03:36:26.609980+00:00", "level": "INFO", "message": "Phase 5 automatic_sfs__s42"}
+{"time": "2026-12-18T03:36:27.913669+00:00", "level": "INFO", "message": "Completed phase5"}
+{"time": "2026-12-18T03:37:35.474685+00:00", "level": "INFO", "message": "Starting phase6 (smoke=True)"}
+{"time": "2026-12-18T03:37:37.841053+00:00", "level": "INFO", "message": "Phase 6 residual_mlp_screen__s42"}
+{"time": "2026-12-18T03:37:40.540628+00:00", "level": "INFO", "message": "Phase 6 tabnet_screen__s42"}
+{"time": "2026-12-18T03:37:40.658543+00:00", "level": "ERROR", "message": "Failed tabnet_screen__s42", "exception": "Traceback (most recent call last):\n  File \"D:\\Projects\\SIP-II\\road-accident-severity-prediction\\src\\study\\core.py\", line 148, in run_trials\n    model = fit(study.train.take(tr), spec, seed, number)\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\Projects\\SIP-II\\road-accident-severity-prediction\\src\\study\\phase6.py\", line 41, in fit\n    return fit_neural(study, part, spec[\"model\"], seed, {**cfg, \"epochs\": spec[\"epochs\"]}, gamma, weights, transform)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\Projects\\SIP-II\\road-accident-severity-prediction\\src\\advanced_models\\__init__.py\", line 143, in fit_neural\n    net = Network(architecture, n.shape[1], [len(v)+2 for v in encoder.categories.values()], settings[\"width\"]).to(device)\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\Projects\\SIP-II\\road-accident-severity-prediction\\src\\advanced_models\\__init__.py\", line 65, in __init__\n    self.tabnet = TabNet(numbers + 8 * len(categories), 3, n_d=12, n_a=12, n_steps=3,\n                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\parth\\AppData\\Local\\Temp\\road-accident-severity-prediction\\.venv\\Lib\\site-packages\\pytorch_tabnet\\tab_network.py\", line 591, in __init__\n    self.embedder = EmbeddingGenerator(input_dim,\n                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\parth\\AppData\\Local\\Temp\\road-accident-severity-prediction\\.venv\\Lib\\site-packages\\pytorch_tabnet\\tab_network.py\", line 837, in __init__\n    self.embedding_group_matrix = group_matrix.to(group_matrix.device)\n                                  ^^^^^^^^^^^^^^^\nAttributeError: 'list' object has no attribute 'to'"}
+{"time": "2026-12-18T03:37:40.665893+00:00", "level": "INFO", "message": "Phase 6 ft_transformer_screen__s42"}
+{"time": "2026-12-18T03:37:43.446698+00:00", "level": "INFO", "message": "Phase 6 tabtransformer_screen__s42"}
+{"time": "2026-12-18T03:37:45.767526+00:00", "level": "INFO", "message": "Phase 6 wide_deep_screen__s42"}
+{"time": "2026-12-18T03:37:46.710202+00:00", "level": "INFO", "message": "Phase 6 saint_screen__s42"}
+{"time": "2026-12-18T03:37:49.813515+00:00", "level": "INFO", "message": "Phase 6 wide_deep_cross_entropy__s42"}
+{"time": "2026-12-18T03:37:50.810420+00:00", "level": "INFO", "message": "Phase 6 wide_deep_balanced__s42"}
+{"time": "2026-12-18T03:37:51.780283+00:00", "level": "INFO", "message": "Phase 6 wide_deep_focal__s42"}
+{"time": "2026-12-18T03:37:52.578113+00:00", "level": "INFO", "message": "Phase 6 wide_deep_effective_focal__s42"}
+{"time": "2026-12-18T03:37:53.469454+00:00", "level": "INFO", "message": "Phase 6 wide_deep_strong_oversampling__s42"}
+{"time": "2026-12-18T03:37:55.695609+00:00", "level": "INFO", "message": "Completed phase6"}
+{"time": "2026-12-18T03:42:43.871933+00:00", "level": "INFO", "message": "Starting phase4 (smoke=True)"}
+{"time": "2026-12-18T03:42:43.873270+00:00", "level": "INFO", "message": "Starting phase11 (smoke=True)"}
+{"time": "2026-12-18T03:42:43.911707+00:00", "level": "INFO", "message": "Starting phase9 (smoke=True)"}
+{"time": "2026-12-18T03:42:45.328955+00:00", "level": "INFO", "message": "Completed phase11"}
+{"time": "2026-12-18T03:42:46.021863+00:00", "level": "INFO", "message": "Phase 4 mlp_focal_1.0__s42"}
+{"time": "2026-12-18T03:42:46.025137+00:00", "level": "INFO", "message": "Phase 9 R1__s42"}
+{"time": "2026-12-18T03:42:46.647050+00:00", "level": "INFO", "message": "Phase 9 R2__s42"}
+{"time": "2026-12-18T03:42:47.149799+00:00", "level": "INFO", "message": "Phase 9 R3__s42"}
+{"time": "2026-12-18T03:42:48.970506+00:00", "level": "INFO", "message": "Phase 9 R4__s42"}
+{"time": "2026-12-18T03:42:49.395880+00:00", "level": "INFO", "message": "Completed phase4"}
+{"time": "2026-12-18T03:42:49.783889+00:00", "level": "INFO", "message": "Phase 9 R5__s42"}
+{"time": "2026-12-18T03:42:50.737310+00:00", "level": "INFO", "message": "Phase 9 R6__s42"}
+{"time": "2026-12-18T03:43:02.422171+00:00", "level": "INFO", "message": "Completed phase9"}
+{"time": "2026-12-18T03:49:05.510080+00:00", "level": "INFO", "message": "Starting phase6 (smoke=True)"}
+{"time": "2026-12-18T03:49:09.644491+00:00", "level": "INFO", "message": "Completed phase6"}
+{"time": "2026-12-18T03:51:26.133933+00:00", "level": "INFO", "message": "Starting phase11 (smoke=True)"}
+{"time": "2026-12-18T03:51:28.170712+00:00", "level": "INFO", "message": "Completed phase11"}
+{"time": "2026-12-18T03:52:39.205353+00:00", "level": "INFO", "message": "Starting phase7 (smoke=True)"}
+{"time": "2026-12-18T03:52:41.199542+00:00", "level": "INFO", "message": "Phase 7 hard__s42"}
+{"time": "2026-12-18T03:52:41.939188+00:00", "level": "INFO", "message": "Starting phase8 (smoke=True)"}
+{"time": "2026-12-18T03:52:42.091667+00:00", "level": "INFO", "message": "Starting phase10 (smoke=True)"}
+{"time": "2026-12-18T03:52:45.144418+00:00", "level": "INFO", "message": "Phase 10 raw__s42"}
+{"time": "2026-12-18T03:52:45.896240+00:00", "level": "INFO", "message": "Phase 10 temperature__s42"}
+{"time": "2026-12-18T03:52:46.140289+00:00", "level": "INFO", "message": "Phase 10 sigmoid__s42"}
+{"time": "2026-12-18T03:52:50.887349+00:00", "level": "INFO", "message": "Completed phase10"}
+{"time": "2026-12-18T03:52:55.819447+00:00", "level": "INFO", "message": "Phase 7 soft__s42"}
+{"time": "2026-12-18T03:52:56.757313+00:00", "level": "INFO", "message": "Phase 7 weighted__s42"}
+{"time": "2026-12-18T03:52:57.991490+00:00", "level": "INFO", "message": "Phase 7 calibrated__s42"}
+{"time": "2026-12-18T03:52:59.052813+00:00", "level": "INFO", "message": "Phase 7 stack_logistic__s42"}
+{"time": "2026-12-18T03:53:00.106635+00:00", "level": "INFO", "message": "Phase 7 stack_gradient__s42"}
+{"time": "2026-12-18T03:53:03.182560+00:00", "level": "INFO", "message": "Completed phase7"}
+{"time": "2026-12-18T03:53:16.867976+00:00", "level": "INFO", "message": "Completed phase8"}

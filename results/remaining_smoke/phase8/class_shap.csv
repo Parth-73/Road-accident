@@ -1,0 +1,967 @@
+model,severity,feature,mean_abs_shap
+xgboost,Slight Injury,numeric__Number_of_vehicles_involved,0.030577391386032104
+xgboost,Slight Injury,numeric__hour,0.0216288473457098
+xgboost,Slight Injury,numeric__hour_sin,0.010224414058029652
+xgboost,Slight Injury,numeric__hour_cos,0.005137162748724222
+xgboost,Slight Injury,numeric__weekend,4.607908704201691e-05
+xgboost,Slight Injury,ordered__Age_band_of_driver,0.0227117408066988
+xgboost,Slight Injury,ordered__Driving_experience,0.016046958044171333
+xgboost,Slight Injury,ordered__Service_year_of_vehicle,0.022746047005057335
+xgboost,Slight Injury,ordered__Educational_level,0.006642318796366453
+xgboost,Slight Injury,nominal__Day_of_week_friday,0.0
+xgboost,Slight Injury,nominal__Day_of_week_monday,0.0032016579061746597
+xgboost,Slight Injury,nominal__Day_of_week_saturday,0.0011834028409793973
+xgboost,Slight Injury,nominal__Day_of_week_sunday,0.0
+xgboost,Slight Injury,nominal__Day_of_week_thursday,0.0070725237019360065
+xgboost,Slight Injury,nominal__Day_of_week_tuesday,0.000297090329695493
+xgboost,Slight Injury,nominal__Day_of_week_wednesday,0.0010329977376386523
+xgboost,Slight Injury,nominal__Sex_of_driver_female,0.00200714566744864
+xgboost,Slight Injury,nominal__Sex_of_driver_male,0.0
+xgboost,Slight Injury,nominal__Sex_of_driver_unknown,0.0
+xgboost,Slight Injury,nominal__Vehicle_driver_relation_<missing>,0.0006537767476402223
+xgboost,Slight Injury,nominal__Vehicle_driver_relation_employee,0.0019471008563414216
+xgboost,Slight Injury,nominal__Vehicle_driver_relation_other,0.0
+xgboost,Slight Injury,nominal__Vehicle_driver_relation_owner,0.008049721829593182
+xgboost,Slight Injury,nominal__Vehicle_driver_relation_unknown,0.0
+xgboost,Slight Injury,nominal__Type_of_vehicle_<missing>,0.0079399598762393
+xgboost,Slight Injury,nominal__Type_of_vehicle_automobile,0.0034811084624379873
+xgboost,Slight Injury,nominal__Type_of_vehicle_bajaj,0.0
+xgboost,Slight Injury,nominal__Type_of_vehicle_long lorry,0.0
+xgboost,Slight Injury,nominal__Type_of_vehicle_lorry (11?40q),0.0010238058166578412
+xgboost,Slight Injury,nominal__Type_of_vehicle_lorry (41?100q),0.004301791545003653
+xgboost,Slight Injury,nominal__Type_of_vehicle_motorcycle,0.0
+xgboost,Slight Injury,nominal__Type_of_vehicle_other,0.0013711150968447328
+xgboost,Slight Injury,nominal__Type_of_vehicle_pick up upto 10q,0.0
+xgboost,Slight Injury,nominal__Type_of_vehicle_public (12 seats),0.0
+xgboost,Slight Injury,nominal__Type_of_vehicle_public (13?45 seats),0.0002898441452998668
+xgboost,Slight Injury,nominal__Type_of_vehicle_public (> 45 seats),0.0011285630753263831
+xgboost,Slight Injury,nominal__Type_of_vehicle_ridden horse,0.0
+xgboost,Slight Injury,nominal__Type_of_vehicle_special vehicle,0.0
+xgboost,Slight Injury,nominal__Type_of_vehicle_stationwagen,0.0
+xgboost,Slight Injury,nominal__Type_of_vehicle_taxi,0.0002947930770460516
+xgboost,Slight Injury,nominal__Type_of_vehicle_turbo,0.0
+xgboost,Slight Injury,nominal__Owner_of_vehicle_<missing>,0.0012479388387873769
+xgboost,Slight Injury,nominal__Owner_of_vehicle_governmental,0.0012648007832467556
+xgboost,Slight Injury,nominal__Owner_of_vehicle_organization,0.00027109787333756685
+xgboost,Slight Injury,nominal__Owner_of_vehicle_other,0.0
+xgboost,Slight Injury,nominal__Owner_of_vehicle_owner,0.0
+xgboost,Slight Injury,nominal__Area_accident_occured_<missing>,0.0
+xgboost,Slight Injury,nominal__Area_accident_occured_church areas,0.0
+xgboost,Slight Injury,nominal__Area_accident_occured_hospital areas,0.0
+xgboost,Slight Injury,nominal__Area_accident_occured_industrial areas,0.0
+xgboost,Slight Injury,nominal__Area_accident_occured_market areas,0.0
+xgboost,Slight Injury,nominal__Area_accident_occured_office areas,0.0007753446116112173
+xgboost,Slight Injury,nominal__Area_accident_occured_other,0.007935423403978348
+xgboost,Slight Injury,nominal__Area_accident_occured_outside rural areas,0.0
+xgboost,Slight Injury,nominal__Area_accident_occured_recreational areas,0.0024266934487968683
+xgboost,Slight Injury,nominal__Area_accident_occured_residential areas,0.0015073828399181366
+xgboost,Slight Injury,nominal__Area_accident_occured_rural village areas,0.0
+xgboost,Slight Injury,nominal__Area_accident_occured_rural village areasoffice areas,0.0
+xgboost,Slight Injury,nominal__Area_accident_occured_school areas,0.0007096188492141664
+xgboost,Slight Injury,nominal__Area_accident_occured_unknown,0.0
+xgboost,Slight Injury,nominal__Lanes_or_Medians_<missing>,0.001983771799132228
+xgboost,Slight Injury,nominal__Lanes_or_Medians_double carriageway (median),0.0026383630465716124
+xgboost,Slight Injury,nominal__Lanes_or_Medians_one way,0.0031203562393784523
+xgboost,Slight Injury,nominal__Lanes_or_Medians_other,0.0015923070022836328
+xgboost,Slight Injury,nominal__Lanes_or_Medians_two-way (divided with broken lines road marking),0.0013746944023296237
+xgboost,Slight Injury,nominal__Lanes_or_Medians_two-way (divided with solid lines road marking),0.0
+xgboost,Slight Injury,nominal__Lanes_or_Medians_undivided two way,0.0040625170804560184
+xgboost,Slight Injury,nominal__Lanes_or_Medians_unknown,0.0
+xgboost,Slight Injury,nominal__Road_allignment_<missing>,0.0
+xgboost,Slight Injury,nominal__Road_allignment_escarpments,0.0
+xgboost,Slight Injury,nominal__Road_allignment_gentle horizontal curve,0.0
+xgboost,Slight Injury,nominal__Road_allignment_sharp reverse curve,0.0005341858486644924
+xgboost,Slight Injury,nominal__Road_allignment_steep grade downward with mountainous terrain,0.0007276940159499645
+xgboost,Slight Injury,nominal__Road_allignment_steep grade upward with mountainous terrain,0.0
+xgboost,Slight Injury,nominal__Road_allignment_tangent road with flat terrain,0.009585763327777386
+xgboost,Slight Injury,nominal__Road_allignment_tangent road with mild grade and flat terrain,0.0
+xgboost,Slight Injury,nominal__Road_allignment_tangent road with mountainous terrain and,0.0
+xgboost,Slight Injury,nominal__Road_allignment_tangent road with rolling terrain,0.0
+xgboost,Slight Injury,nominal__Types_of_Junction_<missing>,0.014187965542078018
+xgboost,Slight Injury,nominal__Types_of_Junction_crossing,0.01621605083346367
+xgboost,Slight Injury,nominal__Types_of_Junction_no junction,0.052226047962903976
+xgboost,Slight Injury,nominal__Types_of_Junction_o shape,0.0
+xgboost,Slight Injury,nominal__Types_of_Junction_other,0.0
+xgboost,Slight Injury,nominal__Types_of_Junction_t shape,0.0007731688092462718
+xgboost,Slight Injury,nominal__Types_of_Junction_unknown,0.0
+xgboost,Slight Injury,nominal__Types_of_Junction_x shape,0.0
+xgboost,Slight Injury,nominal__Types_of_Junction_y shape,0.012964359484612942
+xgboost,Slight Injury,nominal__Road_surface_type_<missing>,0.0018413696670904756
+xgboost,Slight Injury,nominal__Road_surface_type_asphalt roads,0.003941334784030914
+xgboost,Slight Injury,nominal__Road_surface_type_asphalt roads with some distress,0.0
+xgboost,Slight Injury,nominal__Road_surface_type_earth roads,0.0
+xgboost,Slight Injury,nominal__Road_surface_type_gravel roads,0.0
+xgboost,Slight Injury,nominal__Road_surface_type_other,0.00032605999149382114
+xgboost,Slight Injury,nominal__Road_surface_conditions_dry,0.0015143259661272168
+xgboost,Slight Injury,nominal__Road_surface_conditions_snow,0.0
+xgboost,Slight Injury,nominal__Road_surface_conditions_wet or damp,0.0
+xgboost,Slight Injury,nominal__Light_conditions_darkness - lights lit,0.00022215780336409807
+xgboost,Slight Injury,nominal__Light_conditions_darkness - lights unlit,0.0
+xgboost,Slight Injury,nominal__Light_conditions_darkness - no lighting,0.0002691041154321283
+xgboost,Slight Injury,nominal__Light_conditions_daylight,0.0037019802257418633
+xgboost,Slight Injury,nominal__Weather_conditions_cloudy,0.0
+xgboost,Slight Injury,nominal__Weather_conditions_fog or mist,0.0
+xgboost,Slight Injury,nominal__Weather_conditions_normal,0.0033835291396826506
+xgboost,Slight Injury,nominal__Weather_conditions_other,0.0
+xgboost,Slight Injury,nominal__Weather_conditions_raining,0.0014951395569369197
+xgboost,Slight Injury,nominal__Weather_conditions_raining and windy,0.0
+xgboost,Slight Injury,nominal__Weather_conditions_snow,0.0
+xgboost,Slight Injury,nominal__Weather_conditions_unknown,0.0
+xgboost,Slight Injury,nominal__Weather_conditions_windy,0.0
+xgboost,Slight Injury,nominal__Type_of_collision_<missing>,0.0
+xgboost,Slight Injury,nominal__Type_of_collision_collision with animals,0.0008963707950897515
+xgboost,Slight Injury,nominal__Type_of_collision_collision with pedestrians,0.0025908511597663164
+xgboost,Slight Injury,nominal__Type_of_collision_collision with roadside objects,0.0014348579570651054
+xgboost,Slight Injury,nominal__Type_of_collision_collision with roadside-parked vehicles,0.0
+xgboost,Slight Injury,nominal__Type_of_collision_fall from vehicles,0.0
+xgboost,Slight Injury,nominal__Type_of_collision_other,0.0
+xgboost,Slight Injury,nominal__Type_of_collision_rollover,0.0002975964162033051
+xgboost,Slight Injury,nominal__Type_of_collision_unknown,0.0
+xgboost,Slight Injury,nominal__Type_of_collision_vehicle with vehicle collision,0.007864979095757008
+xgboost,Slight Injury,nominal__Type_of_collision_with train,0.00024274858878925443
+xgboost,Slight Injury,nominal__Age_band_of_driver_status_other,0.0
+xgboost,Slight Injury,nominal__Age_band_of_driver_status_unknown,0.0
+xgboost,Slight Injury,nominal__Driving_experience_status_no licence,0.00042943956214003265
+xgboost,Slight Injury,nominal__Driving_experience_status_other,0.000769271922763437
+xgboost,Slight Injury,nominal__Driving_experience_status_unknown,0.0
+xgboost,Slight Injury,nominal__Service_year_of_vehicle_status_other,0.001724459114484489
+xgboost,Slight Injury,nominal__Service_year_of_vehicle_status_unknown,0.0
+xgboost,Slight Injury,nominal__Educational_level_status_other,0.0
+xgboost,Slight Injury,nominal__Educational_level_status_unknown,0.0
+xgboost,Slight Injury,nominal__daypart_afternoon,0.0033012491185218096
+xgboost,Slight Injury,nominal__daypart_evening,0.004437759518623352
+xgboost,Slight Injury,nominal__daypart_morning,0.010105769149959087
+xgboost,Slight Injury,nominal__daypart_night,0.00119641306810081
+xgboost,Serious Injury,numeric__Number_of_vehicles_involved,0.04792124405503273
+xgboost,Serious Injury,numeric__hour,0.018793515861034393
+xgboost,Serious Injury,numeric__hour_sin,0.01562068983912468
+xgboost,Serious Injury,numeric__hour_cos,0.023097045719623566
+xgboost,Serious Injury,numeric__weekend,0.0032829775009304285
+xgboost,Serious Injury,ordered__Age_band_of_driver,0.0082879438996315
+xgboost,Serious Injury,ordered__Driving_experience,0.011901222169399261
+xgboost,Serious Injury,ordered__Service_year_of_vehicle,0.004776693880558014
+xgboost,Serious Injury,ordered__Educational_level,0.0006232898449525237
+xgboost,Serious Injury,nominal__Day_of_week_friday,0.004384615924209356
+xgboost,Serious Injury,nominal__Day_of_week_monday,0.006156241055577993
+xgboost,Serious Injury,nominal__Day_of_week_saturday,0.004182909149676561
+xgboost,Serious Injury,nominal__Day_of_week_sunday,0.00044423373765312135
+xgboost,Serious Injury,nominal__Day_of_week_thursday,0.00335718528367579
+xgboost,Serious Injury,nominal__Day_of_week_tuesday,0.0012737184297293425
+xgboost,Serious Injury,nominal__Day_of_week_wednesday,0.0009092087275348604
+xgboost,Serious Injury,nominal__Sex_of_driver_female,0.0010680145351216197
+xgboost,Serious Injury,nominal__Sex_of_driver_male,0.0
+xgboost,Serious Injury,nominal__Sex_of_driver_unknown,0.0
+xgboost,Serious Injury,nominal__Vehicle_driver_relation_<missing>,0.0
+xgboost,Serious Injury,nominal__Vehicle_driver_relation_employee,0.0010066888062283397
+xgboost,Serious Injury,nominal__Vehicle_driver_relation_other,0.0
+xgboost,Serious Injury,nominal__Vehicle_driver_relation_owner,0.005313759204000235
+xgboost,Serious Injury,nominal__Vehicle_driver_relation_unknown,0.0
+xgboost,Serious Injury,nominal__Type_of_vehicle_<missing>,0.0024417799431830645
+xgboost,Serious Injury,nominal__Type_of_vehicle_automobile,0.008022993803024292
+xgboost,Serious Injury,nominal__Type_of_vehicle_bajaj,0.0
+xgboost,Serious Injury,nominal__Type_of_vehicle_long lorry,0.0009778491221368313
+xgboost,Serious Injury,nominal__Type_of_vehicle_lorry (11?40q),0.0
+xgboost,Serious Injury,nominal__Type_of_vehicle_lorry (41?100q),0.0010454647708684206
+xgboost,Serious Injury,nominal__Type_of_vehicle_motorcycle,0.0
+xgboost,Serious Injury,nominal__Type_of_vehicle_other,0.0
+xgboost,Serious Injury,nominal__Type_of_vehicle_pick up upto 10q,0.002559227868914604
+xgboost,Serious Injury,nominal__Type_of_vehicle_public (12 seats),0.0
+xgboost,Serious Injury,nominal__Type_of_vehicle_public (13?45 seats),0.0001772491232259199
+xgboost,Serious Injury,nominal__Type_of_vehicle_public (> 45 seats),0.000751592917367816
+xgboost,Serious Injury,nominal__Type_of_vehicle_ridden horse,0.0
+xgboost,Serious Injury,nominal__Type_of_vehicle_special vehicle,0.0
+xgboost,Serious Injury,nominal__Type_of_vehicle_stationwagen,0.0
+xgboost,Serious Injury,nominal__Type_of_vehicle_taxi,0.0
+xgboost,Serious Injury,nominal__Type_of_vehicle_turbo,0.0
+xgboost,Serious Injury,nominal__Owner_of_vehicle_<missing>,0.000944972038269043
+xgboost,Serious Injury,nominal__Owner_of_vehicle_governmental,0.00042338782805018127
+xgboost,Serious Injury,nominal__Owner_of_vehicle_organization,0.0
+xgboost,Serious Injury,nominal__Owner_of_vehicle_other,0.0
+xgboost,Serious Injury,nominal__Owner_of_vehicle_owner,0.0
+xgboost,Serious Injury,nominal__Area_accident_occured_<missing>,0.0001598681410541758
+xgboost,Serious Injury,nominal__Area_accident_occured_church areas,0.0010326673509553075
+xgboost,Serious Injury,nominal__Area_accident_occured_hospital areas,0.0
+xgboost,Serious Injury,nominal__Area_accident_occured_industrial areas,0.0
+xgboost,Serious Injury,nominal__Area_accident_occured_market areas,0.0
+xgboost,Serious Injury,nominal__Area_accident_occured_office areas,0.01419439073652029
+xgboost,Serious Injury,nominal__Area_accident_occured_other,0.003353578969836235
+xgboost,Serious Injury,nominal__Area_accident_occured_outside rural areas,0.0
+xgboost,Serious Injury,nominal__Area_accident_occured_recreational areas,0.0028874927666038275
+xgboost,Serious Injury,nominal__Area_accident_occured_residential areas,0.01087643951177597
+xgboost,Serious Injury,nominal__Area_accident_occured_rural village areas,0.0
+xgboost,Serious Injury,nominal__Area_accident_occured_rural village areasoffice areas,0.0
+xgboost,Serious Injury,nominal__Area_accident_occured_school areas,0.0023633488453924656
+xgboost,Serious Injury,nominal__Area_accident_occured_unknown,0.0012939460575580597
+xgboost,Serious Injury,nominal__Lanes_or_Medians_<missing>,0.0
+xgboost,Serious Injury,nominal__Lanes_or_Medians_double carriageway (median),0.001742340624332428
+xgboost,Serious Injury,nominal__Lanes_or_Medians_one way,0.002235403982922435
+xgboost,Serious Injury,nominal__Lanes_or_Medians_other,0.0010849650716409087
+xgboost,Serious Injury,nominal__Lanes_or_Medians_two-way (divided with broken lines road marking),0.003954397980123758
+xgboost,Serious Injury,nominal__Lanes_or_Medians_two-way (divided with solid lines road marking),0.0003514994459692389
+xgboost,Serious Injury,nominal__Lanes_or_Medians_undivided two way,0.001595170353539288
+xgboost,Serious Injury,nominal__Lanes_or_Medians_unknown,0.0
+xgboost,Serious Injury,nominal__Road_allignment_<missing>,0.0
+xgboost,Serious Injury,nominal__Road_allignment_escarpments,0.0
+xgboost,Serious Injury,nominal__Road_allignment_gentle horizontal curve,0.0
+xgboost,Serious Injury,nominal__Road_allignment_sharp reverse curve,0.0
+xgboost,Serious Injury,nominal__Road_allignment_steep grade downward with mountainous terrain,0.0
+xgboost,Serious Injury,nominal__Road_allignment_steep grade upward with mountainous terrain,0.0
+xgboost,Serious Injury,nominal__Road_allignment_tangent road with flat terrain,0.001654776162467897
+xgboost,Serious Injury,nominal__Road_allignment_tangent road with mild grade and flat terrain,0.0007585161365568638
+xgboost,Serious Injury,nominal__Road_allignment_tangent road with mountainous terrain and,0.0001490554859628901
+xgboost,Serious Injury,nominal__Road_allignment_tangent road with rolling terrain,0.0
+xgboost,Serious Injury,nominal__Types_of_Junction_<missing>,0.0
+xgboost,Serious Injury,nominal__Types_of_Junction_crossing,0.0031020380556583405
+xgboost,Serious Injury,nominal__Types_of_Junction_no junction,0.002327037276700139
+xgboost,Serious Injury,nominal__Types_of_Junction_o shape,0.0
+xgboost,Serious Injury,nominal__Types_of_Junction_other,0.0
+xgboost,Serious Injury,nominal__Types_of_Junction_t shape,0.0
+xgboost,Serious Injury,nominal__Types_of_Junction_unknown,0.0
+xgboost,Serious Injury,nominal__Types_of_Junction_x shape,0.0
+xgboost,Serious Injury,nominal__Types_of_Junction_y shape,0.002143202116712928
+xgboost,Serious Injury,nominal__Road_surface_type_<missing>,0.0
+xgboost,Serious Injury,nominal__Road_surface_type_asphalt roads,0.0016710051568225026
+xgboost,Serious Injury,nominal__Road_surface_type_asphalt roads with some distress,0.0
+xgboost,Serious Injury,nominal__Road_surface_type_earth roads,0.0
+xgboost,Serious Injury,nominal__Road_surface_type_gravel roads,0.0
+xgboost,Serious Injury,nominal__Road_surface_type_other,0.0
+xgboost,Serious Injury,nominal__Road_surface_conditions_dry,0.004841121379286051
+xgboost,Serious Injury,nominal__Road_surface_conditions_snow,0.0
+xgboost,Serious Injury,nominal__Road_surface_conditions_wet or damp,0.0
+xgboost,Serious Injury,nominal__Light_conditions_darkness - lights lit,0.008310329169034958
+xgboost,Serious Injury,nominal__Light_conditions_darkness - lights unlit,0.0
+xgboost,Serious Injury,nominal__Light_conditions_darkness - no lighting,0.0
+xgboost,Serious Injury,nominal__Light_conditions_daylight,0.001691419049166143
+xgboost,Serious Injury,nominal__Weather_conditions_cloudy,0.0
+xgboost,Serious Injury,nominal__Weather_conditions_fog or mist,0.0
+xgboost,Serious Injury,nominal__Weather_conditions_normal,0.003676816588267684
+xgboost,Serious Injury,nominal__Weather_conditions_other,0.0
+xgboost,Serious Injury,nominal__Weather_conditions_raining,0.0001650994672672823
+xgboost,Serious Injury,nominal__Weather_conditions_raining and windy,0.0
+xgboost,Serious Injury,nominal__Weather_conditions_snow,0.0
+xgboost,Serious Injury,nominal__Weather_conditions_unknown,0.0
+xgboost,Serious Injury,nominal__Weather_conditions_windy,0.0
+xgboost,Serious Injury,nominal__Type_of_collision_<missing>,0.0
+xgboost,Serious Injury,nominal__Type_of_collision_collision with animals,0.0002518346591386944
+xgboost,Serious Injury,nominal__Type_of_collision_collision with pedestrians,0.005751792341470718
+xgboost,Serious Injury,nominal__Type_of_collision_collision with roadside objects,0.00719107361510396
+xgboost,Serious Injury,nominal__Type_of_collision_collision with roadside-parked vehicles,0.0
+xgboost,Serious Injury,nominal__Type_of_collision_fall from vehicles,0.0
+xgboost,Serious Injury,nominal__Type_of_collision_other,0.0
+xgboost,Serious Injury,nominal__Type_of_collision_rollover,0.0
+xgboost,Serious Injury,nominal__Type_of_collision_unknown,0.0
+xgboost,Serious Injury,nominal__Type_of_collision_vehicle with vehicle collision,0.0036774480249732733
+xgboost,Serious Injury,nominal__Type_of_collision_with train,0.0
+xgboost,Serious Injury,nominal__Age_band_of_driver_status_other,0.0
+xgboost,Serious Injury,nominal__Age_band_of_driver_status_unknown,0.0
+xgboost,Serious Injury,nominal__Driving_experience_status_no licence,0.0
+xgboost,Serious Injury,nominal__Driving_experience_status_other,0.0
+xgboost,Serious Injury,nominal__Driving_experience_status_unknown,0.0
+xgboost,Serious Injury,nominal__Service_year_of_vehicle_status_other,0.0036148608196526766
+xgboost,Serious Injury,nominal__Service_year_of_vehicle_status_unknown,0.00026859689387492836
+xgboost,Serious Injury,nominal__Educational_level_status_other,0.0
+xgboost,Serious Injury,nominal__Educational_level_status_unknown,0.0
+xgboost,Serious Injury,nominal__daypart_afternoon,0.0058955964632332325
+xgboost,Serious Injury,nominal__daypart_evening,0.0007931572035886347
+xgboost,Serious Injury,nominal__daypart_morning,0.0
+xgboost,Serious Injury,nominal__daypart_night,0.0
+xgboost,Fatal Injury,numeric__Number_of_vehicles_involved,0.0
+xgboost,Fatal Injury,numeric__hour,0.01525887567549944
+xgboost,Fatal Injury,numeric__hour_sin,0.02020002156496048
+xgboost,Fatal Injury,numeric__hour_cos,0.0035008201375603676
+xgboost,Fatal Injury,numeric__weekend,0.011862643994390965
+xgboost,Fatal Injury,ordered__Age_band_of_driver,0.02094748057425022
+xgboost,Fatal Injury,ordered__Driving_experience,0.04841356351971626
+xgboost,Fatal Injury,ordered__Service_year_of_vehicle,0.005717276129871607
+xgboost,Fatal Injury,ordered__Educational_level,0.008011313155293465
+xgboost,Fatal Injury,nominal__Day_of_week_friday,0.001701120287179947
+xgboost,Fatal Injury,nominal__Day_of_week_monday,0.01123130414634943
+xgboost,Fatal Injury,nominal__Day_of_week_saturday,0.0
+xgboost,Fatal Injury,nominal__Day_of_week_sunday,0.003437271574512124
+xgboost,Fatal Injury,nominal__Day_of_week_thursday,0.012153241783380508
+xgboost,Fatal Injury,nominal__Day_of_week_tuesday,0.013845904730260372
+xgboost,Fatal Injury,nominal__Day_of_week_wednesday,0.0
+xgboost,Fatal Injury,nominal__Sex_of_driver_female,0.0
+xgboost,Fatal Injury,nominal__Sex_of_driver_male,0.0
+xgboost,Fatal Injury,nominal__Sex_of_driver_unknown,0.0
+xgboost,Fatal Injury,nominal__Vehicle_driver_relation_<missing>,0.0
+xgboost,Fatal Injury,nominal__Vehicle_driver_relation_employee,0.0
+xgboost,Fatal Injury,nominal__Vehicle_driver_relation_other,0.0
+xgboost,Fatal Injury,nominal__Vehicle_driver_relation_owner,0.0
+xgboost,Fatal Injury,nominal__Vehicle_driver_relation_unknown,0.0
+xgboost,Fatal Injury,nominal__Type_of_vehicle_<missing>,0.0
+xgboost,Fatal Injury,nominal__Type_of_vehicle_automobile,0.0
+xgboost,Fatal Injury,nominal__Type_of_vehicle_bajaj,0.0
+xgboost,Fatal Injury,nominal__Type_of_vehicle_long lorry,0.0
+xgboost,Fatal Injury,nominal__Type_of_vehicle_lorry (11?40q),0.0
+xgboost,Fatal Injury,nominal__Type_of_vehicle_lorry (41?100q),0.0
+xgboost,Fatal Injury,nominal__Type_of_vehicle_motorcycle,0.0
+xgboost,Fatal Injury,nominal__Type_of_vehicle_other,0.0009960741735994816
+xgboost,Fatal Injury,nominal__Type_of_vehicle_pick up upto 10q,0.0
+xgboost,Fatal Injury,nominal__Type_of_vehicle_public (12 seats),0.0
+xgboost,Fatal Injury,nominal__Type_of_vehicle_public (13?45 seats),0.0
+xgboost,Fatal Injury,nominal__Type_of_vehicle_public (> 45 seats),0.0
+xgboost,Fatal Injury,nominal__Type_of_vehicle_ridden horse,0.0
+xgboost,Fatal Injury,nominal__Type_of_vehicle_special vehicle,0.0
+xgboost,Fatal Injury,nominal__Type_of_vehicle_stationwagen,0.0
+xgboost,Fatal Injury,nominal__Type_of_vehicle_taxi,0.0
+xgboost,Fatal Injury,nominal__Type_of_vehicle_turbo,0.0
+xgboost,Fatal Injury,nominal__Owner_of_vehicle_<missing>,0.0
+xgboost,Fatal Injury,nominal__Owner_of_vehicle_governmental,0.003912719897925854
+xgboost,Fatal Injury,nominal__Owner_of_vehicle_organization,0.0
+xgboost,Fatal Injury,nominal__Owner_of_vehicle_other,0.0
+xgboost,Fatal Injury,nominal__Owner_of_vehicle_owner,0.0
+xgboost,Fatal Injury,nominal__Area_accident_occured_<missing>,0.0
+xgboost,Fatal Injury,nominal__Area_accident_occured_church areas,0.008279012516140938
+xgboost,Fatal Injury,nominal__Area_accident_occured_hospital areas,0.0
+xgboost,Fatal Injury,nominal__Area_accident_occured_industrial areas,0.0
+xgboost,Fatal Injury,nominal__Area_accident_occured_market areas,0.0
+xgboost,Fatal Injury,nominal__Area_accident_occured_office areas,0.024593478068709373
+xgboost,Fatal Injury,nominal__Area_accident_occured_other,0.0
+xgboost,Fatal Injury,nominal__Area_accident_occured_outside rural areas,0.0
+xgboost,Fatal Injury,nominal__Area_accident_occured_recreational areas,0.003148427000269294
+xgboost,Fatal Injury,nominal__Area_accident_occured_residential areas,0.0
+xgboost,Fatal Injury,nominal__Area_accident_occured_rural village areas,0.0
+xgboost,Fatal Injury,nominal__Area_accident_occured_rural village areasoffice areas,0.0
+xgboost,Fatal Injury,nominal__Area_accident_occured_school areas,0.002251652767881751
+xgboost,Fatal Injury,nominal__Area_accident_occured_unknown,0.009643093682825565
+xgboost,Fatal Injury,nominal__Lanes_or_Medians_<missing>,0.0
+xgboost,Fatal Injury,nominal__Lanes_or_Medians_double carriageway (median),0.0
+xgboost,Fatal Injury,nominal__Lanes_or_Medians_one way,0.0
+xgboost,Fatal Injury,nominal__Lanes_or_Medians_other,0.0
+xgboost,Fatal Injury,nominal__Lanes_or_Medians_two-way (divided with broken lines road marking),0.0036648185923695564
+xgboost,Fatal Injury,nominal__Lanes_or_Medians_two-way (divided with solid lines road marking),0.0
+xgboost,Fatal Injury,nominal__Lanes_or_Medians_undivided two way,0.003629470244050026
+xgboost,Fatal Injury,nominal__Lanes_or_Medians_unknown,0.0
+xgboost,Fatal Injury,nominal__Road_allignment_<missing>,0.0
+xgboost,Fatal Injury,nominal__Road_allignment_escarpments,0.0
+xgboost,Fatal Injury,nominal__Road_allignment_gentle horizontal curve,0.0
+xgboost,Fatal Injury,nominal__Road_allignment_sharp reverse curve,0.0
+xgboost,Fatal Injury,nominal__Road_allignment_steep grade downward with mountainous terrain,0.0
+xgboost,Fatal Injury,nominal__Road_allignment_steep grade upward with mountainous terrain,0.0
+xgboost,Fatal Injury,nominal__Road_allignment_tangent road with flat terrain,0.02879157103598118
+xgboost,Fatal Injury,nominal__Road_allignment_tangent road with mild grade and flat terrain,0.0
+xgboost,Fatal Injury,nominal__Road_allignment_tangent road with mountainous terrain and,0.0
+xgboost,Fatal Injury,nominal__Road_allignment_tangent road with rolling terrain,0.0
+xgboost,Fatal Injury,nominal__Types_of_Junction_<missing>,0.021194545552134514
+xgboost,Fatal Injury,nominal__Types_of_Junction_crossing,0.03336954489350319
+xgboost,Fatal Injury,nominal__Types_of_Junction_no junction,0.01775531657040119
+xgboost,Fatal Injury,nominal__Types_of_Junction_o shape,0.0
+xgboost,Fatal Injury,nominal__Types_of_Junction_other,0.0
+xgboost,Fatal Injury,nominal__Types_of_Junction_t shape,0.0
+xgboost,Fatal Injury,nominal__Types_of_Junction_unknown,0.0
+xgboost,Fatal Injury,nominal__Types_of_Junction_x shape,0.0
+xgboost,Fatal Injury,nominal__Types_of_Junction_y shape,0.0
+xgboost,Fatal Injury,nominal__Road_surface_type_<missing>,0.0
+xgboost,Fatal Injury,nominal__Road_surface_type_asphalt roads,0.004026595503091812
+xgboost,Fatal Injury,nominal__Road_surface_type_asphalt roads with some distress,0.0
+xgboost,Fatal Injury,nominal__Road_surface_type_earth roads,0.0
+xgboost,Fatal Injury,nominal__Road_surface_type_gravel roads,0.0
+xgboost,Fatal Injury,nominal__Road_surface_type_other,0.0
+xgboost,Fatal Injury,nominal__Road_surface_conditions_dry,0.0
+xgboost,Fatal Injury,nominal__Road_surface_conditions_snow,0.0
+xgboost,Fatal Injury,nominal__Road_surface_conditions_wet or damp,0.0
+xgboost,Fatal Injury,nominal__Light_conditions_darkness - lights lit,0.0
+xgboost,Fatal Injury,nominal__Light_conditions_darkness - lights unlit,0.0
+xgboost,Fatal Injury,nominal__Light_conditions_darkness - no lighting,0.0
+xgboost,Fatal Injury,nominal__Light_conditions_daylight,0.0
+xgboost,Fatal Injury,nominal__Weather_conditions_cloudy,0.0
+xgboost,Fatal Injury,nominal__Weather_conditions_fog or mist,0.0
+xgboost,Fatal Injury,nominal__Weather_conditions_normal,0.0009273039177060127
+xgboost,Fatal Injury,nominal__Weather_conditions_other,0.0
+xgboost,Fatal Injury,nominal__Weather_conditions_raining,0.0036811837926506996
+xgboost,Fatal Injury,nominal__Weather_conditions_raining and windy,0.0
+xgboost,Fatal Injury,nominal__Weather_conditions_snow,0.0
+xgboost,Fatal Injury,nominal__Weather_conditions_unknown,0.0
+xgboost,Fatal Injury,nominal__Weather_conditions_windy,0.0
+xgboost,Fatal Injury,nominal__Type_of_collision_<missing>,0.0
+xgboost,Fatal Injury,nominal__Type_of_collision_collision with animals,0.0
+xgboost,Fatal Injury,nominal__Type_of_collision_collision with pedestrians,0.0
+xgboost,Fatal Injury,nominal__Type_of_collision_collision with roadside objects,0.0032090728636831045
+xgboost,Fatal Injury,nominal__Type_of_collision_collision with roadside-parked vehicles,0.0
+xgboost,Fatal Injury,nominal__Type_of_collision_fall from vehicles,0.0
+xgboost,Fatal Injury,nominal__Type_of_collision_other,0.0
+xgboost,Fatal Injury,nominal__Type_of_collision_rollover,0.0
+xgboost,Fatal Injury,nominal__Type_of_collision_unknown,0.0
+xgboost,Fatal Injury,nominal__Type_of_collision_vehicle with vehicle collision,0.008761655539274216
+xgboost,Fatal Injury,nominal__Type_of_collision_with train,0.0
+xgboost,Fatal Injury,nominal__Age_band_of_driver_status_other,0.010261788964271545
+xgboost,Fatal Injury,nominal__Age_band_of_driver_status_unknown,0.0
+xgboost,Fatal Injury,nominal__Driving_experience_status_no licence,0.0
+xgboost,Fatal Injury,nominal__Driving_experience_status_other,0.0
+xgboost,Fatal Injury,nominal__Driving_experience_status_unknown,0.0
+xgboost,Fatal Injury,nominal__Service_year_of_vehicle_status_other,0.010383113287389278
+xgboost,Fatal Injury,nominal__Service_year_of_vehicle_status_unknown,0.0
+xgboost,Fatal Injury,nominal__Educational_level_status_other,0.0
+xgboost,Fatal Injury,nominal__Educational_level_status_unknown,0.0
+xgboost,Fatal Injury,nominal__daypart_afternoon,0.0
+xgboost,Fatal Injury,nominal__daypart_evening,0.0
+xgboost,Fatal Injury,nominal__daypart_morning,0.0
+xgboost,Fatal Injury,nominal__daypart_night,0.0
+lightgbm,Slight Injury,numeric__Number_of_vehicles_involved,0.05021984453399824
+lightgbm,Slight Injury,numeric__hour,0.013581688607684632
+lightgbm,Slight Injury,numeric__hour_sin,0.0132895113184439
+lightgbm,Slight Injury,numeric__hour_cos,0.03135695060456887
+lightgbm,Slight Injury,numeric__weekend,0.002186630383370037
+lightgbm,Slight Injury,ordered__Age_band_of_driver,0.02689955251422121
+lightgbm,Slight Injury,ordered__Driving_experience,0.035318065183830245
+lightgbm,Slight Injury,ordered__Service_year_of_vehicle,0.04814834048354366
+lightgbm,Slight Injury,ordered__Educational_level,0.002758100264680449
+lightgbm,Slight Injury,nominal__Day_of_week_friday,0.0
+lightgbm,Slight Injury,nominal__Day_of_week_monday,0.0
+lightgbm,Slight Injury,nominal__Day_of_week_saturday,0.0
+lightgbm,Slight Injury,nominal__Day_of_week_sunday,0.0
+lightgbm,Slight Injury,nominal__Day_of_week_thursday,0.024529430909887587
+lightgbm,Slight Injury,nominal__Day_of_week_tuesday,0.0017829045137863807
+lightgbm,Slight Injury,nominal__Day_of_week_wednesday,0.0
+lightgbm,Slight Injury,nominal__Sex_of_driver_female,0.0
+lightgbm,Slight Injury,nominal__Sex_of_driver_male,0.0
+lightgbm,Slight Injury,nominal__Sex_of_driver_unknown,0.0
+lightgbm,Slight Injury,nominal__Vehicle_driver_relation_<missing>,0.0
+lightgbm,Slight Injury,nominal__Vehicle_driver_relation_employee,0.0
+lightgbm,Slight Injury,nominal__Vehicle_driver_relation_other,0.0
+lightgbm,Slight Injury,nominal__Vehicle_driver_relation_owner,0.0057380632356553345
+lightgbm,Slight Injury,nominal__Vehicle_driver_relation_unknown,0.0
+lightgbm,Slight Injury,nominal__Type_of_vehicle_<missing>,0.01054434005761855
+lightgbm,Slight Injury,nominal__Type_of_vehicle_automobile,0.003947008324231993
+lightgbm,Slight Injury,nominal__Type_of_vehicle_bajaj,0.0
+lightgbm,Slight Injury,nominal__Type_of_vehicle_long lorry,0.0
+lightgbm,Slight Injury,nominal__Type_of_vehicle_lorry (11?40q),0.0
+lightgbm,Slight Injury,nominal__Type_of_vehicle_lorry (41?100q),0.007847403942832553
+lightgbm,Slight Injury,nominal__Type_of_vehicle_motorcycle,0.0
+lightgbm,Slight Injury,nominal__Type_of_vehicle_other,0.0
+lightgbm,Slight Injury,nominal__Type_of_vehicle_pick up upto 10q,0.0
+lightgbm,Slight Injury,nominal__Type_of_vehicle_public (12 seats),0.0
+lightgbm,Slight Injury,nominal__Type_of_vehicle_public (13?45 seats),0.0
+lightgbm,Slight Injury,nominal__Type_of_vehicle_public (> 45 seats),0.0
+lightgbm,Slight Injury,nominal__Type_of_vehicle_ridden horse,0.0
+lightgbm,Slight Injury,nominal__Type_of_vehicle_special vehicle,0.0
+lightgbm,Slight Injury,nominal__Type_of_vehicle_stationwagen,0.0
+lightgbm,Slight Injury,nominal__Type_of_vehicle_taxi,0.0
+lightgbm,Slight Injury,nominal__Type_of_vehicle_turbo,0.0
+lightgbm,Slight Injury,nominal__Owner_of_vehicle_<missing>,0.0
+lightgbm,Slight Injury,nominal__Owner_of_vehicle_governmental,0.0
+lightgbm,Slight Injury,nominal__Owner_of_vehicle_organization,0.0
+lightgbm,Slight Injury,nominal__Owner_of_vehicle_other,0.0
+lightgbm,Slight Injury,nominal__Owner_of_vehicle_owner,0.0035496505384272838
+lightgbm,Slight Injury,nominal__Area_accident_occured_<missing>,0.0
+lightgbm,Slight Injury,nominal__Area_accident_occured_church areas,0.0
+lightgbm,Slight Injury,nominal__Area_accident_occured_hospital areas,0.0
+lightgbm,Slight Injury,nominal__Area_accident_occured_industrial areas,0.0
+lightgbm,Slight Injury,nominal__Area_accident_occured_market areas,0.0
+lightgbm,Slight Injury,nominal__Area_accident_occured_office areas,0.00849917277514405
+lightgbm,Slight Injury,nominal__Area_accident_occured_other,0.004353361723957584
+lightgbm,Slight Injury,nominal__Area_accident_occured_outside rural areas,0.0
+lightgbm,Slight Injury,nominal__Area_accident_occured_recreational areas,0.0
+lightgbm,Slight Injury,nominal__Area_accident_occured_residential areas,0.005688963983323566
+lightgbm,Slight Injury,nominal__Area_accident_occured_rural village areas,0.0
+lightgbm,Slight Injury,nominal__Area_accident_occured_rural village areasoffice areas,0.0
+lightgbm,Slight Injury,nominal__Area_accident_occured_school areas,0.0
+lightgbm,Slight Injury,nominal__Area_accident_occured_unknown,0.0
+lightgbm,Slight Injury,nominal__Lanes_or_Medians_<missing>,0.0
+lightgbm,Slight Injury,nominal__Lanes_or_Medians_double carriageway (median),0.0
+lightgbm,Slight Injury,nominal__Lanes_or_Medians_one way,0.0
+lightgbm,Slight Injury,nominal__Lanes_or_Medians_other,0.0
+lightgbm,Slight Injury,nominal__Lanes_or_Medians_two-way (divided with broken lines road marking),0.017436738320849587
+lightgbm,Slight Injury,nominal__Lanes_or_Medians_two-way (divided with solid lines road marking),0.0
+lightgbm,Slight Injury,nominal__Lanes_or_Medians_undivided two way,0.022644082696847232
+lightgbm,Slight Injury,nominal__Lanes_or_Medians_unknown,0.0
+lightgbm,Slight Injury,nominal__Road_allignment_<missing>,0.0
+lightgbm,Slight Injury,nominal__Road_allignment_escarpments,0.0
+lightgbm,Slight Injury,nominal__Road_allignment_gentle horizontal curve,0.0
+lightgbm,Slight Injury,nominal__Road_allignment_sharp reverse curve,0.0
+lightgbm,Slight Injury,nominal__Road_allignment_steep grade downward with mountainous terrain,0.0
+lightgbm,Slight Injury,nominal__Road_allignment_steep grade upward with mountainous terrain,0.0
+lightgbm,Slight Injury,nominal__Road_allignment_tangent road with flat terrain,0.007022781021155066
+lightgbm,Slight Injury,nominal__Road_allignment_tangent road with mild grade and flat terrain,0.0
+lightgbm,Slight Injury,nominal__Road_allignment_tangent road with mountainous terrain and,0.0
+lightgbm,Slight Injury,nominal__Road_allignment_tangent road with rolling terrain,0.0
+lightgbm,Slight Injury,nominal__Types_of_Junction_<missing>,0.03159129153621236
+lightgbm,Slight Injury,nominal__Types_of_Junction_crossing,0.0
+lightgbm,Slight Injury,nominal__Types_of_Junction_no junction,0.08213043433960693
+lightgbm,Slight Injury,nominal__Types_of_Junction_o shape,0.0
+lightgbm,Slight Injury,nominal__Types_of_Junction_other,0.0
+lightgbm,Slight Injury,nominal__Types_of_Junction_t shape,0.0
+lightgbm,Slight Injury,nominal__Types_of_Junction_unknown,0.0
+lightgbm,Slight Injury,nominal__Types_of_Junction_x shape,0.0
+lightgbm,Slight Injury,nominal__Types_of_Junction_y shape,0.02101271836699413
+lightgbm,Slight Injury,nominal__Road_surface_type_<missing>,0.0
+lightgbm,Slight Injury,nominal__Road_surface_type_asphalt roads,0.0
+lightgbm,Slight Injury,nominal__Road_surface_type_asphalt roads with some distress,0.0
+lightgbm,Slight Injury,nominal__Road_surface_type_earth roads,0.0
+lightgbm,Slight Injury,nominal__Road_surface_type_gravel roads,0.0
+lightgbm,Slight Injury,nominal__Road_surface_type_other,0.0
+lightgbm,Slight Injury,nominal__Road_surface_conditions_dry,0.0
+lightgbm,Slight Injury,nominal__Road_surface_conditions_snow,0.0
+lightgbm,Slight Injury,nominal__Road_surface_conditions_wet or damp,0.0
+lightgbm,Slight Injury,nominal__Light_conditions_darkness - lights lit,0.0
+lightgbm,Slight Injury,nominal__Light_conditions_darkness - lights unlit,0.0
+lightgbm,Slight Injury,nominal__Light_conditions_darkness - no lighting,0.0
+lightgbm,Slight Injury,nominal__Light_conditions_daylight,0.0011922656729230355
+lightgbm,Slight Injury,nominal__Weather_conditions_cloudy,0.0
+lightgbm,Slight Injury,nominal__Weather_conditions_fog or mist,0.0
+lightgbm,Slight Injury,nominal__Weather_conditions_normal,0.0
+lightgbm,Slight Injury,nominal__Weather_conditions_other,0.0
+lightgbm,Slight Injury,nominal__Weather_conditions_raining,0.0
+lightgbm,Slight Injury,nominal__Weather_conditions_raining and windy,0.0
+lightgbm,Slight Injury,nominal__Weather_conditions_snow,0.0
+lightgbm,Slight Injury,nominal__Weather_conditions_unknown,0.0
+lightgbm,Slight Injury,nominal__Weather_conditions_windy,0.0
+lightgbm,Slight Injury,nominal__Type_of_collision_<missing>,0.0
+lightgbm,Slight Injury,nominal__Type_of_collision_collision with animals,0.0
+lightgbm,Slight Injury,nominal__Type_of_collision_collision with pedestrians,0.0042694931979500245
+lightgbm,Slight Injury,nominal__Type_of_collision_collision with roadside objects,0.0022711569853933683
+lightgbm,Slight Injury,nominal__Type_of_collision_collision with roadside-parked vehicles,0.0
+lightgbm,Slight Injury,nominal__Type_of_collision_fall from vehicles,0.0
+lightgbm,Slight Injury,nominal__Type_of_collision_other,0.0
+lightgbm,Slight Injury,nominal__Type_of_collision_rollover,0.0
+lightgbm,Slight Injury,nominal__Type_of_collision_unknown,0.0
+lightgbm,Slight Injury,nominal__Type_of_collision_vehicle with vehicle collision,0.004967737885349978
+lightgbm,Slight Injury,nominal__Type_of_collision_with train,0.0
+lightgbm,Slight Injury,nominal__Age_band_of_driver_status_other,0.0
+lightgbm,Slight Injury,nominal__Age_band_of_driver_status_unknown,0.0
+lightgbm,Slight Injury,nominal__Driving_experience_status_no licence,0.0
+lightgbm,Slight Injury,nominal__Driving_experience_status_other,0.0
+lightgbm,Slight Injury,nominal__Driving_experience_status_unknown,0.0
+lightgbm,Slight Injury,nominal__Service_year_of_vehicle_status_other,0.012064242726102103
+lightgbm,Slight Injury,nominal__Service_year_of_vehicle_status_unknown,0.0
+lightgbm,Slight Injury,nominal__Educational_level_status_other,0.0
+lightgbm,Slight Injury,nominal__Educational_level_status_unknown,0.0
+lightgbm,Slight Injury,nominal__daypart_afternoon,0.017095741673215988
+lightgbm,Slight Injury,nominal__daypart_evening,0.004137140989868251
+lightgbm,Slight Injury,nominal__daypart_morning,0.0
+lightgbm,Slight Injury,nominal__daypart_night,0.0
+lightgbm,Serious Injury,numeric__Number_of_vehicles_involved,0.08342757362058391
+lightgbm,Serious Injury,numeric__hour,0.07827329459527686
+lightgbm,Serious Injury,numeric__hour_sin,0.006950370247100109
+lightgbm,Serious Injury,numeric__hour_cos,0.0011579312812570774
+lightgbm,Serious Injury,numeric__weekend,0.003971431685294675
+lightgbm,Serious Injury,ordered__Age_band_of_driver,0.033882388893930554
+lightgbm,Serious Injury,ordered__Driving_experience,0.014269658880912502
+lightgbm,Serious Injury,ordered__Service_year_of_vehicle,0.008529855712315746
+lightgbm,Serious Injury,ordered__Educational_level,0.0042161856725151615
+lightgbm,Serious Injury,nominal__Day_of_week_friday,0.0
+lightgbm,Serious Injury,nominal__Day_of_week_monday,0.0
+lightgbm,Serious Injury,nominal__Day_of_week_saturday,0.0
+lightgbm,Serious Injury,nominal__Day_of_week_sunday,0.002958351051591293
+lightgbm,Serious Injury,nominal__Day_of_week_thursday,0.009274514176230654
+lightgbm,Serious Injury,nominal__Day_of_week_tuesday,0.0
+lightgbm,Serious Injury,nominal__Day_of_week_wednesday,0.0013776545171285985
+lightgbm,Serious Injury,nominal__Sex_of_driver_female,0.0
+lightgbm,Serious Injury,nominal__Sex_of_driver_male,0.0
+lightgbm,Serious Injury,nominal__Sex_of_driver_unknown,0.0
+lightgbm,Serious Injury,nominal__Vehicle_driver_relation_<missing>,0.0
+lightgbm,Serious Injury,nominal__Vehicle_driver_relation_employee,0.00980401800293115
+lightgbm,Serious Injury,nominal__Vehicle_driver_relation_other,0.0
+lightgbm,Serious Injury,nominal__Vehicle_driver_relation_owner,0.026399185929457364
+lightgbm,Serious Injury,nominal__Vehicle_driver_relation_unknown,0.0
+lightgbm,Serious Injury,nominal__Type_of_vehicle_<missing>,0.0
+lightgbm,Serious Injury,nominal__Type_of_vehicle_automobile,0.008541415406481232
+lightgbm,Serious Injury,nominal__Type_of_vehicle_bajaj,0.0
+lightgbm,Serious Injury,nominal__Type_of_vehicle_long lorry,0.0
+lightgbm,Serious Injury,nominal__Type_of_vehicle_lorry (11?40q),0.0
+lightgbm,Serious Injury,nominal__Type_of_vehicle_lorry (41?100q),0.0
+lightgbm,Serious Injury,nominal__Type_of_vehicle_motorcycle,0.0
+lightgbm,Serious Injury,nominal__Type_of_vehicle_other,0.0
+lightgbm,Serious Injury,nominal__Type_of_vehicle_pick up upto 10q,0.0
+lightgbm,Serious Injury,nominal__Type_of_vehicle_public (12 seats),0.0
+lightgbm,Serious Injury,nominal__Type_of_vehicle_public (13?45 seats),0.00203446036493901
+lightgbm,Serious Injury,nominal__Type_of_vehicle_public (> 45 seats),0.0
+lightgbm,Serious Injury,nominal__Type_of_vehicle_ridden horse,0.0
+lightgbm,Serious Injury,nominal__Type_of_vehicle_special vehicle,0.0
+lightgbm,Serious Injury,nominal__Type_of_vehicle_stationwagen,0.0009006841889609021
+lightgbm,Serious Injury,nominal__Type_of_vehicle_taxi,0.0
+lightgbm,Serious Injury,nominal__Type_of_vehicle_turbo,0.0
+lightgbm,Serious Injury,nominal__Owner_of_vehicle_<missing>,0.0
+lightgbm,Serious Injury,nominal__Owner_of_vehicle_governmental,0.0
+lightgbm,Serious Injury,nominal__Owner_of_vehicle_organization,0.0
+lightgbm,Serious Injury,nominal__Owner_of_vehicle_other,0.0
+lightgbm,Serious Injury,nominal__Owner_of_vehicle_owner,0.0
+lightgbm,Serious Injury,nominal__Area_accident_occured_<missing>,0.0
+lightgbm,Serious Injury,nominal__Area_accident_occured_church areas,0.0
+lightgbm,Serious Injury,nominal__Area_accident_occured_hospital areas,0.0
+lightgbm,Serious Injury,nominal__Area_accident_occured_industrial areas,0.0
+lightgbm,Serious Injury,nominal__Area_accident_occured_market areas,0.0
+lightgbm,Serious Injury,nominal__Area_accident_occured_office areas,0.013831343603779927
+lightgbm,Serious Injury,nominal__Area_accident_occured_other,0.0
+lightgbm,Serious Injury,nominal__Area_accident_occured_outside rural areas,0.0
+lightgbm,Serious Injury,nominal__Area_accident_occured_recreational areas,0.0
+lightgbm,Serious Injury,nominal__Area_accident_occured_residential areas,0.020643242100607574
+lightgbm,Serious Injury,nominal__Area_accident_occured_rural village areas,0.0
+lightgbm,Serious Injury,nominal__Area_accident_occured_rural village areasoffice areas,0.0
+lightgbm,Serious Injury,nominal__Area_accident_occured_school areas,0.0
+lightgbm,Serious Injury,nominal__Area_accident_occured_unknown,0.0
+lightgbm,Serious Injury,nominal__Lanes_or_Medians_<missing>,0.0
+lightgbm,Serious Injury,nominal__Lanes_or_Medians_double carriageway (median),0.0
+lightgbm,Serious Injury,nominal__Lanes_or_Medians_one way,0.0
+lightgbm,Serious Injury,nominal__Lanes_or_Medians_other,0.007240488769280715
+lightgbm,Serious Injury,nominal__Lanes_or_Medians_two-way (divided with broken lines road marking),0.0016738454774176143
+lightgbm,Serious Injury,nominal__Lanes_or_Medians_two-way (divided with solid lines road marking),0.0
+lightgbm,Serious Injury,nominal__Lanes_or_Medians_undivided two way,0.0
+lightgbm,Serious Injury,nominal__Lanes_or_Medians_unknown,0.0
+lightgbm,Serious Injury,nominal__Road_allignment_<missing>,0.0
+lightgbm,Serious Injury,nominal__Road_allignment_escarpments,0.0
+lightgbm,Serious Injury,nominal__Road_allignment_gentle horizontal curve,0.0
+lightgbm,Serious Injury,nominal__Road_allignment_sharp reverse curve,0.0
+lightgbm,Serious Injury,nominal__Road_allignment_steep grade downward with mountainous terrain,0.0
+lightgbm,Serious Injury,nominal__Road_allignment_steep grade upward with mountainous terrain,0.0
+lightgbm,Serious Injury,nominal__Road_allignment_tangent road with flat terrain,0.006711523666877616
+lightgbm,Serious Injury,nominal__Road_allignment_tangent road with mild grade and flat terrain,0.0
+lightgbm,Serious Injury,nominal__Road_allignment_tangent road with mountainous terrain and,0.0
+lightgbm,Serious Injury,nominal__Road_allignment_tangent road with rolling terrain,0.0
+lightgbm,Serious Injury,nominal__Types_of_Junction_<missing>,0.0
+lightgbm,Serious Injury,nominal__Types_of_Junction_crossing,0.0024694456312855293
+lightgbm,Serious Injury,nominal__Types_of_Junction_no junction,0.0
+lightgbm,Serious Injury,nominal__Types_of_Junction_o shape,0.0
+lightgbm,Serious Injury,nominal__Types_of_Junction_other,0.0
+lightgbm,Serious Injury,nominal__Types_of_Junction_t shape,0.0
+lightgbm,Serious Injury,nominal__Types_of_Junction_unknown,0.0
+lightgbm,Serious Injury,nominal__Types_of_Junction_x shape,0.0
+lightgbm,Serious Injury,nominal__Types_of_Junction_y shape,0.022484049687183257
+lightgbm,Serious Injury,nominal__Road_surface_type_<missing>,0.0
+lightgbm,Serious Injury,nominal__Road_surface_type_asphalt roads,0.0
+lightgbm,Serious Injury,nominal__Road_surface_type_asphalt roads with some distress,0.0
+lightgbm,Serious Injury,nominal__Road_surface_type_earth roads,0.0
+lightgbm,Serious Injury,nominal__Road_surface_type_gravel roads,0.0
+lightgbm,Serious Injury,nominal__Road_surface_type_other,0.0
+lightgbm,Serious Injury,nominal__Road_surface_conditions_dry,0.00715580582900542
+lightgbm,Serious Injury,nominal__Road_surface_conditions_snow,0.0
+lightgbm,Serious Injury,nominal__Road_surface_conditions_wet or damp,0.0
+lightgbm,Serious Injury,nominal__Light_conditions_darkness - lights lit,0.007198764231822329
+lightgbm,Serious Injury,nominal__Light_conditions_darkness - lights unlit,0.0
+lightgbm,Serious Injury,nominal__Light_conditions_darkness - no lighting,0.0
+lightgbm,Serious Injury,nominal__Light_conditions_daylight,0.039415425145138884
+lightgbm,Serious Injury,nominal__Weather_conditions_cloudy,0.0
+lightgbm,Serious Injury,nominal__Weather_conditions_fog or mist,0.0
+lightgbm,Serious Injury,nominal__Weather_conditions_normal,0.003629785608498881
+lightgbm,Serious Injury,nominal__Weather_conditions_other,0.0
+lightgbm,Serious Injury,nominal__Weather_conditions_raining,0.0
+lightgbm,Serious Injury,nominal__Weather_conditions_raining and windy,0.0
+lightgbm,Serious Injury,nominal__Weather_conditions_snow,0.0
+lightgbm,Serious Injury,nominal__Weather_conditions_unknown,0.0
+lightgbm,Serious Injury,nominal__Weather_conditions_windy,0.0
+lightgbm,Serious Injury,nominal__Type_of_collision_<missing>,0.0
+lightgbm,Serious Injury,nominal__Type_of_collision_collision with animals,0.0
+lightgbm,Serious Injury,nominal__Type_of_collision_collision with pedestrians,0.0
+lightgbm,Serious Injury,nominal__Type_of_collision_collision with roadside objects,0.022036032885059037
+lightgbm,Serious Injury,nominal__Type_of_collision_collision with roadside-parked vehicles,0.0
+lightgbm,Serious Injury,nominal__Type_of_collision_fall from vehicles,0.0
+lightgbm,Serious Injury,nominal__Type_of_collision_other,0.0
+lightgbm,Serious Injury,nominal__Type_of_collision_rollover,0.0
+lightgbm,Serious Injury,nominal__Type_of_collision_unknown,0.0
+lightgbm,Serious Injury,nominal__Type_of_collision_vehicle with vehicle collision,0.022539331246963088
+lightgbm,Serious Injury,nominal__Type_of_collision_with train,0.0
+lightgbm,Serious Injury,nominal__Age_band_of_driver_status_other,0.0
+lightgbm,Serious Injury,nominal__Age_band_of_driver_status_unknown,0.0
+lightgbm,Serious Injury,nominal__Driving_experience_status_no licence,0.0
+lightgbm,Serious Injury,nominal__Driving_experience_status_other,0.0
+lightgbm,Serious Injury,nominal__Driving_experience_status_unknown,0.0
+lightgbm,Serious Injury,nominal__Service_year_of_vehicle_status_other,0.0
+lightgbm,Serious Injury,nominal__Service_year_of_vehicle_status_unknown,0.0035189849663279493
+lightgbm,Serious Injury,nominal__Educational_level_status_other,0.0
+lightgbm,Serious Injury,nominal__Educational_level_status_unknown,0.0
+lightgbm,Serious Injury,nominal__daypart_afternoon,0.0
+lightgbm,Serious Injury,nominal__daypart_evening,0.0
+lightgbm,Serious Injury,nominal__daypart_morning,0.0013912824911726579
+lightgbm,Serious Injury,nominal__daypart_night,0.0
+lightgbm,Fatal Injury,numeric__Number_of_vehicles_involved,0.010642984880690154
+lightgbm,Fatal Injury,numeric__hour,0.007631068492057278
+lightgbm,Fatal Injury,numeric__hour_sin,0.010925895816086535
+lightgbm,Fatal Injury,numeric__hour_cos,0.010202811250491788
+lightgbm,Fatal Injury,numeric__weekend,0.0
+lightgbm,Fatal Injury,ordered__Age_band_of_driver,0.01970741210536925
+lightgbm,Fatal Injury,ordered__Driving_experience,0.06885941786532487
+lightgbm,Fatal Injury,ordered__Service_year_of_vehicle,0.0009471466873821715
+lightgbm,Fatal Injury,ordered__Educational_level,0.00012445996457362038
+lightgbm,Fatal Injury,nominal__Day_of_week_friday,0.002895895795968096
+lightgbm,Fatal Injury,nominal__Day_of_week_monday,0.0
+lightgbm,Fatal Injury,nominal__Day_of_week_saturday,0.0
+lightgbm,Fatal Injury,nominal__Day_of_week_sunday,0.0
+lightgbm,Fatal Injury,nominal__Day_of_week_thursday,0.02432791654055404
+lightgbm,Fatal Injury,nominal__Day_of_week_tuesday,0.0
+lightgbm,Fatal Injury,nominal__Day_of_week_wednesday,0.0
+lightgbm,Fatal Injury,nominal__Sex_of_driver_female,0.0
+lightgbm,Fatal Injury,nominal__Sex_of_driver_male,0.0
+lightgbm,Fatal Injury,nominal__Sex_of_driver_unknown,0.0
+lightgbm,Fatal Injury,nominal__Vehicle_driver_relation_<missing>,0.0
+lightgbm,Fatal Injury,nominal__Vehicle_driver_relation_employee,0.0
+lightgbm,Fatal Injury,nominal__Vehicle_driver_relation_other,0.0
+lightgbm,Fatal Injury,nominal__Vehicle_driver_relation_owner,0.0
+lightgbm,Fatal Injury,nominal__Vehicle_driver_relation_unknown,0.0
+lightgbm,Fatal Injury,nominal__Type_of_vehicle_<missing>,0.0
+lightgbm,Fatal Injury,nominal__Type_of_vehicle_automobile,0.0
+lightgbm,Fatal Injury,nominal__Type_of_vehicle_bajaj,0.0
+lightgbm,Fatal Injury,nominal__Type_of_vehicle_long lorry,0.0
+lightgbm,Fatal Injury,nominal__Type_of_vehicle_lorry (11?40q),0.0
+lightgbm,Fatal Injury,nominal__Type_of_vehicle_lorry (41?100q),2.645487304266448e-05
+lightgbm,Fatal Injury,nominal__Type_of_vehicle_motorcycle,0.0
+lightgbm,Fatal Injury,nominal__Type_of_vehicle_other,0.0
+lightgbm,Fatal Injury,nominal__Type_of_vehicle_pick up upto 10q,0.0
+lightgbm,Fatal Injury,nominal__Type_of_vehicle_public (12 seats),0.0
+lightgbm,Fatal Injury,nominal__Type_of_vehicle_public (13?45 seats),0.0
+lightgbm,Fatal Injury,nominal__Type_of_vehicle_public (> 45 seats),0.0
+lightgbm,Fatal Injury,nominal__Type_of_vehicle_ridden horse,0.0
+lightgbm,Fatal Injury,nominal__Type_of_vehicle_special vehicle,0.0
+lightgbm,Fatal Injury,nominal__Type_of_vehicle_stationwagen,0.0
+lightgbm,Fatal Injury,nominal__Type_of_vehicle_taxi,0.0
+lightgbm,Fatal Injury,nominal__Type_of_vehicle_turbo,0.0
+lightgbm,Fatal Injury,nominal__Owner_of_vehicle_<missing>,0.0
+lightgbm,Fatal Injury,nominal__Owner_of_vehicle_governmental,0.0
+lightgbm,Fatal Injury,nominal__Owner_of_vehicle_organization,0.0
+lightgbm,Fatal Injury,nominal__Owner_of_vehicle_other,0.0
+lightgbm,Fatal Injury,nominal__Owner_of_vehicle_owner,0.006903988536276224
+lightgbm,Fatal Injury,nominal__Area_accident_occured_<missing>,0.0
+lightgbm,Fatal Injury,nominal__Area_accident_occured_church areas,0.0
+lightgbm,Fatal Injury,nominal__Area_accident_occured_hospital areas,0.0
+lightgbm,Fatal Injury,nominal__Area_accident_occured_industrial areas,0.0
+lightgbm,Fatal Injury,nominal__Area_accident_occured_market areas,0.0
+lightgbm,Fatal Injury,nominal__Area_accident_occured_office areas,0.020256307303725882
+lightgbm,Fatal Injury,nominal__Area_accident_occured_other,6.748920519154734e-05
+lightgbm,Fatal Injury,nominal__Area_accident_occured_outside rural areas,0.0
+lightgbm,Fatal Injury,nominal__Area_accident_occured_recreational areas,0.0
+lightgbm,Fatal Injury,nominal__Area_accident_occured_residential areas,0.00656087675854829
+lightgbm,Fatal Injury,nominal__Area_accident_occured_rural village areas,0.0
+lightgbm,Fatal Injury,nominal__Area_accident_occured_rural village areasoffice areas,0.0
+lightgbm,Fatal Injury,nominal__Area_accident_occured_school areas,0.0
+lightgbm,Fatal Injury,nominal__Area_accident_occured_unknown,0.0
+lightgbm,Fatal Injury,nominal__Lanes_or_Medians_<missing>,0.0
+lightgbm,Fatal Injury,nominal__Lanes_or_Medians_double carriageway (median),0.0
+lightgbm,Fatal Injury,nominal__Lanes_or_Medians_one way,0.0
+lightgbm,Fatal Injury,nominal__Lanes_or_Medians_other,0.0
+lightgbm,Fatal Injury,nominal__Lanes_or_Medians_two-way (divided with broken lines road marking),0.003512521596425448
+lightgbm,Fatal Injury,nominal__Lanes_or_Medians_two-way (divided with solid lines road marking),0.0
+lightgbm,Fatal Injury,nominal__Lanes_or_Medians_undivided two way,0.0
+lightgbm,Fatal Injury,nominal__Lanes_or_Medians_unknown,0.0
+lightgbm,Fatal Injury,nominal__Road_allignment_<missing>,0.0
+lightgbm,Fatal Injury,nominal__Road_allignment_escarpments,0.0
+lightgbm,Fatal Injury,nominal__Road_allignment_gentle horizontal curve,0.0
+lightgbm,Fatal Injury,nominal__Road_allignment_sharp reverse curve,0.0
+lightgbm,Fatal Injury,nominal__Road_allignment_steep grade downward with mountainous terrain,0.0
+lightgbm,Fatal Injury,nominal__Road_allignment_steep grade upward with mountainous terrain,0.0
+lightgbm,Fatal Injury,nominal__Road_allignment_tangent road with flat terrain,0.020230094654025716
+lightgbm,Fatal Injury,nominal__Road_allignment_tangent road with mild grade and flat terrain,0.0
+lightgbm,Fatal Injury,nominal__Road_allignment_tangent road with mountainous terrain and,0.0
+lightgbm,Fatal Injury,nominal__Road_allignment_tangent road with rolling terrain,0.0
+lightgbm,Fatal Injury,nominal__Types_of_Junction_<missing>,0.012242480881968608
+lightgbm,Fatal Injury,nominal__Types_of_Junction_crossing,0.03802039521417827
+lightgbm,Fatal Injury,nominal__Types_of_Junction_no junction,0.00047593337925337745
+lightgbm,Fatal Injury,nominal__Types_of_Junction_o shape,0.0
+lightgbm,Fatal Injury,nominal__Types_of_Junction_other,0.0
+lightgbm,Fatal Injury,nominal__Types_of_Junction_t shape,0.0
+lightgbm,Fatal Injury,nominal__Types_of_Junction_unknown,0.0
+lightgbm,Fatal Injury,nominal__Types_of_Junction_x shape,0.0
+lightgbm,Fatal Injury,nominal__Types_of_Junction_y shape,0.009878039486938429
+lightgbm,Fatal Injury,nominal__Road_surface_type_<missing>,0.0
+lightgbm,Fatal Injury,nominal__Road_surface_type_asphalt roads,0.0
+lightgbm,Fatal Injury,nominal__Road_surface_type_asphalt roads with some distress,0.0
+lightgbm,Fatal Injury,nominal__Road_surface_type_earth roads,0.0
+lightgbm,Fatal Injury,nominal__Road_surface_type_gravel roads,0.0
+lightgbm,Fatal Injury,nominal__Road_surface_type_other,0.0
+lightgbm,Fatal Injury,nominal__Road_surface_conditions_dry,0.0001160204605478668
+lightgbm,Fatal Injury,nominal__Road_surface_conditions_snow,0.0
+lightgbm,Fatal Injury,nominal__Road_surface_conditions_wet or damp,0.0
+lightgbm,Fatal Injury,nominal__Light_conditions_darkness - lights lit,0.0
+lightgbm,Fatal Injury,nominal__Light_conditions_darkness - lights unlit,0.0
+lightgbm,Fatal Injury,nominal__Light_conditions_darkness - no lighting,0.0
+lightgbm,Fatal Injury,nominal__Light_conditions_daylight,0.0
+lightgbm,Fatal Injury,nominal__Weather_conditions_cloudy,0.0
+lightgbm,Fatal Injury,nominal__Weather_conditions_fog or mist,0.0
+lightgbm,Fatal Injury,nominal__Weather_conditions_normal,0.0
+lightgbm,Fatal Injury,nominal__Weather_conditions_other,0.0
+lightgbm,Fatal Injury,nominal__Weather_conditions_raining,0.0
+lightgbm,Fatal Injury,nominal__Weather_conditions_raining and windy,0.0
+lightgbm,Fatal Injury,nominal__Weather_conditions_snow,0.0
+lightgbm,Fatal Injury,nominal__Weather_conditions_unknown,0.0
+lightgbm,Fatal Injury,nominal__Weather_conditions_windy,0.0
+lightgbm,Fatal Injury,nominal__Type_of_collision_<missing>,0.0
+lightgbm,Fatal Injury,nominal__Type_of_collision_collision with animals,0.0
+lightgbm,Fatal Injury,nominal__Type_of_collision_collision with pedestrians,0.0
+lightgbm,Fatal Injury,nominal__Type_of_collision_collision with roadside objects,0.0
+lightgbm,Fatal Injury,nominal__Type_of_collision_collision with roadside-parked vehicles,0.0
+lightgbm,Fatal Injury,nominal__Type_of_collision_fall from vehicles,0.0
+lightgbm,Fatal Injury,nominal__Type_of_collision_other,0.0
+lightgbm,Fatal Injury,nominal__Type_of_collision_rollover,0.0
+lightgbm,Fatal Injury,nominal__Type_of_collision_unknown,0.0
+lightgbm,Fatal Injury,nominal__Type_of_collision_vehicle with vehicle collision,0.01883566251352966
+lightgbm,Fatal Injury,nominal__Type_of_collision_with train,0.0
+lightgbm,Fatal Injury,nominal__Age_band_of_driver_status_other,0.0
+lightgbm,Fatal Injury,nominal__Age_band_of_driver_status_unknown,0.0
+lightgbm,Fatal Injury,nominal__Driving_experience_status_no licence,0.0
+lightgbm,Fatal Injury,nominal__Driving_experience_status_other,0.0
+lightgbm,Fatal Injury,nominal__Driving_experience_status_unknown,0.0
+lightgbm,Fatal Injury,nominal__Service_year_of_vehicle_status_other,0.0
+lightgbm,Fatal Injury,nominal__Service_year_of_vehicle_status_unknown,0.0
+lightgbm,Fatal Injury,nominal__Educational_level_status_other,0.0
+lightgbm,Fatal Injury,nominal__Educational_level_status_unknown,0.0
+lightgbm,Fatal Injury,nominal__daypart_afternoon,1.5808256814668976e-05
+lightgbm,Fatal Injury,nominal__daypart_evening,0.0
+lightgbm,Fatal Injury,nominal__daypart_morning,0.0
+lightgbm,Fatal Injury,nominal__daypart_night,0.0
+catboost,Slight Injury,numeric__Number_of_vehicles_involved,0.0
+catboost,Slight Injury,numeric__hour,0.004030599501487271
+catboost,Slight Injury,numeric__hour_sin,0.001778159027602527
+catboost,Slight Injury,numeric__hour_cos,0.0018582736353283747
+catboost,Slight Injury,numeric__weekend,0.0
+catboost,Slight Injury,categorical__Day_of_week,0.0009465920745614995
+catboost,Slight Injury,categorical__Age_band_of_driver,0.0
+catboost,Slight Injury,categorical__Sex_of_driver,0.002201607349707425
+catboost,Slight Injury,categorical__Educational_level,0.0
+catboost,Slight Injury,categorical__Vehicle_driver_relation,0.0
+catboost,Slight Injury,categorical__Driving_experience,0.006383008984846709
+catboost,Slight Injury,categorical__Type_of_vehicle,0.0
+catboost,Slight Injury,categorical__Owner_of_vehicle,0.002305547399223754
+catboost,Slight Injury,categorical__Service_year_of_vehicle,0.0
+catboost,Slight Injury,categorical__Area_accident_occured,0.0
+catboost,Slight Injury,categorical__Lanes_or_Medians,0.0037302983778710035
+catboost,Slight Injury,categorical__Road_allignment,0.0
+catboost,Slight Injury,categorical__Types_of_Junction,0.011530385907214133
+catboost,Slight Injury,categorical__Road_surface_type,0.0
+catboost,Slight Injury,categorical__Road_surface_conditions,0.0
+catboost,Slight Injury,categorical__Light_conditions,0.002787068056496448
+catboost,Slight Injury,categorical__Weather_conditions,0.0
+catboost,Slight Injury,categorical__Type_of_collision,0.0
+catboost,Slight Injury,categorical__Age_band_of_driver_status,0.018401206958334578
+catboost,Slight Injury,categorical__Driving_experience_status,0.000848233143958424
+catboost,Slight Injury,categorical__Service_year_of_vehicle_status,0.0
+catboost,Slight Injury,categorical__Educational_level_status,0.0
+catboost,Slight Injury,categorical__daypart,0.0
+catboost,Serious Injury,numeric__Number_of_vehicles_involved,0.0
+catboost,Serious Injury,numeric__hour,0.005703654016002733
+catboost,Serious Injury,numeric__hour_sin,0.003115553538409983
+catboost,Serious Injury,numeric__hour_cos,0.005470347308984962
+catboost,Serious Injury,numeric__weekend,0.0
+catboost,Serious Injury,categorical__Day_of_week,0.0038630012443600114
+catboost,Serious Injury,categorical__Age_band_of_driver,0.0
+catboost,Serious Injury,categorical__Sex_of_driver,0.0035584048801850037
+catboost,Serious Injury,categorical__Educational_level,0.0
+catboost,Serious Injury,categorical__Vehicle_driver_relation,0.0
+catboost,Serious Injury,categorical__Driving_experience,0.007185792315807142
+catboost,Serious Injury,categorical__Type_of_vehicle,0.0
+catboost,Serious Injury,categorical__Owner_of_vehicle,0.002560873703297686
+catboost,Serious Injury,categorical__Service_year_of_vehicle,0.0
+catboost,Serious Injury,categorical__Area_accident_occured,0.0
+catboost,Serious Injury,categorical__Lanes_or_Medians,0.0036113963745096084
+catboost,Serious Injury,categorical__Road_allignment,0.0
+catboost,Serious Injury,categorical__Types_of_Junction,0.002814996670691119
+catboost,Serious Injury,categorical__Road_surface_type,0.0
+catboost,Serious Injury,categorical__Road_surface_conditions,0.0
+catboost,Serious Injury,categorical__Light_conditions,0.004460355176589433
+catboost,Serious Injury,categorical__Weather_conditions,0.0
+catboost,Serious Injury,categorical__Type_of_collision,0.0
+catboost,Serious Injury,categorical__Age_band_of_driver_status,0.004063629749149477
+catboost,Serious Injury,categorical__Driving_experience_status,0.0002542988530392907
+catboost,Serious Injury,categorical__Service_year_of_vehicle_status,0.0
+catboost,Serious Injury,categorical__Educational_level_status,0.0
+catboost,Serious Injury,categorical__daypart,0.0
+catboost,Fatal Injury,numeric__Number_of_vehicles_involved,0.0
+catboost,Fatal Injury,numeric__hour,0.00916813163241665
+catboost,Fatal Injury,numeric__hour_sin,0.002731066611803209
+catboost,Fatal Injury,numeric__hour_cos,0.0064341917597765365
+catboost,Fatal Injury,numeric__weekend,0.0
+catboost,Fatal Injury,categorical__Day_of_week,0.0032124219498597304
+catboost,Fatal Injury,categorical__Age_band_of_driver,0.0
+catboost,Fatal Injury,categorical__Sex_of_driver,0.005326715228266332
+catboost,Fatal Injury,categorical__Educational_level,0.0
+catboost,Fatal Injury,categorical__Vehicle_driver_relation,0.0
+catboost,Fatal Injury,categorical__Driving_experience,0.013026437127366645
+catboost,Fatal Injury,categorical__Type_of_vehicle,0.0
+catboost,Fatal Injury,categorical__Owner_of_vehicle,0.004815442715926418
+catboost,Fatal Injury,categorical__Service_year_of_vehicle,0.0
+catboost,Fatal Injury,categorical__Area_accident_occured,0.0
+catboost,Fatal Injury,categorical__Lanes_or_Medians,0.004757280188511863
+catboost,Fatal Injury,categorical__Road_allignment,0.0
+catboost,Fatal Injury,categorical__Types_of_Junction,0.008715389236521246
+catboost,Fatal Injury,categorical__Road_surface_type,0.0
+catboost,Fatal Injury,categorical__Road_surface_conditions,0.0
+catboost,Fatal Injury,categorical__Light_conditions,0.005521045138507545
+catboost,Fatal Injury,categorical__Weather_conditions,0.0
+catboost,Fatal Injury,categorical__Type_of_collision,0.0
+catboost,Fatal Injury,categorical__Age_band_of_driver_status,0.022131534500322708
+catboost,Fatal Injury,categorical__Driving_experience_status,0.0011016429903310636
+catboost,Fatal Injury,categorical__Service_year_of_vehicle_status,0.0
+catboost,Fatal Injury,categorical__Educational_level_status,0.0
+catboost,Fatal Injury,categorical__daypart,0.0
+neural,Slight Injury,Number_of_vehicles_involved,0.007831052297483944
+neural,Slight Injury,hour,0.01183146450644775
+neural,Slight Injury,hour_sin,0.005272701967588173
+neural,Slight Injury,hour_cos,0.0025380784531737095
+neural,Slight Injury,weekend,0.0021758989967395333
+neural,Slight Injury,Day_of_week,0.06997765653062989
+neural,Slight Injury,Age_band_of_driver,0.04753272710877356
+neural,Slight Injury,Sex_of_driver,0.008143562519156456
+neural,Slight Injury,Educational_level,0.05305368776237727
+neural,Slight Injury,Vehicle_driver_relation,0.02403066271041926
+neural,Slight Injury,Driving_experience,0.08066358168573769
+neural,Slight Injury,Type_of_vehicle,0.05948116210453711
+neural,Slight Injury,Owner_of_vehicle,0.015784830778340756
+neural,Slight Injury,Service_year_of_vehicle,0.0393532680023567
+neural,Slight Injury,Area_accident_occured,0.08270431844687841
+neural,Slight Injury,Lanes_or_Medians,0.04284420498443827
+neural,Slight Injury,Road_allignment,0.04022537319327155
+neural,Slight Injury,Types_of_Junction,0.03613039378560896
+neural,Slight Injury,Road_surface_type,0.024482171179828243
+neural,Slight Injury,Road_surface_conditions,0.011173222535452021
+neural,Slight Injury,Light_conditions,0.055954326121734094
+neural,Slight Injury,Weather_conditions,0.023924437849184226
+neural,Slight Injury,Type_of_collision,0.04367795363484342
+neural,Slight Injury,Age_band_of_driver_status,0.028298777073427706
+neural,Slight Injury,Driving_experience_status,0.005220068542371337
+neural,Slight Injury,Service_year_of_vehicle_status,0.0022651208111660213
+neural,Slight Injury,Educational_level_status,0.0008460356447257157
+neural,Slight Injury,daypart,0.032953829387426796
+neural,Serious Injury,Number_of_vehicles_involved,0.00788440705449156
+neural,Serious Injury,hour,0.015223731590070908
+neural,Serious Injury,hour_sin,0.005951167344378078
+neural,Serious Injury,hour_cos,0.0027328627402038092
+neural,Serious Injury,weekend,0.0036538232934746704
+neural,Serious Injury,Day_of_week,0.05604611196513363
+neural,Serious Injury,Age_band_of_driver,0.031813101037206845
+neural,Serious Injury,Sex_of_driver,0.011949609803146013
+neural,Serious Injury,Educational_level,0.026992306695363847
+neural,Serious Injury,Vehicle_driver_relation,0.016056018743027794
+neural,Serious Injury,Driving_experience,0.057856381905310054
+neural,Serious Injury,Type_of_vehicle,0.04951624510561855
+neural,Serious Injury,Owner_of_vehicle,0.017776128667338624
+neural,Serious Injury,Service_year_of_vehicle,0.028946057781053535
+neural,Serious Injury,Area_accident_occured,0.0555422245065327
+neural,Serious Injury,Lanes_or_Medians,0.05959350259693333
+neural,Serious Injury,Road_allignment,0.04064984809181285
+neural,Serious Injury,Types_of_Junction,0.049336789167946864
+neural,Serious Injury,Road_surface_type,0.013041359315375945
+neural,Serious Injury,Road_surface_conditions,0.004312261761379146
+neural,Serious Injury,Light_conditions,0.043440124131721304
+neural,Serious Injury,Weather_conditions,0.02191390374082562
+neural,Serious Injury,Type_of_collision,0.029712650098859834
+neural,Serious Injury,Age_band_of_driver_status,0.033474475232640806
+neural,Serious Injury,Driving_experience_status,0.0038716339326317737
+neural,Serious Injury,Service_year_of_vehicle_status,0.0038872336140027036
+neural,Serious Injury,Educational_level_status,0.001007503746124029
+neural,Serious Injury,daypart,0.01222252184733477
+neural,Fatal Injury,Number_of_vehicles_involved,0.00036438004478460314
+neural,Fatal Injury,hour,0.003986741803500381
+neural,Fatal Injury,hour_sin,0.009136400128347821
+neural,Fatal Injury,hour_cos,0.004786263120619872
+neural,Fatal Injury,weekend,0.0038271244386818212
+neural,Fatal Injury,Day_of_week,0.01597366132767828
+neural,Fatal Injury,Age_band_of_driver,0.022654521625938326
+neural,Fatal Injury,Sex_of_driver,0.005125839643370195
+neural,Fatal Injury,Educational_level,0.02973123811736982
+neural,Fatal Injury,Vehicle_driver_relation,0.008096826703115713
+neural,Fatal Injury,Driving_experience,0.030635399984783974
+neural,Fatal Injury,Type_of_vehicle,0.019975903776459195
+neural,Fatal Injury,Owner_of_vehicle,0.0086528120000248
+neural,Fatal Injury,Service_year_of_vehicle,0.015939196925905678
+neural,Fatal Injury,Area_accident_occured,0.032222060714646006
+neural,Fatal Injury,Lanes_or_Medians,0.031008644901806753
+neural,Fatal Injury,Road_allignment,0.05240219892387692
+neural,Fatal Injury,Types_of_Junction,0.030639390126643146
+neural,Fatal Injury,Road_surface_type,0.0251318517048689
+neural,Fatal Injury,Road_surface_conditions,0.01524182559290793
+neural,Fatal Injury,Light_conditions,0.01254640008164379
+neural,Fatal Injury,Weather_conditions,0.009570544243087788
+neural,Fatal Injury,Type_of_collision,0.01396530166359639
+neural,Fatal Injury,Age_band_of_driver_status,0.005175698155588116
+neural,Fatal Injury,Driving_experience_status,0.0015361622491752143
+neural,Fatal Injury,Service_year_of_vehicle_status,0.0018214050058432925
+neural,Fatal Injury,Educational_level_status,0.00016146893510308823
+neural,Fatal Injury,daypart,0.03012168260555838

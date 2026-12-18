@@ -1,0 +1,220 @@
+feature,category,count,fraction
+Day_of_week,friday,2041,0.1657193894121468
+Day_of_week,thursday,1851,0.15029230269568042
+Day_of_week,wednesday,1840,0.14939915556999026
+Day_of_week,tuesday,1770,0.14371549204287107
+Day_of_week,monday,1681,0.13648911984410522
+Day_of_week,saturday,1666,0.13527119194543683
+Day_of_week,sunday,1467,0.1191133484897694
+Age_band_of_driver,18-30,4271,0.3467846703475154
+Age_band_of_driver,31-50,4087,0.3318447547905164
+Age_band_of_driver,over 51,1585,0.12869438129262747
+Age_band_of_driver,unknown,1548,0.12569015914257875
+Age_band_of_driver,under 18,825,0.06698603442676193
+Sex_of_driver,male,11437,0.9286294251380318
+Sex_of_driver,female,701,0.056917830464436506
+Sex_of_driver,unknown,178,0.014452744397531666
+Educational_level,junior high school,7619,0.618626177330302
+Educational_level,elementary school,2163,0.17562520298798312
+Educational_level,high school,1110,0.09012666450146152
+Educational_level,<missing>,741,0.060165638194218905
+Educational_level,above high school,362,0.029392659954530692
+Educational_level,writing & reading,176,0.014290354011042547
+Educational_level,unknown,100,0.008119519324455992
+Educational_level,illiterate,45,0.0036537836960051965
+Vehicle_driver_relation,employee,9627,0.7816661253653784
+Vehicle_driver_relation,owner,1973,0.16019811627151673
+Vehicle_driver_relation,<missing>,579,0.0470120168886002
+Vehicle_driver_relation,other,123,0.00998700876908087
+Vehicle_driver_relation,unknown,14,0.0011367327054238388
+Driving_experience,5-10yr,3363,0.273059434881455
+Driving_experience,2-5yr,2613,0.21216303994803506
+Driving_experience,above 10yr,2262,0.18366352711919454
+Driving_experience,1-2yr,1756,0.14257875933744724
+Driving_experience,below 1yr,1342,0.10896394933419941
+Driving_experience,<missing>,829,0.06731081519974018
+Driving_experience,no licence,118,0.009581032802858071
+Driving_experience,unknown,33,0.0026794413770704776
+Type_of_vehicle,automobile,3205,0.26023059434881457
+Type_of_vehicle,lorry (41?100q),2186,0.17749269243260798
+Type_of_vehicle,other,1208,0.09808379343942839
+Type_of_vehicle,<missing>,950,0.07713543358233192
+Type_of_vehicle,pick up upto 10q,811,0.0658493017213381
+Type_of_vehicle,public (12 seats),711,0.057729782396882104
+Type_of_vehicle,stationwagen,687,0.05578109775901267
+Type_of_vehicle,lorry (11?40q),541,0.043926599545306914
+Type_of_vehicle,public (13?45 seats),532,0.04319584280610588
+Type_of_vehicle,public (> 45 seats),404,0.03280285807080221
+Type_of_vehicle,long lorry,383,0.03109775901266645
+Type_of_vehicle,taxi,265,0.02151672620980838
+Type_of_vehicle,motorcycle,177,0.014371549204287105
+Type_of_vehicle,special vehicle,84,0.006820396232543034
+Type_of_vehicle,ridden horse,76,0.006170834686586554
+Type_of_vehicle,turbo,46,0.003734978889249756
+Type_of_vehicle,bajaj,29,0.0023546606040922378
+Type_of_vehicle,bicycle,21,0.0017050990581357584
+Owner_of_vehicle,owner,10459,0.8492205261448522
+Owner_of_vehicle,governmental,1041,0.08452419616758688
+Owner_of_vehicle,<missing>,482,0.039136083143877884
+Owner_of_vehicle,organization,312,0.025332900292302694
+Owner_of_vehicle,other,22,0.0017862942513803184
+Service_year_of_vehicle,<missing>,3928,0.3189347190646314
+Service_year_of_vehicle,unknown,2883,0.23408574212406624
+Service_year_of_vehicle,2-5yr,1792,0.14550178629425137
+Service_year_of_vehicle,above 10yr,1324,0.10750243585579734
+Service_year_of_vehicle,5-10yr,1280,0.1039298473530367
+Service_year_of_vehicle,1-2yr,827,0.06714842481325106
+Service_year_of_vehicle,below 1yr,282,0.022897044494965896
+Defect_of_vehicle,no defect,7777,0.6314550178629426
+Defect_of_vehicle,<missing>,4427,0.3594511204936668
+Defect_of_vehicle,7,76,0.006170834686586554
+Defect_of_vehicle,5,36,0.002923026956804157
+Area_accident_occured,other,3819,0.3100844430009743
+Area_accident_occured,office areas,3451,0.2802046118869763
+Area_accident_occured,residential areas,2060,0.16726209808379344
+Area_accident_occured,church areas,1060,0.08606690483923352
+Area_accident_occured,industrial areas,456,0.03702500811951932
+Area_accident_occured,school areas,415,0.033696005196492365
+Area_accident_occured,recreational areas,328,0.026632023384215654
+Area_accident_occured,<missing>,239,0.01940565118544982
+Area_accident_occured,outside rural areas,218,0.017700552127314063
+Area_accident_occured,hospital areas,121,0.00982461838259175
+Area_accident_occured,market areas,63,0.0051152971744072755
+Area_accident_occured,rural village areas,44,0.0035725885027606367
+Area_accident_occured,unknown,22,0.0017862942513803184
+Area_accident_occured,rural village areasoffice areas,20,0.0016239038648911985
+Lanes_or_Medians,two-way (divided with broken lines road marking),4411,0.3581519974017538
+Lanes_or_Medians,undivided two way,3796,0.3082169535563495
+Lanes_or_Medians,other,1660,0.13478402078596946
+Lanes_or_Medians,double carriageway (median),1020,0.08281909710945112
+Lanes_or_Medians,one way,845,0.06860993829165313
+Lanes_or_Medians,<missing>,385,0.03126014939915557
+Lanes_or_Medians,two-way (divided with solid lines road marking),142,0.011529717440727508
+Lanes_or_Medians,unknown,57,0.004628126014939915
+Road_allignment,tangent road with flat terrain,10459,0.8492205261448522
+Road_allignment,tangent road with mild grade and flat terrain,501,0.04067879181552452
+Road_allignment,steep grade downward with mountainous terrain,429,0.034832737901916204
+Road_allignment,tangent road with mountainous terrain and,396,0.03215329652484573
+Road_allignment,gentle horizontal curve,163,0.013234816498863267
+Road_allignment,<missing>,142,0.011529717440727508
+Road_allignment,escarpments,113,0.00917505683663527
+Road_allignment,sharp reverse curve,57,0.004628126014939915
+Road_allignment,tangent road with rolling terrain,37,0.003004222150048717
+Road_allignment,steep grade upward with mountainous terrain,19,0.0015427086716466385
+Types_of_Junction,y shape,4543,0.3688697629100357
+Types_of_Junction,no junction,3837,0.31154595647937644
+Types_of_Junction,crossing,2177,0.17676193569340695
+Types_of_Junction,<missing>,887,0.07202013640792465
+Types_of_Junction,other,445,0.03613186099382917
+Types_of_Junction,unknown,191,0.015508281909710946
+Types_of_Junction,o shape,164,0.013316011692107827
+Types_of_Junction,t shape,60,0.004871711594673595
+Types_of_Junction,x shape,12,0.000974342318934719
+Road_surface_type,asphalt roads,11296,0.9171809028905489
+Road_surface_type,earth roads,358,0.02906787918155245
+Road_surface_type,gravel roads,242,0.0196492367651835
+Road_surface_type,<missing>,172,0.013965573238064306
+Road_surface_type,other,167,0.013559597271841507
+Road_surface_type,asphalt roads with some distress,81,0.006576810652809354
+Road_surface_conditions,dry,9340,0.7583631049041897
+Road_surface_conditions,wet or damp,2904,0.235790841182202
+Road_surface_conditions,snow,70,0.005683663527119195
+Road_surface_conditions,flood over 3cm. deep,2,0.00016239038648911984
+Light_conditions,daylight,8798,0.7143553101656382
+Light_conditions,darkness - lights lit,3286,0.2668074050016239
+Light_conditions,darkness - no lighting,192,0.015589477102955504
+Light_conditions,darkness - lights unlit,40,0.003247807729782397
+Weather_conditions,normal,10063,0.8170672296200064
+Weather_conditions,raining,1331,0.10807080220850926
+Weather_conditions,other,296,0.024033777200389735
+Weather_conditions,unknown,292,0.023708996427411498
+Weather_conditions,cloudy,125,0.01014939915556999
+Weather_conditions,windy,98,0.007957128937966872
+Weather_conditions,snow,61,0.004952906787918155
+Weather_conditions,raining and windy,40,0.003247807729782397
+Weather_conditions,fog or mist,10,0.0008119519324455992
+Type_of_collision,vehicle with vehicle collision,8774,0.7124066255277688
+Type_of_collision,collision with roadside objects,1786,0.14501461513478403
+Type_of_collision,collision with pedestrians,896,0.07275089314712568
+Type_of_collision,rollover,397,0.032234491718090286
+Type_of_collision,collision with animals,171,0.013884378044819746
+Type_of_collision,<missing>,155,0.012585254952906789
+Type_of_collision,collision with roadside-parked vehicles,54,0.004384540435206236
+Type_of_collision,fall from vehicles,34,0.0027606365703150373
+Type_of_collision,other,26,0.002111075024358558
+Type_of_collision,unknown,14,0.0011367327054238388
+Type_of_collision,with train,9,0.0007307567392010393
+Vehicle_movement,going straight,8158,0.6623903864891199
+Vehicle_movement,moving backward,985,0.07997726534589153
+Vehicle_movement,other,937,0.07607989607015264
+Vehicle_movement,reversing,563,0.045712893796687235
+Vehicle_movement,turnover,489,0.0397044494965898
+Vehicle_movement,getting off,339,0.027525170509905814
+Vehicle_movement,<missing>,308,0.025008119519324457
+Vehicle_movement,entering a junction,193,0.015670672296200065
+Vehicle_movement,overtaking,96,0.007794738551477752
+Vehicle_movement,unknown,88,0.0071451770055212735
+Vehicle_movement,stopping,61,0.004952906787918155
+Vehicle_movement,u-turn,50,0.004059759662227996
+Vehicle_movement,waiting to go,39,0.003166612536537837
+Vehicle_movement,parked,10,0.0008119519324455992
+Casualty_class,driver or rider,4944,0.40142903540110425
+Casualty_class,<missing>,4443,0.3607502435855797
+Casualty_class,pedestrian,1649,0.13389087366027932
+Casualty_class,passenger,1280,0.1039298473530367
+Sex_of_casualty,male,5253,0.4265183501136733
+Sex_of_casualty,<missing>,4443,0.3607502435855797
+Sex_of_casualty,female,2620,0.212731406300747
+Age_band_of_casualty,<missing>,4443,0.3607502435855797
+Age_band_of_casualty,18-30,3145,0.255358882754141
+Age_band_of_casualty,31-50,2455,0.1993341994153946
+Age_band_of_casualty,under 18,1035,0.08403702500811952
+Age_band_of_casualty,over 51,994,0.08070802208509256
+Age_band_of_casualty,5,244,0.01981162715167262
+Casualty_severity,3,7076,0.574537187398506
+Casualty_severity,<missing>,4443,0.3607502435855797
+Casualty_severity,2,771,0.0626014939915557
+Casualty_severity,1,26,0.002111075024358558
+Work_of_casuality,driver,5903,0.4792952257226372
+Work_of_casuality,<missing>,3198,0.2596622279961026
+Work_of_casuality,self-employed,2044,0.16596297499188048
+Work_of_casuality,employee,553,0.044900941864241636
+Work_of_casuality,other,463,0.037593374472231246
+Work_of_casuality,student,103,0.008363104904189672
+Work_of_casuality,unemployed,33,0.0026794413770704776
+Work_of_casuality,unknown,19,0.0015427086716466385
+Fitness_of_casuality,normal,9608,0.7801234166937318
+Fitness_of_casuality,<missing>,2635,0.2139493341994154
+Fitness_of_casuality,normalnormal,19,0.0015427086716466385
+Fitness_of_casuality,deaf,18,0.0014615134784020786
+Fitness_of_casuality,other,18,0.0014615134784020786
+Fitness_of_casuality,blind,18,0.0014615134784020786
+Pedestrian_movement,not a pedestrian,11390,0.9248132510555375
+Pedestrian_movement,crossing from nearside - masked by parked or stationot a pedestrianry vehicle,337,0.027362780123416693
+Pedestrian_movement,unknown or other,293,0.023790191620656057
+Pedestrian_movement,crossing from driver's nearside,140,0.01136732705423839
+Pedestrian_movement,crossing from offside - masked by parked or stationot a pedestrianry vehicle,72,0.005846053913608314
+Pedestrian_movement,"in carriageway, stationot a pedestrianry - not crossing (standing or playing)",46,0.003734978889249756
+Pedestrian_movement,"walking along in carriageway, back to traffic",18,0.0014615134784020786
+Pedestrian_movement,"in carriageway, stationot a pedestrianry - not crossing (standing or playing) - masked by parked or stationot a pedestrianry vehicle",13,0.001055537512179279
+Pedestrian_movement,"walking along in carriageway, facing traffic",7,0.0005683663527119194
+Cause_of_accident,no distancing,2263,0.1837447223124391
+Cause_of_accident,changing lane to the right,1808,0.14680090938616433
+Cause_of_accident,changing lane to the left,1473,0.11960051964923676
+Cause_of_accident,driving carelessly,1402,0.11383566092887301
+Cause_of_accident,no priority to vehicle,1207,0.09800259824618382
+Cause_of_accident,moving backward,1137,0.09231893471906463
+Cause_of_accident,no priority to pedestrian,721,0.0585417343293277
+Cause_of_accident,other,456,0.03702500811951932
+Cause_of_accident,overtaking,430,0.03491393309516077
+Cause_of_accident,driving under the influence of drugs,340,0.027606365703150372
+Cause_of_accident,driving to the left,284,0.023059434881455017
+Cause_of_accident,getting off the vehicle improperly,197,0.015995453069178305
+Cause_of_accident,driving at high speed,174,0.014127963624553427
+Cause_of_accident,overturning,149,0.012098083793439428
+Cause_of_accident,turnover,78,0.006333225073075674
+Cause_of_accident,overspeed,61,0.004952906787918155
+Cause_of_accident,overloading,59,0.004790516401429036
+Cause_of_accident,drunk driving,27,0.002192270217603118
+Cause_of_accident,improper parking,25,0.002029879831113998
+Cause_of_accident,unknown,25,0.002029879831113998

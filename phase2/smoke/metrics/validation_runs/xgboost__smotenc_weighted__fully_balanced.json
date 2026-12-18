@@ -1,0 +1,75 @@
+{
+  "signature": "e72f2398ac9bde0e2b56fa1973739eb884b81ce9cf005e63e1a35b2a4e61a8fe",
+  "row": {
+    "key": "xgboost__smotenc_weighted__fully_balanced",
+    "model": "xgboost",
+    "strategy": "smotenc_weighted",
+    "ratio": "fully_balanced",
+    "target_serious": 1.0,
+    "target_fatal": 1.0,
+    "accuracy": 0.72,
+    "balanced_accuracy": 0.46286549707602337,
+    "macro_precision": 0.4580428161043985,
+    "macro_recall": 0.46286549707602337,
+    "macro_f1": 0.45864498644986446,
+    "weighted_f1": 0.7350561878952122,
+    "mcc": 0.07022928503835187,
+    "auroc": 0.5938831576229312,
+    "macro_average_precision": 0.46824577321263755,
+    "log_loss": 0.918812982361004,
+    "fatal_precision": 0.3333333333333333,
+    "fatal_recall": 0.3333333333333333,
+    "fatal_f1": 0.3333333333333333,
+    "undefined_metrics": "",
+    "macro_auprc": 0.4631014867532406,
+    "per_class": [
+      {
+        "severity": "Slight Injury",
+        "precision": 0.8547486033519553,
+        "recall": 0.8052631578947368,
+        "f1": 0.8292682926829268,
+        "support": 190,
+        "predicted_count": 179,
+        "undefined_metrics": ""
+      },
+      {
+        "severity": "Serious Injury",
+        "precision": 0.18604651162790697,
+        "recall": 0.25,
+        "f1": 0.21333333333333335,
+        "support": 32,
+        "predicted_count": 43,
+        "undefined_metrics": ""
+      },
+      {
+        "severity": "Fatal Injury",
+        "precision": 0.3333333333333333,
+        "recall": 0.3333333333333333,
+        "f1": 0.3333333333333333,
+        "support": 3,
+        "predicted_count": 3,
+        "undefined_metrics": ""
+      }
+    ],
+    "training_seconds": 0.20892869999806862,
+    "train_counts": [
+      888,
+      888,
+      888
+    ],
+    "parameters": {
+      "n_estimators": 8,
+      "max_depth": 6,
+      "learning_rate": 0.05,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8,
+      "objective": "multi:softprob"
+    },
+    "weights": {
+      "0": 1.0,
+      "1": 1.0,
+      "2": 1.0
+    },
+    "device": "cpu"
+  }
+}

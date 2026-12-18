@@ -1,0 +1,36 @@
+{"time": "2026-12-18T02:34:24.480367+00:00", "level": "INFO", "message": "Starting phase3-tune (smoke=False)"}
+{"time": "2026-12-18T02:34:24.498826+00:00", "level": "ERROR", "message": "Pipeline failed during phase3-tune", "exception": "Traceback (most recent call last):\n  File \"D:\\Projects\\SIP-II\\road-accident-severity-prediction\\run_pipeline.py\", line 99, in main\n    execute(stage, run, options.model, options.ratio, options.jobs)\n  File \"D:\\Projects\\SIP-II\\road-accident-severity-prediction\\run_pipeline.py\", line 28, in execute\n    execute_phase3(stage, Phase3Run(run.smoke))\n  File \"D:\\Projects\\SIP-II\\road-accident-severity-prediction\\src\\phase3\\search.py\", line 262, in execute\n    data, target, rows, split_signature = phase2_splits(Phase2Run(run.smoke))\n                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\Projects\\SIP-II\\road-accident-severity-prediction\\src\\phase2\\experiment.py\", line 99, in phase2_splits\n    x, y, partitions, signature = load_splits(Run())\n                                  ^^^^^^^^^^^^^^^^^^\n  File \"D:\\Projects\\SIP-II\\road-accident-severity-prediction\\src\\preprocessing.py\", line 132, in load_splits\n    frame = read_raw(run).drop_duplicates()\n            ^^^^^^^^^^^^^\n  File \"D:\\Projects\\SIP-II\\road-accident-severity-prediction\\src\\download_data.py\", line 23, in read_raw\n    raise ValueError(f\"Unexpected SHA-256 for {run.raw}; expected {DIGEST}\")\nValueError: Unexpected SHA-256 for D:\\Projects\\SIP-II\\road-accident-severity-prediction\\data\\raw\\RTA Dataset.csv; expected 975716a9e7014e5f49eaca3cf7ba282f3fa7a36db3a30fca79d7cb42e06df053"}
+{"time": "2026-12-18T02:35:26.015162+00:00", "level": "INFO", "message": "Starting phase3 (smoke=False)"}
+{"time": "2026-12-18T02:35:35.759160+00:00", "level": "INFO", "message": "Trial 0 mean macro F1 0.4138"}
+{"time": "2026-12-18T02:35:36.999164+00:00", "level": "INFO", "message": "Trial 1 mean macro F1 0.4253"}
+{"time": "2026-12-18T02:35:43.655602+00:00", "level": "INFO", "message": "Trial 2 mean macro F1 0.4432"}
+{"time": "2026-12-18T02:35:47.820868+00:00", "level": "INFO", "message": "Trial 3 mean macro F1 0.4165"}
+{"time": "2026-12-18T02:35:51.863255+00:00", "level": "INFO", "message": "Trial 4 mean macro F1 0.4341"}
+{"time": "2026-12-18T02:35:54.150762+00:00", "level": "INFO", "message": "Trial 5 mean macro F1 0.4469"}
+{"time": "2026-12-18T02:35:55.692887+00:00", "level": "INFO", "message": "Trial 6 mean macro F1 0.4438"}
+{"time": "2026-12-18T02:36:00.470115+00:00", "level": "INFO", "message": "Trial 7 mean macro F1 0.4417"}
+{"time": "2026-12-18T02:36:03.598315+00:00", "level": "INFO", "message": "Trial 8 mean macro F1 0.4292"}
+{"time": "2026-12-18T02:36:07.490105+00:00", "level": "INFO", "message": "Trial 9 mean macro F1 0.4343"}
+{"time": "2026-12-18T02:36:13.041538+00:00", "level": "INFO", "message": "Trial 10 mean macro F1 0.4180"}
+{"time": "2026-12-18T02:36:15.114135+00:00", "level": "INFO", "message": "Trial 11 mean macro F1 0.4339"}
+{"time": "2026-12-18T02:36:16.883857+00:00", "level": "INFO", "message": "Trial 12 mean macro F1 0.4418"}
+{"time": "2026-12-18T02:36:18.881675+00:00", "level": "INFO", "message": "Trial 13 mean macro F1 0.4221"}
+{"time": "2026-12-18T02:36:21.525827+00:00", "level": "INFO", "message": "Trial 14 mean macro F1 0.4356"}
+{"time": "2026-12-18T02:36:25.437096+00:00", "level": "INFO", "message": "Trial 15 mean macro F1 0.4367"}
+{"time": "2026-12-18T02:36:27.339931+00:00", "level": "INFO", "message": "Trial 16 mean macro F1 0.4291"}
+{"time": "2026-12-18T02:36:30.479893+00:00", "level": "INFO", "message": "Trial 17 mean macro F1 0.4434"}
+{"time": "2026-12-18T02:36:33.759492+00:00", "level": "INFO", "message": "Trial 18 mean macro F1 0.4284"}
+{"time": "2026-12-18T02:36:36.462878+00:00", "level": "INFO", "message": "Trial 19 mean macro F1 0.4359"}
+{"time": "2026-12-18T02:36:38.324208+00:00", "level": "INFO", "message": "Trial 20 mean macro F1 0.4378"}
+{"time": "2026-12-18T02:36:41.842771+00:00", "level": "INFO", "message": "Trial 21 mean macro F1 0.4337"}
+{"time": "2026-12-18T02:36:45.056457+00:00", "level": "INFO", "message": "Trial 22 mean macro F1 0.4228"}
+{"time": "2026-12-18T02:36:48.676184+00:00", "level": "INFO", "message": "Trial 23 mean macro F1 0.4347"}
+{"time": "2026-12-18T02:36:50.397811+00:00", "level": "INFO", "message": "Trial 24 mean macro F1 0.4261"}
+{"time": "2026-12-18T02:36:56.892207+00:00", "level": "INFO", "message": "Trial 25 mean macro F1 0.4191"}
+{"time": "2026-12-18T02:37:01.219827+00:00", "level": "INFO", "message": "Trial 26 mean macro F1 0.4137"}
+{"time": "2026-12-18T02:37:03.468444+00:00", "level": "INFO", "message": "Trial 27 mean macro F1 0.4218"}
+{"time": "2026-12-18T02:37:09.564291+00:00", "level": "INFO", "message": "Trial 28 mean macro F1 0.4175"}
+{"time": "2026-12-18T02:37:11.363621+00:00", "level": "INFO", "message": "Trial 29 mean macro F1 0.4310"}
+{"time": "2026-12-18T02:37:14.903155+00:00", "level": "INFO", "message": "Completed phase3"}
+{"time": "2026-12-18T02:37:42.307477+00:00", "level": "INFO", "message": "Starting phase3-report (smoke=False)"}
+{"time": "2026-12-18T02:37:44.304178+00:00", "level": "INFO", "message": "Completed phase3-report"}

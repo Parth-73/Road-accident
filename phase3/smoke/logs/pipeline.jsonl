@@ -1,0 +1,6 @@
+{"time": "2026-12-18T02:36:12.369006+00:00", "level": "INFO", "message": "Starting phase3 (smoke=True)"}
+{"time": "2026-12-18T02:36:14.042889+00:00", "level": "INFO", "message": "Trial 0 mean macro F1 0.3405"}
+{"time": "2026-12-18T02:36:14.354936+00:00", "level": "INFO", "message": "Trial 1 mean macro F1 0.3560"}
+{"time": "2026-12-18T02:36:14.670813+00:00", "level": "INFO", "message": "Trial 2 mean macro F1 0.3547"}
+{"time": "2026-12-18T02:36:14.957290+00:00", "level": "INFO", "message": "Trial 3 mean macro F1 0.3548"}
+{"time": "2026-12-18T02:36:18.041878+00:00", "level": "INFO", "message": "Completed phase3"}

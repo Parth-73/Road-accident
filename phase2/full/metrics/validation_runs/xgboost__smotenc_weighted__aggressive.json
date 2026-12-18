@@ -1,0 +1,75 @@
+{
+  "signature": "4b12ecade83f170b124ce892f7ad3dde091b42729d26ec151a24b63b38ba5645",
+  "row": {
+    "key": "xgboost__smotenc_weighted__aggressive",
+    "model": "xgboost",
+    "strategy": "smotenc_weighted",
+    "ratio": "aggressive",
+    "target_serious": 0.5,
+    "target_fatal": 0.2,
+    "accuracy": 0.7011369788846779,
+    "balanced_accuracy": 0.41402858109997503,
+    "macro_precision": 0.377306373215253,
+    "macro_recall": 0.41402858109997503,
+    "macro_f1": 0.3839500397900601,
+    "weighted_f1": 0.7275711669978265,
+    "mcc": 0.09238383903481058,
+    "auroc": 0.6565026627235326,
+    "macro_average_precision": 0.4023767869594225,
+    "log_loss": 0.6457516949739575,
+    "fatal_precision": 0.06153846153846154,
+    "fatal_recall": 0.16666666666666666,
+    "fatal_f1": 0.0898876404494382,
+    "undefined_metrics": "",
+    "per_class": [
+      {
+        "severity": "Slight Injury",
+        "precision": 0.864575908766928,
+        "recall": 0.7765685019206146,
+        "f1": 0.818212478920742,
+        "support": 1562,
+        "predicted_count": 1403,
+        "undefined_metrics": ""
+      },
+      {
+        "severity": "Serious Injury",
+        "precision": 0.20580474934036938,
+        "recall": 0.2988505747126437,
+        "f1": 0.24375,
+        "support": 261,
+        "predicted_count": 379,
+        "undefined_metrics": ""
+      },
+      {
+        "severity": "Fatal Injury",
+        "precision": 0.06153846153846154,
+        "recall": 0.16666666666666666,
+        "f1": 0.0898876404494382,
+        "support": 24,
+        "predicted_count": 65,
+        "undefined_metrics": ""
+      }
+    ],
+    "training_seconds": 1.4944599000009475,
+    "train_counts": [
+      7290,
+      3645,
+      1458
+    ],
+    "parameters": {
+      "n_estimators": 300,
+      "max_depth": 6,
+      "learning_rate": 0.05,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8,
+      "objective": "multi:softprob"
+    },
+    "weights": {
+      "0": 0.5666666666666667,
+      "1": 1.1333333333333333,
+      "2": 2.8333333333333335
+    },
+    "device": "cpu",
+    "macro_auprc": 0.39932837813501765
+  }
+}

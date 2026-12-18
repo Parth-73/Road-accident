@@ -1,0 +1,9 @@
+{
+  "signature": "e72f2398ac9bde0e2b56fa1973739eb884b81ce9cf005e63e1a35b2a4e61a8fe",
+  "winner": "xgboost__smotenc__fully_balanced",
+  "baseline_validation": null,
+  "baseline_test": null,
+  "finalists": 5,
+  "screened": 12,
+  "generated_at": "2026-12-18T02:25:00.950701+00:00"
+}

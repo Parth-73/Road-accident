@@ -1,0 +1,75 @@
+{
+  "signature": "e72f2398ac9bde0e2b56fa1973739eb884b81ce9cf005e63e1a35b2a4e61a8fe",
+  "row": {
+    "key": "xgboost__smotenc_weighted__conservative",
+    "model": "xgboost",
+    "strategy": "smotenc_weighted",
+    "ratio": "conservative",
+    "target_serious": 0.25,
+    "target_fatal": 0.05,
+    "accuracy": 0.7422222222222222,
+    "balanced_accuracy": 0.38826754385964907,
+    "macro_precision": 0.37198427477757084,
+    "macro_recall": 0.38826754385964907,
+    "macro_f1": 0.37708091366627955,
+    "weighted_f1": 0.7546367273196541,
+    "mcc": 0.1419721875673394,
+    "auroc": 0.6263434456896415,
+    "macro_average_precision": 0.4308558578428565,
+    "log_loss": 0.9482400793450269,
+    "fatal_precision": 0.0,
+    "fatal_recall": 0.0,
+    "fatal_f1": 0.0,
+    "undefined_metrics": "",
+    "macro_auprc": 0.3953049159202267,
+    "per_class": [
+      {
+        "severity": "Slight Injury",
+        "precision": 0.8715083798882681,
+        "recall": 0.8210526315789474,
+        "f1": 0.8455284552845529,
+        "support": 190,
+        "predicted_count": 179,
+        "undefined_metrics": ""
+      },
+      {
+        "severity": "Serious Injury",
+        "precision": 0.24444444444444444,
+        "recall": 0.34375,
+        "f1": 0.2857142857142857,
+        "support": 32,
+        "predicted_count": 45,
+        "undefined_metrics": ""
+      },
+      {
+        "severity": "Fatal Injury",
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 3,
+        "predicted_count": 1,
+        "undefined_metrics": ""
+      }
+    ],
+    "training_seconds": 0.20441500000015367,
+    "train_counts": [
+      888,
+      222,
+      45
+    ],
+    "parameters": {
+      "n_estimators": 8,
+      "max_depth": 6,
+      "learning_rate": 0.05,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8,
+      "objective": "multi:softprob"
+    },
+    "weights": {
+      "0": 0.43355855855855857,
+      "1": 1.7342342342342343,
+      "2": 8.555555555555555
+    },
+    "device": "cpu"
+  }
+}

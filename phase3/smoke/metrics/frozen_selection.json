@@ -1,0 +1,20 @@
+{
+  "signature": "f549917418833e9474cd782f99d6872d477183b42722fb3aebde0e8671aaafa6",
+  "trial": 1,
+  "cv_macro_f1": 0.35601878792099223,
+  "cv_macro_f1_std": 0.0029748745740481868,
+  "parameters": {
+    "n_estimators": 8,
+    "learning_rate": 0.0682339528443407,
+    "num_leaves": 15,
+    "objective": "multiclass",
+    "min_child_samples": 30,
+    "subsample": 0.7981417167433419,
+    "colsample_bytree": 0.9506981218320092,
+    "reg_lambda": 3.9965412785881544,
+    "subsample_freq": 1
+  },
+  "anchor_trial": 0,
+  "anchor_cv_macro_f1": 0.3404670802128593,
+  "completed_trials": 4
+}

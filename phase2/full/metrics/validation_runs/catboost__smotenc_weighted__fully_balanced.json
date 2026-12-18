@@ -1,0 +1,73 @@
+{
+  "signature": "4b12ecade83f170b124ce892f7ad3dde091b42729d26ec151a24b63b38ba5645",
+  "row": {
+    "key": "catboost__smotenc_weighted__fully_balanced",
+    "model": "catboost",
+    "strategy": "smotenc_weighted",
+    "ratio": "fully_balanced",
+    "target_serious": 1.0,
+    "target_fatal": 1.0,
+    "accuracy": 0.7303735787763942,
+    "balanced_accuracy": 0.38543644311007114,
+    "macro_precision": 0.37791277042565996,
+    "macro_recall": 0.38543644311007114,
+    "macro_f1": 0.3803096983117433,
+    "weighted_f1": 0.7430388111517737,
+    "mcc": 0.08205332722764752,
+    "auroc": 0.6248664454636134,
+    "macro_average_precision": 0.3788671081829524,
+    "log_loss": 0.6310307679638237,
+    "fatal_precision": 0.07407407407407407,
+    "fatal_recall": 0.08333333333333333,
+    "fatal_f1": 0.0784313725490196,
+    "undefined_metrics": "",
+    "per_class": [
+      {
+        "severity": "Slight Injury",
+        "precision": 0.8614660390047074,
+        "recall": 0.8201024327784892,
+        "f1": 0.8402755001639882,
+        "support": 1562,
+        "predicted_count": 1487,
+        "undefined_metrics": ""
+      },
+      {
+        "severity": "Serious Injury",
+        "precision": 0.1981981981981982,
+        "recall": 0.25287356321839083,
+        "f1": 0.2222222222222222,
+        "support": 261,
+        "predicted_count": 333,
+        "undefined_metrics": ""
+      },
+      {
+        "severity": "Fatal Injury",
+        "precision": 0.07407407407407407,
+        "recall": 0.08333333333333333,
+        "f1": 0.0784313725490196,
+        "support": 24,
+        "predicted_count": 27,
+        "undefined_metrics": ""
+      }
+    ],
+    "training_seconds": 95.721099900009,
+    "train_counts": [
+      7290,
+      7290,
+      7290
+    ],
+    "parameters": {
+      "iterations": 500,
+      "depth": 6,
+      "learning_rate": 0.05,
+      "loss_function": "MultiClass"
+    },
+    "weights": {
+      "0": 1.0,
+      "1": 1.0,
+      "2": 1.0
+    },
+    "device": "cpu",
+    "macro_auprc": 0.3767634933610832
+  }
+}

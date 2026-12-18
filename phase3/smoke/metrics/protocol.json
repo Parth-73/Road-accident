@@ -1,0 +1,60 @@
+{
+  "signature": "f549917418833e9474cd782f99d6872d477183b42722fb3aebde0e8671aaafa6",
+  "tuning": {
+    "model": "lightgbm",
+    "strategy": "random_oversampling",
+    "ratio": "strong",
+    "trials": 30,
+    "startup_trials": 8,
+    "smoke_trials": 4,
+    "smoke_folds": 2,
+    "search": {
+      "n_estimators": {
+        "low": 100,
+        "high": 400,
+        "step": 50
+      },
+      "learning_rate": {
+        "low": 0.02,
+        "high": 0.15,
+        "log": true
+      },
+      "num_leaves": {
+        "low": 15,
+        "high": 63,
+        "step": 8
+      },
+      "min_child_samples": {
+        "low": 10,
+        "high": 90,
+        "step": 5
+      },
+      "subsample": {
+        "low": 0.7,
+        "high": 1.0
+      },
+      "colsample_bytree": {
+        "low": 0.65,
+        "high": 1.0
+      },
+      "reg_lambda": {
+        "low": 0.0,
+        "high": 6.0
+      }
+    }
+  },
+  "split_signature": "1fd93ad55887c43610b716cf6b05a02659fe1072670a7f44f43b2023c5a7c8ba",
+  "ratio": {
+    "serious": 0.75,
+    "fatal": 0.35
+  },
+  "folds": 2,
+  "seed": 42,
+  "base_parameters": {
+    "n_estimators": 8,
+    "learning_rate": 0.05,
+    "num_leaves": 31,
+    "objective": "multiclass"
+  },
+  "smoke": true
+}

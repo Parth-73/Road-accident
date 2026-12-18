@@ -1,0 +1,69 @@
+{
+  "signature": "4b12ecade83f170b124ce892f7ad3dde091b42729d26ec151a24b63b38ba5645",
+  "row": {
+    "key": "catboost__random_oversampling__fully_balanced",
+    "model": "catboost",
+    "strategy": "random_oversampling",
+    "ratio": "fully_balanced",
+    "target_serious": 1.0,
+    "target_fatal": 1.0,
+    "accuracy": 0.7780184082295615,
+    "balanced_accuracy": 0.39889709790146893,
+    "macro_precision": 0.40632906085167386,
+    "macro_recall": 0.39889709790146893,
+    "macro_f1": 0.4022093691085447,
+    "weighted_f1": 0.7728161816356386,
+    "mcc": 0.12289610635640423,
+    "auroc": 0.6611297318381202,
+    "macro_average_precision": 0.38814919726038094,
+    "log_loss": 0.5461149888489063,
+    "fatal_precision": 0.09523809523809523,
+    "fatal_recall": 0.08333333333333333,
+    "fatal_f1": 0.08888888888888889,
+    "undefined_metrics": "",
+    "per_class": [
+      {
+        "severity": "Slight Injury",
+        "precision": 0.8630653266331658,
+        "recall": 0.8796414852752881,
+        "f1": 0.8712745719720989,
+        "support": 1562,
+        "predicted_count": 1592,
+        "undefined_metrics": ""
+      },
+      {
+        "severity": "Serious Injury",
+        "precision": 0.2606837606837607,
+        "recall": 0.23371647509578544,
+        "f1": 0.24646464646464647,
+        "support": 261,
+        "predicted_count": 234,
+        "undefined_metrics": ""
+      },
+      {
+        "severity": "Fatal Injury",
+        "precision": 0.09523809523809523,
+        "recall": 0.08333333333333333,
+        "f1": 0.08888888888888889,
+        "support": 24,
+        "predicted_count": 21,
+        "undefined_metrics": ""
+      }
+    ],
+    "training_seconds": 88.74818730000698,
+    "train_counts": [
+      7290,
+      7290,
+      7290
+    ],
+    "parameters": {
+      "iterations": 500,
+      "depth": 6,
+      "learning_rate": 0.05,
+      "loss_function": "MultiClass"
+    },
+    "weights": null,
+    "device": "cpu",
+    "macro_auprc": 0.3850425353732831
+  }
+}

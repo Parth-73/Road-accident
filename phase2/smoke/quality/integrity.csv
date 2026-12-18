@@ -1,0 +1,9 @@
+strategy,ratio,severity,real_rows,augmented_rows,added_rows,matches_real_profile,duplicate_added_profile,invalid_domain,novel_Weather_conditions__Road_surface_conditions,novel_Light_conditions__hour,novel_Age_band_of_driver__Driving_experience,novel_Type_of_vehicle__Owner_of_vehicle,novel_joint_rows
+random_oversampling,conservative,Serious Injury,149,222,73,73,19,0,0,0,0,0,0
+random_oversampling,conservative,Fatal Injury,13,45,32,32,21,0,0,0,0,0,0
+random_oversampling,fully_balanced,Serious Injury,149,888,739,739,592,0,0,0,0,0,0
+random_oversampling,fully_balanced,Fatal Injury,13,888,875,875,862,0,0,0,0,0,0
+smotenc,conservative,Serious Injury,149,222,73,0,1,0,0,2,0,0,2
+smotenc,conservative,Fatal Injury,13,45,32,0,1,0,0,8,0,3,11
+smotenc,fully_balanced,Serious Injury,149,888,739,0,109,0,0,18,2,1,21
+smotenc,fully_balanced,Fatal Injury,13,888,875,0,349,0,0,312,0,92,351

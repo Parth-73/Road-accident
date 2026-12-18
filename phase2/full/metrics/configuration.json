@@ -1,0 +1,202 @@
+{
+  "signature": "4b12ecade83f170b124ce892f7ad3dde091b42729d26ec151a24b63b38ba5645",
+  "augmentation": {
+    "strategies": [
+      "random_oversampling",
+      "smotenc",
+      "smotenc_weighted"
+    ],
+    "ratios": {
+      "conservative": {
+        "serious": 0.25,
+        "fatal": 0.05
+      },
+      "moderate": {
+        "serious": 0.35,
+        "fatal": 0.1
+      },
+      "aggressive": {
+        "serious": 0.5,
+        "fatal": 0.2
+      },
+      "strong": {
+        "serious": 0.75,
+        "fatal": 0.35
+      },
+      "fully_balanced": {
+        "serious": 1.0,
+        "fatal": 1.0
+      }
+    },
+    "screen_models": [
+      "xgboost",
+      "catboost"
+    ],
+    "final_models": [
+      "random_forest",
+      "xgboost",
+      "lightgbm",
+      "catboost",
+      "mlp"
+    ],
+    "finalist_count": 2,
+    "smote_neighbors": 5,
+    "diagnostic_rows_per_class": 300,
+    "smoke_ratios": [
+      "conservative",
+      "fully_balanced"
+    ],
+    "smoke_finalist_count": 1
+  },
+  "preprocessing": {
+    "seed": 42,
+    "train_fraction": 0.7,
+    "validation_fraction": 0.15,
+    "test_fraction": 0.15,
+    "smoke_rows": 1500,
+    "placeholders": [
+      "",
+      "na",
+      "n/a",
+      "null",
+      "nan",
+      "?",
+      "-"
+    ],
+    "ordered": {
+      "Age_band_of_driver": [
+        "under 18",
+        "18-30",
+        "31-50",
+        "over 51"
+      ],
+      "Driving_experience": [
+        "below 1yr",
+        "1-2yr",
+        "2-5yr",
+        "5-10yr",
+        "above 10yr"
+      ],
+      "Service_year_of_vehicle": [
+        "below 1yr",
+        "1-2yr",
+        "2-5yr",
+        "5-10yr",
+        "above 10yr"
+      ],
+      "Educational_level": [
+        "illiterate",
+        "writing & reading",
+        "elementary school",
+        "junior high school",
+        "high school",
+        "above high school"
+      ]
+    }
+  },
+  "baseline": {
+    "cv_folds": 5,
+    "threads": 4,
+    "models": {
+      "dummy": {
+        "id": "B0",
+        "parameters": {
+          "strategy": "most_frequent"
+        }
+      },
+      "logistic_regression": {
+        "id": "B1",
+        "scaled": true,
+        "parameters": {
+          "max_iter": 2000,
+          "C": 1.0
+        }
+      },
+      "decision_tree": {
+        "id": "B2",
+        "parameters": {
+          "criterion": "gini",
+          "max_depth": 10,
+          "min_samples_leaf": 5
+        }
+      },
+      "random_forest": {
+        "id": "B3",
+        "parameters": {
+          "n_estimators": 300,
+          "max_depth": 15,
+          "min_samples_leaf": 2
+        }
+      },
+      "svm": {
+        "id": "B4",
+        "scaled": true,
+        "parameters": {
+          "kernel": "rbf",
+          "C": 1.0,
+          "gamma": "scale",
+          "probability": true
+        }
+      },
+      "xgboost": {
+        "id": "B5",
+        "parameters": {
+          "n_estimators": 300,
+          "max_depth": 6,
+          "learning_rate": 0.05,
+          "subsample": 0.8,
+          "colsample_bytree": 0.8,
+          "objective": "multi:softprob"
+        }
+      },
+      "lightgbm": {
+        "id": "B6",
+        "parameters": {
+          "n_estimators": 300,
+          "learning_rate": 0.05,
+          "num_leaves": 31,
+          "objective": "multiclass"
+        }
+      },
+      "catboost": {
+        "id": "B7",
+        "parameters": {
+          "iterations": 500,
+          "depth": 6,
+          "learning_rate": 0.05,
+          "loss_function": "MultiClass"
+        }
+      },
+      "mlp": {
+        "id": "B8",
+        "scaled": true,
+        "parameters": {
+          "learning_rate": 0.001,
+          "batch_size": 128,
+          "epochs": 100,
+          "patience": 15
+        }
+      }
+    },
+    "smoke_overrides": {
+      "random_forest": {
+        "n_estimators": 8
+      },
+      "xgboost": {
+        "n_estimators": 8
+      },
+      "lightgbm": {
+        "n_estimators": 8
+      },
+      "catboost": {
+        "iterations": 8
+      },
+      "mlp": {
+        "epochs": 3,
+        "patience": 2
+      }
+    }
+  },
+  "folds": 5,
+  "smoke": false
+}
