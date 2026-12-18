@@ -1,0 +1,8 @@
+methods: [mutual_information, chi_square, tree, permutation, rfe, shap, sequential]
+fractions: [0.75,0.50,0.25]
+trees: 65
+ranking_trees: 20
+shap_rows: 96
+selection_candidates: 8
+selection_steps: 4
+projection_components: 36

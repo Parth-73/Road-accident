@@ -1,0 +1,5 @@
+rates: [0.05,0.10,0.20,0.30,0.40,0.50]
+model_trees: 80
+neural_epochs: 16
+training_mask_rate: 0.25
+maximum_clean_macro_f1_drop: 0.03

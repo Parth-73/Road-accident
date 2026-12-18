@@ -1,0 +1,15 @@
+model: lightgbm
+strategy: random_oversampling
+ratio: strong
+trials: 30
+startup_trials: 8
+smoke_trials: 4
+smoke_folds: 2
+search:
+  n_estimators: {low: 100, high: 400, step: 50}
+  learning_rate: {low: 0.02, high: 0.15, log: true}
+  num_leaves: {low: 15, high: 63, step: 8}
+  min_child_samples: {low: 10, high: 90, step: 5}
+  subsample: {low: 0.7, high: 1.0}
+  colsample_bytree: {low: 0.65, high: 1.0}
+  reg_lambda: {low: 0.0, high: 6.0}

@@ -1,0 +1,14 @@
+strategies: [random_oversampling, smotenc, smotenc_weighted]
+ratios:
+  conservative: {serious: 0.25, fatal: 0.05}
+  moderate: {serious: 0.35, fatal: 0.10}
+  aggressive: {serious: 0.50, fatal: 0.20}
+  strong: {serious: 0.75, fatal: 0.35}
+  fully_balanced: {serious: 1.00, fatal: 1.00}
+screen_models: [xgboost, catboost]
+final_models: [random_forest, xgboost, lightgbm, catboost, mlp]
+finalist_count: 2
+smote_neighbors: 5
+diagnostic_rows_per_class: 300
+smoke_ratios: [conservative, fully_balanced]
+smoke_finalist_count: 1

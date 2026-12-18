@@ -1,0 +1,6 @@
+bins: 10
+conformal_alpha: 0.10
+min_positive_isotonic: 45
+dropout_passes: 8
+neural_seeds: [42,123,717]
+trees: 90

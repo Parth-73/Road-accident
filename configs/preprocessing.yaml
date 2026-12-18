@@ -1,0 +1,11 @@
+seed: 42
+train_fraction: 0.70
+validation_fraction: 0.15
+test_fraction: 0.15
+smoke_rows: 1500
+placeholders: ['', na, n/a, 'null', nan, '?', '-']
+ordered:
+  Age_band_of_driver: [under 18, 18-30, 31-50, over 51]
+  Driving_experience: [below 1yr, 1-2yr, 2-5yr, 5-10yr, above 10yr]
+  Service_year_of_vehicle: [below 1yr, 1-2yr, 2-5yr, 5-10yr, above 10yr]
+  Educational_level: [illiterate, writing & reading, elementary school, junior high school, high school, above high school]

@@ -1,0 +1,5 @@
+base_trees: [xgboost, lightgbm, catboost, random_forest]
+trees: 65
+meta_folds: 3
+weight_samples: 64
+neural_epochs: 6

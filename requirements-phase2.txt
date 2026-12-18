@@ -1,0 +1,4 @@
+-r requirements.txt
+imbalanced-learn==0.13.0
+umap-learn==0.5.7
+numba==0.61.2

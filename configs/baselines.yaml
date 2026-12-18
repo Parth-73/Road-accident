@@ -1,0 +1,18 @@
+cv_folds: 5
+threads: 4
+models:
+  dummy: {id: B0, parameters: {strategy: most_frequent}}
+  logistic_regression: {id: B1, scaled: true, parameters: {max_iter: 2000, C: 1.0}}
+  decision_tree: {id: B2, parameters: {criterion: gini, max_depth: 10, min_samples_leaf: 5}}
+  random_forest: {id: B3, parameters: {n_estimators: 300, max_depth: 15, min_samples_leaf: 2}}
+  svm: {id: B4, scaled: true, parameters: {kernel: rbf, C: 1.0, gamma: scale, probability: true}}
+  xgboost: {id: B5, parameters: {n_estimators: 300, max_depth: 6, learning_rate: 0.05, subsample: 0.8, colsample_bytree: 0.8, objective: 'multi:softprob'}}
+  lightgbm: {id: B6, parameters: {n_estimators: 300, learning_rate: 0.05, num_leaves: 31, objective: multiclass}}
+  catboost: {id: B7, parameters: {iterations: 500, depth: 6, learning_rate: 0.05, loss_function: MultiClass}}
+  mlp: {id: B8, scaled: true, parameters: {learning_rate: 0.001, batch_size: 128, epochs: 100, patience: 15}}
+smoke_overrides:
+  random_forest: {n_estimators: 8}
+  xgboost: {n_estimators: 8}
+  lightgbm: {n_estimators: 8}
+  catboost: {iterations: 8}
+  mlp: {epochs: 3, patience: 2}

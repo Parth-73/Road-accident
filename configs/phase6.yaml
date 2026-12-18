@@ -1,0 +1,9 @@
+architectures: [residual_mlp, tabnet, ft_transformer, tabtransformer, wide_deep, saint]
+epochs: 24
+patience: 5
+batch_size: 256
+width: 32
+shortlist: 2
+gammas: [2.0]
+beta: 0.999
+device: auto

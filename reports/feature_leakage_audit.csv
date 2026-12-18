@@ -1,0 +1,33 @@
+feature,description,availability,leakage_risk,decision,reason
+Time,Recorded crash time,Dispatch or initial witness estimate,Low direct leakage risk,Include,Observable or collectable at initial assessment
+Day_of_week,Day of crash,Calendar at dispatch,Low direct leakage risk,Include,Observable or collectable at initial assessment
+Age_band_of_driver,Driver age band,Driver identification when available,Low direct leakage risk,Include,Observable or collectable at initial assessment
+Sex_of_driver,Recorded driver sex,Driver identification when available,Low direct leakage risk,Include,Observable or collectable at initial assessment
+Educational_level,Driver education band,Initial driver interview when available,Low direct leakage risk,Include,Observable or collectable at initial assessment
+Vehicle_driver_relation,Driver relationship to vehicle,Driver interview or registration,Low direct leakage risk,Include,Observable or collectable at initial assessment
+Driving_experience,Driver experience band,Interview or license records,Low direct leakage risk,Include,Observable or collectable at initial assessment
+Type_of_vehicle,Vehicle category,Scene observation,Low direct leakage risk,Include,Observable or collectable at initial assessment
+Owner_of_vehicle,Ownership category,Registration or interview,Low direct leakage risk,Include,Observable or collectable at initial assessment
+Service_year_of_vehicle,Years in service band,Registration or interview,Low direct leakage risk,Include,Observable or collectable at initial assessment
+Defect_of_vehicle,Mechanical defect,May require mechanical inspection,Recorded after initial assessment,Exclude,May require mechanical inspection
+Area_accident_occured,Crash location area type,Scene observation,Low direct leakage risk,Include,Observable or collectable at initial assessment
+Lanes_or_Medians,Lane or median layout,Scene observation,Low direct leakage risk,Include,Observable or collectable at initial assessment
+Road_allignment,Road geometry and grade,Scene observation,Low direct leakage risk,Include,Observable or collectable at initial assessment
+Types_of_Junction,Junction layout,Scene observation,Low direct leakage risk,Include,Observable or collectable at initial assessment
+Road_surface_type,Pavement material,Scene observation,Low direct leakage risk,Include,Observable or collectable at initial assessment
+Road_surface_conditions,Pavement condition,Scene observation,Low direct leakage risk,Include,Observable or collectable at initial assessment
+Light_conditions,Ambient lighting,Scene observation,Low direct leakage risk,Include,Observable or collectable at initial assessment
+Weather_conditions,Observed weather,Scene observation,Low direct leakage risk,Include,Observable or collectable at initial assessment
+Type_of_collision,Collision counterpart or collision type,Scene observation or initial account,Low direct leakage risk,Include,Observable or collectable at initial assessment
+Number_of_vehicles_involved,Involved vehicle count,Scene observation,Low direct leakage risk,Include,Observable or collectable at initial assessment
+Number_of_casualties,Casualty count,Requires victim accounting and can change after triage,Outcome or strong outcome proxy,Exclude,Requires victim accounting and can change after triage
+Vehicle_movement,Recorded maneuver,May require witness review or reconstruction,Recorded after initial assessment,Exclude,May require witness review or reconstruction
+Casualty_class,Casualty role,Depends on identifying injured parties,Recorded after initial assessment,Exclude,Depends on identifying injured parties
+Sex_of_casualty,Casualty sex,Depends on identifying injured parties,Recorded after initial assessment,Exclude,Depends on identifying injured parties
+Age_band_of_casualty,Casualty age band,Depends on identifying injured parties,Recorded after initial assessment,Exclude,Depends on identifying injured parties
+Casualty_severity,Injury severity code,Directly indicates injury outcome,Outcome or strong outcome proxy,Exclude,Directly indicates injury outcome
+Work_of_casuality,Casualty occupation,Casualty interview or later records,Recorded after initial assessment,Exclude,Casualty interview or later records
+Fitness_of_casuality,Casualty fitness,Later casualty assessment,Recorded after initial assessment,Exclude,Later casualty assessment
+Pedestrian_movement,Recorded pedestrian action,May require witness review or reconstruction,Recorded after initial assessment,Exclude,May require witness review or reconstruction
+Cause_of_accident,Assigned accident cause,May require post-crash investigation,Recorded after initial assessment,Exclude,May require post-crash investigation
+Accident_severity,Accident injury severity,Confirmed injury outcome,Outcome or strong outcome proxy,Target,Confirmed injury outcome

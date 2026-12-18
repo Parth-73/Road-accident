@@ -1,0 +1,17 @@
+.venv/
+.python/
+.uv-cache/
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+data/raw/*
+data/processed/*
+data/splits/*
+models/*
+results/
+smoke/
+
+phase2/
+
+phase3/
+data/external/

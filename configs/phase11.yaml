@@ -1,0 +1,5 @@
+source_url: https://data.dft.gov.uk/road-accidents-safety-data/dft-road-casualty-statistics-collision-2024.csv
+sha256: 32a78f4662e309160f37b1eA2B82017E85E07B62A022D680DA7140E88706A17C
+uk_training_cap: 18000
+adaptation_rows: 1500
+seed: 42

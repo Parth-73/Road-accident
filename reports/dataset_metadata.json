@@ -1,0 +1,678 @@
+{
+  "source": "https://github.com/Picklerick9899/Road-Traffic-Severity-Prediction",
+  "csv_url": "https://raw.githubusercontent.com/Picklerick9899/Road-Traffic-Severity-Prediction/main/RTA%20Dataset.csv",
+  "sha256": "975716a9e7014e5f49eaca3cf7ba282f3fa7a36db3a30fca79d7cb42e06df053",
+  "rows": 12316,
+  "columns": 32,
+  "duplicate_records": 0,
+  "target": "Accident_severity",
+  "raw_target_distribution": {
+    "Slight Injury": 10415,
+    "Serious Injury": 1743,
+    "Fatal injury": 158
+  },
+  "target_distribution": {
+    "Slight Injury": 10415,
+    "Serious Injury": 1743,
+    "Fatal Injury": 158
+  },
+  "majority_to_minority_ratio": 65.91772151898734,
+  "license": "CC BY 4.0 as listed by the original publication; GitHub mirror has no separate license file",
+  "publication": "https://doi.org/10.17632/xytv86278f.2",
+  "author": "Tarikwa Tesfa Bedane",
+  "features": [
+    {
+      "feature": "Time",
+      "description": "Recorded crash time",
+      "dtype": "object",
+      "unique_count": 1074,
+      "missing": 0,
+      "missing_pct": 0.0,
+      "placeholder_count": 0,
+      "placeholder_values": {},
+      "explicit_unknown_count": 0,
+      "case_or_whitespace_variants": {},
+      "example_values": [
+        "15:30:00",
+        "17:10:00",
+        "18:30:00",
+        "11:30:00",
+        "17:00:00",
+        "16:00:00",
+        "18:00:00",
+        "19:00:00"
+      ]
+    },
+    {
+      "feature": "Day_of_week",
+      "description": "Day of crash",
+      "dtype": "object",
+      "unique_count": 7,
+      "missing": 0,
+      "missing_pct": 0.0,
+      "placeholder_count": 0,
+      "placeholder_values": {},
+      "explicit_unknown_count": 0,
+      "case_or_whitespace_variants": {},
+      "example_values": [
+        "Friday",
+        "Thursday",
+        "Wednesday",
+        "Tuesday",
+        "Monday",
+        "Saturday",
+        "Sunday"
+      ]
+    },
+    {
+      "feature": "Age_band_of_driver",
+      "description": "Driver age band",
+      "dtype": "object",
+      "unique_count": 5,
+      "missing": 0,
+      "missing_pct": 0.0,
+      "placeholder_count": 0,
+      "placeholder_values": {},
+      "explicit_unknown_count": 1548,
+      "case_or_whitespace_variants": {},
+      "example_values": [
+        "18-30",
+        "31-50",
+        "Over 51",
+        "Unknown",
+        "Under 18"
+      ]
+    },
+    {
+      "feature": "Sex_of_driver",
+      "description": "Recorded driver sex",
+      "dtype": "object",
+      "unique_count": 3,
+      "missing": 0,
+      "missing_pct": 0.0,
+      "placeholder_count": 0,
+      "placeholder_values": {},
+      "explicit_unknown_count": 178,
+      "case_or_whitespace_variants": {},
+      "example_values": [
+        "Male",
+        "Female",
+        "Unknown"
+      ]
+    },
+    {
+      "feature": "Educational_level",
+      "description": "Driver education band",
+      "dtype": "object",
+      "unique_count": 7,
+      "missing": 741,
+      "missing_pct": 6.016563819421891,
+      "placeholder_count": 0,
+      "placeholder_values": {},
+      "explicit_unknown_count": 100,
+      "case_or_whitespace_variants": {},
+      "example_values": [
+        "Junior high school",
+        "Elementary school",
+        "High school",
+        "Above high school",
+        "Writing & reading",
+        "Unknown",
+        "Illiterate"
+      ]
+    },
+    {
+      "feature": "Vehicle_driver_relation",
+      "description": "Driver relationship to vehicle",
+      "dtype": "object",
+      "unique_count": 4,
+      "missing": 579,
+      "missing_pct": 4.70120168886002,
+      "placeholder_count": 0,
+      "placeholder_values": {},
+      "explicit_unknown_count": 14,
+      "case_or_whitespace_variants": {},
+      "example_values": [
+        "Employee",
+        "Owner",
+        "Other",
+        "Unknown"
+      ]
+    },
+    {
+      "feature": "Driving_experience",
+      "description": "Driver experience band",
+      "dtype": "object",
+      "unique_count": 7,
+      "missing": 829,
+      "missing_pct": 6.731081519974018,
+      "placeholder_count": 0,
+      "placeholder_values": {},
+      "explicit_unknown_count": 33,
+      "case_or_whitespace_variants": {},
+      "example_values": [
+        "5-10yr",
+        "2-5yr",
+        "Above 10yr",
+        "1-2yr",
+        "Below 1yr",
+        "No Licence",
+        "unknown"
+      ]
+    },
+    {
+      "feature": "Type_of_vehicle",
+      "description": "Vehicle category",
+      "dtype": "object",
+      "unique_count": 17,
+      "missing": 950,
+      "missing_pct": 7.713543358233192,
+      "placeholder_count": 0,
+      "placeholder_values": {},
+      "explicit_unknown_count": 0,
+      "case_or_whitespace_variants": {},
+      "example_values": [
+        "Automobile",
+        "Lorry (41?100Q)",
+        "Other",
+        "Pick up upto 10Q",
+        "Public (12 seats)",
+        "Stationwagen",
+        "Lorry (11?40Q)",
+        "Public (13?45 seats)"
+      ]
+    },
+    {
+      "feature": "Owner_of_vehicle",
+      "description": "Ownership category",
+      "dtype": "object",
+      "unique_count": 4,
+      "missing": 482,
+      "missing_pct": 3.9136083143877882,
+      "placeholder_count": 0,
+      "placeholder_values": {},
+      "explicit_unknown_count": 0,
+      "case_or_whitespace_variants": {},
+      "example_values": [
+        "Owner",
+        "Governmental",
+        "Organization",
+        "Other"
+      ]
+    },
+    {
+      "feature": "Service_year_of_vehicle",
+      "description": "Years in service band",
+      "dtype": "object",
+      "unique_count": 6,
+      "missing": 3928,
+      "missing_pct": 31.893471906463137,
+      "placeholder_count": 0,
+      "placeholder_values": {},
+      "explicit_unknown_count": 2883,
+      "case_or_whitespace_variants": {},
+      "example_values": [
+        "Unknown",
+        "2-5yrs",
+        "Above 10yr",
+        "5-10yrs",
+        "1-2yr",
+        "Below 1yr"
+      ]
+    },
+    {
+      "feature": "Defect_of_vehicle",
+      "description": "Mechanical defect",
+      "dtype": "object",
+      "unique_count": 3,
+      "missing": 4427,
+      "missing_pct": 35.94511204936668,
+      "placeholder_count": 0,
+      "placeholder_values": {},
+      "explicit_unknown_count": 0,
+      "case_or_whitespace_variants": {},
+      "example_values": [
+        "No defect",
+        "7",
+        "5"
+      ]
+    },
+    {
+      "feature": "Area_accident_occured",
+      "description": "Crash location area type",
+      "dtype": "object",
+      "unique_count": 14,
+      "missing": 239,
+      "missing_pct": 1.9405651185449821,
+      "placeholder_count": 0,
+      "placeholder_values": {},
+      "explicit_unknown_count": 22,
+      "case_or_whitespace_variants": {
+        "recreational areas": [
+          "  Recreational areas",
+          "Recreational areas"
+        ]
+      },
+      "example_values": [
+        "Other",
+        "Office areas",
+        "Residential areas",
+        " Church areas",
+        " Industrial areas",
+        "School areas",
+        "  Recreational areas",
+        " Outside rural areas"
+      ]
+    },
+    {
+      "feature": "Lanes_or_Medians",
+      "description": "Lane or median layout",
+      "dtype": "object",
+      "unique_count": 7,
+      "missing": 385,
+      "missing_pct": 3.126014939915557,
+      "placeholder_count": 0,
+      "placeholder_values": {},
+      "explicit_unknown_count": 57,
+      "case_or_whitespace_variants": {},
+      "example_values": [
+        "Two-way (divided with broken lines road marking)",
+        "Undivided Two way",
+        "other",
+        "Double carriageway (median)",
+        "One way",
+        "Two-way (divided with solid lines road marking)",
+        "Unknown"
+      ]
+    },
+    {
+      "feature": "Road_allignment",
+      "description": "Road geometry and grade",
+      "dtype": "object",
+      "unique_count": 9,
+      "missing": 142,
+      "missing_pct": 1.152971744072751,
+      "placeholder_count": 0,
+      "placeholder_values": {},
+      "explicit_unknown_count": 0,
+      "case_or_whitespace_variants": {},
+      "example_values": [
+        "Tangent road with flat terrain",
+        "Tangent road with mild grade and flat terrain",
+        "Steep grade downward with mountainous terrain",
+        "Tangent road with mountainous terrain and",
+        "Gentle horizontal curve",
+        "Escarpments",
+        "Sharp reverse curve",
+        "Tangent road with rolling terrain"
+      ]
+    },
+    {
+      "feature": "Types_of_Junction",
+      "description": "Junction layout",
+      "dtype": "object",
+      "unique_count": 8,
+      "missing": 887,
+      "missing_pct": 7.202013640792465,
+      "placeholder_count": 0,
+      "placeholder_values": {},
+      "explicit_unknown_count": 191,
+      "case_or_whitespace_variants": {},
+      "example_values": [
+        "Y Shape",
+        "No junction",
+        "Crossing",
+        "Other",
+        "Unknown",
+        "O Shape",
+        "T Shape",
+        "X Shape"
+      ]
+    },
+    {
+      "feature": "Road_surface_type",
+      "description": "Pavement material",
+      "dtype": "object",
+      "unique_count": 5,
+      "missing": 172,
+      "missing_pct": 1.3965573238064306,
+      "placeholder_count": 0,
+      "placeholder_values": {},
+      "explicit_unknown_count": 0,
+      "case_or_whitespace_variants": {},
+      "example_values": [
+        "Asphalt roads",
+        "Earth roads",
+        "Gravel roads",
+        "Other",
+        "Asphalt roads with some distress"
+      ]
+    },
+    {
+      "feature": "Road_surface_conditions",
+      "description": "Pavement condition",
+      "dtype": "object",
+      "unique_count": 4,
+      "missing": 0,
+      "missing_pct": 0.0,
+      "placeholder_count": 0,
+      "placeholder_values": {},
+      "explicit_unknown_count": 0,
+      "case_or_whitespace_variants": {},
+      "example_values": [
+        "Dry",
+        "Wet or damp",
+        "Snow",
+        "Flood over 3cm. deep"
+      ]
+    },
+    {
+      "feature": "Light_conditions",
+      "description": "Ambient lighting",
+      "dtype": "object",
+      "unique_count": 4,
+      "missing": 0,
+      "missing_pct": 0.0,
+      "placeholder_count": 0,
+      "placeholder_values": {},
+      "explicit_unknown_count": 0,
+      "case_or_whitespace_variants": {},
+      "example_values": [
+        "Daylight",
+        "Darkness - lights lit",
+        "Darkness - no lighting",
+        "Darkness - lights unlit"
+      ]
+    },
+    {
+      "feature": "Weather_conditions",
+      "description": "Observed weather",
+      "dtype": "object",
+      "unique_count": 9,
+      "missing": 0,
+      "missing_pct": 0.0,
+      "placeholder_count": 0,
+      "placeholder_values": {},
+      "explicit_unknown_count": 292,
+      "case_or_whitespace_variants": {},
+      "example_values": [
+        "Normal",
+        "Raining",
+        "Other",
+        "Unknown",
+        "Cloudy",
+        "Windy",
+        "Snow",
+        "Raining and Windy"
+      ]
+    },
+    {
+      "feature": "Type_of_collision",
+      "description": "Collision counterpart or collision type",
+      "dtype": "object",
+      "unique_count": 10,
+      "missing": 155,
+      "missing_pct": 1.2585254952906788,
+      "placeholder_count": 0,
+      "placeholder_values": {},
+      "explicit_unknown_count": 14,
+      "case_or_whitespace_variants": {},
+      "example_values": [
+        "Vehicle with vehicle collision",
+        "Collision with roadside objects",
+        "Collision with pedestrians",
+        "Rollover",
+        "Collision with animals",
+        "Collision with roadside-parked vehicles",
+        "Fall from vehicles",
+        "Other"
+      ]
+    },
+    {
+      "feature": "Number_of_vehicles_involved",
+      "description": "Involved vehicle count",
+      "dtype": "int64",
+      "unique_count": 6,
+      "missing": 0,
+      "missing_pct": 0.0,
+      "placeholder_count": 0,
+      "placeholder_values": {},
+      "explicit_unknown_count": 0,
+      "case_or_whitespace_variants": {},
+      "example_values": [
+        "2",
+        "1",
+        "3",
+        "4",
+        "6",
+        "7"
+      ]
+    },
+    {
+      "feature": "Number_of_casualties",
+      "description": "Casualty count",
+      "dtype": "int64",
+      "unique_count": 8,
+      "missing": 0,
+      "missing_pct": 0.0,
+      "placeholder_count": 0,
+      "placeholder_values": {},
+      "explicit_unknown_count": 0,
+      "case_or_whitespace_variants": {},
+      "example_values": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8"
+      ]
+    },
+    {
+      "feature": "Vehicle_movement",
+      "description": "Recorded maneuver",
+      "dtype": "object",
+      "unique_count": 13,
+      "missing": 308,
+      "missing_pct": 2.500811951932446,
+      "placeholder_count": 0,
+      "placeholder_values": {},
+      "explicit_unknown_count": 88,
+      "case_or_whitespace_variants": {},
+      "example_values": [
+        "Going straight",
+        "Moving Backward",
+        "Other",
+        "Reversing",
+        "Turnover",
+        "Getting off",
+        "Entering a junction",
+        "Overtaking"
+      ]
+    },
+    {
+      "feature": "Casualty_class",
+      "description": "Casualty role",
+      "dtype": "object",
+      "unique_count": 4,
+      "missing": 0,
+      "missing_pct": 0.0,
+      "placeholder_count": 4443,
+      "placeholder_values": {
+        "na": 4443
+      },
+      "explicit_unknown_count": 0,
+      "case_or_whitespace_variants": {},
+      "example_values": [
+        "Driver or rider",
+        "na",
+        "Pedestrian",
+        "Passenger"
+      ]
+    },
+    {
+      "feature": "Sex_of_casualty",
+      "description": "Casualty sex",
+      "dtype": "object",
+      "unique_count": 3,
+      "missing": 0,
+      "missing_pct": 0.0,
+      "placeholder_count": 4443,
+      "placeholder_values": {
+        "na": 4443
+      },
+      "explicit_unknown_count": 0,
+      "case_or_whitespace_variants": {},
+      "example_values": [
+        "Male",
+        "na",
+        "Female"
+      ]
+    },
+    {
+      "feature": "Age_band_of_casualty",
+      "description": "Casualty age band",
+      "dtype": "object",
+      "unique_count": 6,
+      "missing": 0,
+      "missing_pct": 0.0,
+      "placeholder_count": 4443,
+      "placeholder_values": {
+        "na": 4443
+      },
+      "explicit_unknown_count": 0,
+      "case_or_whitespace_variants": {},
+      "example_values": [
+        "na",
+        "18-30",
+        "31-50",
+        "Under 18",
+        "Over 51",
+        "5"
+      ]
+    },
+    {
+      "feature": "Casualty_severity",
+      "description": "Injury severity code",
+      "dtype": "object",
+      "unique_count": 4,
+      "missing": 0,
+      "missing_pct": 0.0,
+      "placeholder_count": 4443,
+      "placeholder_values": {
+        "na": 4443
+      },
+      "explicit_unknown_count": 0,
+      "case_or_whitespace_variants": {},
+      "example_values": [
+        "3",
+        "na",
+        "2",
+        "1"
+      ]
+    },
+    {
+      "feature": "Work_of_casuality",
+      "description": "Casualty occupation",
+      "dtype": "object",
+      "unique_count": 7,
+      "missing": 3198,
+      "missing_pct": 25.96622279961026,
+      "placeholder_count": 0,
+      "placeholder_values": {},
+      "explicit_unknown_count": 19,
+      "case_or_whitespace_variants": {},
+      "example_values": [
+        "Driver",
+        "Self-employed",
+        "Employee",
+        "Other",
+        "Student",
+        "Unemployed",
+        "Unknown"
+      ]
+    },
+    {
+      "feature": "Fitness_of_casuality",
+      "description": "Casualty fitness",
+      "dtype": "object",
+      "unique_count": 5,
+      "missing": 2635,
+      "missing_pct": 21.394933419941538,
+      "placeholder_count": 0,
+      "placeholder_values": {},
+      "explicit_unknown_count": 0,
+      "case_or_whitespace_variants": {},
+      "example_values": [
+        "Normal",
+        "NormalNormal",
+        "Deaf",
+        "Other",
+        "Blind"
+      ]
+    },
+    {
+      "feature": "Pedestrian_movement",
+      "description": "Recorded pedestrian action",
+      "dtype": "object",
+      "unique_count": 9,
+      "missing": 0,
+      "missing_pct": 0.0,
+      "placeholder_count": 0,
+      "placeholder_values": {},
+      "explicit_unknown_count": 0,
+      "case_or_whitespace_variants": {},
+      "example_values": [
+        "Not a Pedestrian",
+        "Crossing from nearside - masked by parked or statioNot a Pedestrianry vehicle",
+        "Unknown or other",
+        "Crossing from driver's nearside",
+        "Crossing from offside - masked by  parked or statioNot a Pedestrianry vehicle",
+        "In carriageway, statioNot a Pedestrianry - not crossing  (standing or playing)",
+        "Walking along in carriageway, back to traffic",
+        "In carriageway, statioNot a Pedestrianry - not crossing  (standing or playing) - masked by parked or statioNot a Pedestrianry vehicle"
+      ]
+    },
+    {
+      "feature": "Cause_of_accident",
+      "description": "Assigned accident cause",
+      "dtype": "object",
+      "unique_count": 20,
+      "missing": 0,
+      "missing_pct": 0.0,
+      "placeholder_count": 0,
+      "placeholder_values": {},
+      "explicit_unknown_count": 25,
+      "case_or_whitespace_variants": {},
+      "example_values": [
+        "No distancing",
+        "Changing lane to the right",
+        "Changing lane to the left",
+        "Driving carelessly",
+        "No priority to vehicle",
+        "Moving Backward",
+        "No priority to pedestrian",
+        "Other"
+      ]
+    },
+    {
+      "feature": "Accident_severity",
+      "description": "Accident injury severity",
+      "dtype": "object",
+      "unique_count": 3,
+      "missing": 0,
+      "missing_pct": 0.0,
+      "placeholder_count": 0,
+      "placeholder_values": {},
+      "explicit_unknown_count": 0,
+      "case_or_whitespace_variants": {},
+      "example_values": [
+        "Slight Injury",
+        "Serious Injury",
+        "Fatal injury"
+      ]
+    }
+  ]
+}

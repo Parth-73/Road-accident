@@ -1,0 +1,10 @@
+trees: [xgboost, lightgbm, catboost, random_forest]
+weights: [[1,2,5], [1,3,10], [1,5,15], [1,5,25], [1,10,50]]
+gammas: [0.5,1.0,2.0,3.0]
+betas: [0.9,0.99,0.999,0.9999]
+focal_beta: 0.999
+screen_trees: 90
+smoke_trees: 8
+epochs: 18
+fatal_precision_floor: 0.13
+threshold_grid: [0.05,0.10,0.15,0.20,0.30,0.40,0.55,0.70,1.0]
