@@ -35,8 +35,45 @@ class Prediction(BaseModel):
 @lru_cache(maxsize=1)
 def artifacts():
     directory = Path(os.environ.get("RTA_FINAL_ARTIFACTS", str(DEFAULT_ARTIFACTS)))
-    metadata = read_json(directory / "model_metadata.json")
-    model = joblib.load(directory / "model.joblib")
+    if (directory / "model_metadata.json").exists():
+        metadata = read_json(directory / "model_metadata.json")
+        model = joblib.load(directory / "model.joblib")
+        return model, metadata
+
+    # Demonstration fallback: use the saved, validation-selected Phase 1 bundle
+    # when the optional final-report artifacts have not been generated.
+    bundle = joblib.load(ROOT / "models" / "xgboost__class_weighted.joblib")
+
+    class PhaseOneModel:
+        def __init__(self, checkpoint):
+            self.checkpoint = checkpoint
+
+        def probabilities(self, frame):
+            features = self.checkpoint["preprocessor"].transform(frame)
+            probabilities = self.checkpoint["model"].predict_proba(features)
+            return probabilities[:, np.asarray(self.checkpoint["model"].classes_, dtype=int)]
+
+        def decision(self, probabilities):
+            return np.argmax(probabilities, axis=1)
+
+    raw = pd.read_csv(ROOT / "data/raw/RTA Dataset.csv", low_memory=False)
+    categories = {}
+    for field in INCLUDED:
+        if field not in ("Time", "Number_of_vehicles_involved"):
+            values = sorted({
+                str(value) for value in raw[field].dropna().unique()
+                if str(value).strip()
+            })
+            categories[field] = values
+    model = PhaseOneModel(bundle)
+    metadata = {
+        "key": "phase1_weighted_xgboost",
+        "phase": 1,
+        "model": "xgboost",
+        "validation_macro_f1": 0.4723,
+        "field_names": INCLUDED,
+        "categories": categories,
+    }
     return model, metadata
 
 

@@ -1,5 +1,36 @@
 # Road Accident Severity Prediction
 
+## Working local demonstration
+
+The preferred saved Phase 1 benchmark is the class-weighted XGBoost checkpoint:
+`models/xgboost__class_weighted.joblib`. It has 0.4723 validation macro F1 in the
+saved metrics. The FastAPI demo loads this checkpoint directly when
+`results/final/` has not been generated.
+
+> The optional `final-report` stage is currently blocked in this checkout by a
+> raw dataset SHA-256 mismatch. The mismatch is not silently bypassed or repaired;
+> the local API fallback uses the existing checkpoint and dataset for the demo.
+
+From PowerShell, using the prepared Python 3.11 environment:
+
+```powershell
+cd D:\Projects\SIP-II\road-accident-severity-prediction
+C:\Users\parth\anaconda3\envs\discourse-research\python.exe -m uvicorn src.api:app --host 127.0.0.1 --port 8000
+```
+
+In a second terminal:
+
+```powershell
+cd D:\Projects\SIP-II\road-accident-severity-prediction
+C:\Users\parth\anaconda3\envs\discourse-research\python.exe -m streamlit run frontend/app.py --server.headless true --server.port 8501
+```
+
+Open `http://localhost:8501` for Streamlit and `http://127.0.0.1:8000/docs`
+for FastAPI. API endpoints are `GET /health`, `GET /model`, and `POST /predict`.
+
+For a normal Python 3.11 environment, install `-r requirements.txt`, activate
+the environment, and replace the executable above with `python`.
+
 Phase 1 estimates slight, serious and fatal injury severity at the initial assessment of an Addis Ababa traffic accident. It implements nine independently written baselines, from a most-frequent reference to boosted trees and a PyTorch MLP.
 
 ## Run
